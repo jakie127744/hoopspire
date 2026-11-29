@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026",
-  "fetchedAt": "2026-11-28T15:18:15.936Z",
+  "fetchedAt": "2026-11-29T15:20:41.759Z",
   "sources": [
     {
       "name": "kbl.or.kr",
@@ -7125,96 +7125,6 @@
   },
   "games": [
     {
-      "id": "S49G01N70",
-      "league": "KBL",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T14:00:00+09:00",
-      "venue": "GOYANG SONO ARENA",
-      "city": null,
-      "url": "https://www.kbl.or.kr/match/record/S49G01N70/20261115",
-      "home": {
-        "id": "goyang-sono-skygunners",
-        "name": "Goyang Sono Skygunners",
-        "abbr": "GSS",
-        "logo": null,
-        "score": 89,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "wonju-db-promy",
-        "name": "Wonju DB Promy",
-        "abbr": "WDP",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "S49G01N71",
-      "league": "KBL",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T16:30:00+09:00",
-      "venue": "Changwon Gymnasium",
-      "city": null,
-      "url": "https://www.kbl.or.kr/match/record/S49G01N71/20261115",
-      "home": {
-        "id": "changwon-lg-sakers",
-        "name": "Changwon LG Sakers",
-        "abbr": "CLS",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "suwon-kt-sonicboom",
-        "name": "Suwon KT Sonicboom",
-        "abbr": "SKS",
-        "logo": null,
-        "score": 81,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "S49G01N72",
-      "league": "KBL",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T16:30:00+09:00",
-      "venue": "Busan Sajik Gymnasium",
-      "city": null,
-      "url": "https://www.kbl.or.kr/match/record/S49G01N72/20261115",
-      "home": {
-        "id": "busan-kcc-egis",
-        "name": "Busan KCC Egis",
-        "abbr": "BKE",
-        "logo": null,
-        "score": 80,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "daegu-korea-gas-corporation",
-        "name": "Daegu Korea Gas Corporation",
-        "abbr": "DKGC",
-        "logo": null,
-        "score": 77,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
       "id": "S49G01N73",
       "league": "KBL",
       "status": "final",
@@ -9013,6 +8923,36 @@
         "linescores": [],
         "leaders": []
       }
+    },
+    {
+      "id": "S49G01N110",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-21T19:00:00+09:00",
+      "venue": "Busan Sajik Gymnasium",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S49G01N110/20261221",
+      "home": {
+        "id": "busan-kcc-egis",
+        "name": "Busan KCC Egis",
+        "abbr": "BKE",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "changwon-lg-sakers",
+        "name": "Changwon LG Sakers",
+        "abbr": "CLS",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
     }
   ],
   "news": [
@@ -9493,13 +9433,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-11-28T15:18:15.936Z",
-    "rosters": "2026-11-28T15:18:15.936Z",
-    "playerStats": "2026-11-28T15:18:15.936Z",
-    "standings": "2026-11-28T15:18:15.936Z",
-    "games": "2026-11-28T15:18:15.936Z",
+    "teams": "2026-11-29T15:20:41.759Z",
+    "rosters": "2026-11-29T15:20:41.759Z",
+    "playerStats": "2026-11-29T15:20:41.759Z",
+    "standings": "2026-11-29T15:20:41.759Z",
+    "games": "2026-11-29T15:20:41.759Z",
     "news": "2026-11-22T14:22:40.058Z",
-    "leaders": "2026-11-28T15:18:15.936Z"
+    "leaders": "2026-11-29T15:20:41.759Z"
   },
   "carriedOver": [
     "news"

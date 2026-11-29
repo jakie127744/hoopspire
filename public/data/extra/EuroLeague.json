@@ -1,6 +1,6 @@
 {
   "league": "EuroLeague",
-  "fetchedAt": "2026-11-28T15:19:44.981Z",
+  "fetchedAt": "2026-11-29T15:22:03.883Z",
   "sources": [
     {
       "name": "Eurohoops",
@@ -22,17 +22,82 @@
   ],
   "news": [
     {
-      "id": "EuroLeague-serbiaaddteneuroleagueplayersforitalycla",
+      "id": "EuroLeague-nadirhifileavesdooropentoparisbasketball",
       "league": "EuroLeague",
-      "title": "Serbia add ten EuroLeague players for Italy clash, Lucic named captain",
+      "title": "Nadir Hifi leaves door open to Paris Basketball exit: “I’m not closed to anything”",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "Djurisic is ruled out with a hematoma ahead of Sunday’s qualifier in Belgrade L'articolo Serbia add ten EuroLeague players for Italy clash, Lucic named captain proviene da Sportando .",
-      "published": "2026-11-28T13:56:54.000Z",
+      "description": "The French guard rules out a mid-season departure but admits a summer move remains possible, despite being under contract until 2028. L'articolo Nadir Hifi leaves door open to Paris Basketball exit: “I’m not closed to anything” proviene da Sportando .",
+      "published": "2026-11-29T14:30:00.000Z",
       "byline": "Sportando",
       "tag": "Report",
       "image": null,
-      "url": "https://sportando.basketball/en/serbia-add-ten-euroleague-players-for-italy-clash-lucic-named-captain/"
+      "url": "https://sportando.basketball/en/nadir-hifi-leaves-door-open-to-paris-basketball-exit-im-not-closed-to-anything/"
+    },
+    {
+      "id": "EuroLeague-datomethehopeisthatthenbaeuroleagueandfi",
+      "league": "EuroLeague",
+      "title": "Datome: “The hope is that the NBA, EuroLeague and FIBA reach an agreement for the benefit of everyone”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The former Italy captain and current FIP National Teams Coordinator spoke to Mozzart Sport. L'articolo Datome: “The hope is that the NBA, EuroLeague and FIBA reach an agreement for the benefit of everyone” proviene da Sportando .",
+      "published": "2026-11-29T10:57:37.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/datome-the-hope-is-that-the-nba-euroleague-and-fiba-reach-an-agreement-for-the-benefit-of-everyone/"
+    },
+    {
+      "id": "EuroLeague-hapoeljerusalemethanburgsuffersanklespra",
+      "league": "EuroLeague",
+      "title": "Hapoel Jerusalem, Ethan Burg suffers ankle sprain",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The Israeli guard was injured during the national team's win over the Netherlands. His condition will be reassessed upon his return to the club. L'articolo Hapoel Jerusalem, Ethan Burg suffers ankle sprain proviene da Sportando .",
+      "published": "2026-11-29T10:27:00.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/hapoel-jerusalem-ethan-burg-suffers-ankle-sprain/"
+    },
+    {
+      "id": "EuroLeague-virtusplayersbeginreturningtothearcovegg",
+      "league": "EuroLeague",
+      "title": "Virtus, players begin returning to the Arcoveggio training facility tomorrow",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Some players will start returning to the Arcoveggio training facility tomorrow. Abass is already working to regain his game rhythm, while Lonati represents a potential option for the future. L'articolo Virtus, players begin returning to the Arcoveggio training facility tomorrow p",
+      "published": "2026-11-29T09:59:25.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/virtus-players-begin-returning-to-the-arcoveggio-training-facility-tomorrow/"
+    },
+    {
+      "id": "EuroLeague-maximaromacoachcotellitheeuroleagueisalo",
+      "league": "EuroLeague",
+      "title": "Maxima Roma, coach Cotelli: “The EuroLeague is a long way off, but we know our president is working on it”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The Maxima Roma head coach discusses the team's progress, its ambitions and the warm welcome he has received in the Italian capital. L'articolo Maxima Roma, coach Cotelli: “The EuroLeague is a long way off, but we know our president is working on it” proviene da Sportando .",
+      "published": "2026-11-29T09:29:07.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/maxima-roma-coach-cotelli-the-euroleague-is-a-long-way-off-but-we-know-our-president-is-working-on-it/"
+    },
+    {
+      "id": "EuroLeague-dzananmusaclearedforbosniasfibawindowaft",
+      "league": "EuroLeague",
+      "title": "Dzanan Musa cleared for Bosnia’s FIBA window after insurance fix",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "A sponsor has covered the necessary amount to allow the Dubai Basketball player to play against Lithuania The post Dzanan Musa cleared for Bosnia’s FIBA window after insurance fix appeared first on Eurohoops .",
+      "published": "2026-11-28T16:42:59.000Z",
+      "byline": "Eurohoops",
+      "tag": "Report",
+      "image": "https://images.eurohoops.net/2024/02/175b5af6-bandicam-2024-02-23-20-49-31-115.jpg",
+      "url": "https://www.eurohoops.net/en/fibawc/2042319/dzanan-musa-cleared-for-bosnias-fiba-window-after-insurance-fix/"
     },
     {
       "id": "EuroLeague-quinonesconfirmsmadridandbarcelonaintere",
@@ -46,19 +111,6 @@
       "tag": "Report",
       "image": "https://images.eurohoops.net/2026/11/73f294d0-lester-quinones-reacts-dominican-republic-at-colombia-world-cup-qualifiers-fiba.jpg",
       "url": "https://www.eurohoops.net/en/euroleague/2042247/lester-quinones-confirms-real-madrid-barcelona-interest-euroleague/"
-    },
-    {
-      "id": "EuroLeague-quionesfocusedonthenbabuteuroperemainsan",
-      "league": "EuroLeague",
-      "title": "Quiñones focused on the NBA, but Europe remains an option: “They’ve been calling me for two or three years”",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "The Dominican guard confirms contacts with several EuroLeague clubs, including Real Madrid and Barcelona. He makes no direct mention of Olimpia Milano, who were linked with the player in recent weeks. L'articolo Quiñones focused on the NBA, but Europe remains an option: “They’ve ",
-      "published": "2026-11-28T10:09:39.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/quinones-focused-on-the-nba-but-europe-remains-an-option-theyve-been-calling-me-for-two-or-three-years/"
     },
     {
       "id": "EuroLeague-murciaandholonsecureveteranguardsjoethom",
@@ -85,19 +137,6 @@
       "tag": "Report",
       "image": "https://images.eurohoops.net/2026/11/9a4057b0-giorgos-bartzokas-olympiacos-hapoel-tel-aviv.jpg",
       "url": "https://www.eurohoops.net/en/euroleague/2042044/panathinaikos-has-filed-two-complaints-against-olympiacos-and-bartzokas/"
-    },
-    {
-      "id": "EuroLeague-parisnadirhifinamedeuroleaguemvpofnovemb",
-      "league": "EuroLeague",
-      "title": "Paris’ Nadir Hifi named EuroLeague MVP of November",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "His three straight game-winners powered a perfect month for Paris The post Paris’ Nadir Hifi named EuroLeague MVP of November appeared first on Eurohoops .",
-      "published": "2026-11-27T13:08:51.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2024/12/06b60e7a-nadir-hifi-olympiacos-paris.jpg",
-      "url": "https://www.eurohoops.net/en/euroleague/2041828/pariss-nadir-hifi-named-euroleague-mvp-of-november/"
     }
   ],
   "leaders": {
@@ -10483,7 +10522,7 @@
     }
   ],
   "sectionsUpdatedAt": {
-    "news": "2026-11-28T15:19:44.981Z",
+    "news": "2026-11-29T15:22:03.883Z",
     "leaders": "2026-09-11T01:04:05.996Z",
     "playerStats": "2026-09-11T01:04:05.996Z"
   },

@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-11-28T15:18:07.020Z",
+  "fetchedAt": "2026-11-29T15:20:32.108Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -16331,156 +16331,6 @@
   },
   "games": [
     {
-      "id": "bl-506594",
-      "league": "BLeague",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T13:35:00+09:00",
-      "venue": null,
-      "city": null,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506594",
-      "home": {
-        "id": "720",
-        "name": "Shimane Susanoo Magic",
-        "abbr": "SHI",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "703",
-        "name": "Utsunomiya Brex",
-        "abbr": "UTS",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 69,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "bl-506590",
-      "league": "BLeague",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T14:05:00+09:00",
-      "venue": null,
-      "city": null,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506590",
-      "home": {
-        "id": "702",
-        "name": "Levanga Hokkaido",
-        "abbr": "LEV",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 107,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "1638",
-        "name": "Saga Ballooners",
-        "abbr": "SAG",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 70,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "bl-506591",
-      "league": "BLeague",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T14:05:00+09:00",
-      "venue": null,
-      "city": null,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506591",
-      "home": {
-        "id": "693",
-        "name": "Akita Northern Happinets",
-        "abbr": "AKI",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 82,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "700",
-        "name": "Osaka Evessa",
-        "abbr": "OSA",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 76,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "bl-506592",
-      "league": "BLeague",
-      "status": "live",
-      "statusDetail": "Live",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T14:05:00+09:00",
-      "venue": null,
-      "city": null,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506592",
-      "home": {
-        "id": "716",
-        "name": "Shinshu Brave Warriors",
-        "abbr": "SHI",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 20,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "712",
-        "name": "Ibaraki Robots",
-        "abbr": "IBA",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 0,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "bl-506593",
-      "league": "BLeague",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-15T19:35:00+09:00",
-      "venue": null,
-      "city": null,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506593",
-      "home": {
-        "id": "729",
-        "name": "Nagoya Diamond Dolphins",
-        "abbr": "NAG",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 73,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "726",
-        "name": "SunRockers Shibuya",
-        "abbr": "SUN",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 105,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
       "id": "bl-506595",
       "league": "BLeague",
       "status": "final",
@@ -20019,13 +19869,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-11-28T15:18:07.020Z",
-    "rosters": "2026-11-28T15:18:07.020Z",
-    "playerStats": "2026-11-28T15:18:07.020Z",
-    "standings": "2026-11-28T15:18:07.020Z",
-    "games": "2026-11-28T15:18:07.020Z",
+    "teams": "2026-11-29T15:20:32.108Z",
+    "rosters": "2026-11-29T15:20:32.108Z",
+    "playerStats": "2026-11-29T15:20:32.108Z",
+    "standings": "2026-11-29T15:20:32.108Z",
+    "games": "2026-11-29T15:20:32.108Z",
     "news": "2026-11-27T16:25:51.346Z",
-    "leaders": "2026-11-28T15:18:07.020Z"
+    "leaders": "2026-11-29T15:20:32.108Z"
   },
   "carriedOver": [
     "news"
