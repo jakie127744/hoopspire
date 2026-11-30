@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026",
-  "fetchedAt": "2026-11-29T15:20:41.759Z",
+  "fetchedAt": "2026-11-30T18:49:27.729Z",
   "sources": [
     {
       "name": "kbl.or.kr",
@@ -7125,36 +7125,6 @@
   },
   "games": [
     {
-      "id": "S49G01N73",
-      "league": "KBL",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-16T19:00:00+09:00",
-      "venue": "Jamsil Student Gymnasium",
-      "city": null,
-      "url": "https://www.kbl.or.kr/match/record/S49G01N73/20261116",
-      "home": {
-        "id": "seoul-sk-knights",
-        "name": "Seoul SK Knights",
-        "abbr": "SSK",
-        "logo": null,
-        "score": 92,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "ulsan-hyundai-mobis-phoebus",
-        "name": "Ulsan Hyundai Mobis Phoebus",
-        "abbr": "UHMP",
-        "logo": null,
-        "score": 76,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
       "id": "S49G01N74",
       "league": "KBL",
       "status": "final",
@@ -7457,8 +7427,8 @@
     {
       "id": "S50G01N7",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-11-30T12:00:00+09:00",
@@ -7470,7 +7440,7 @@
         "name": "소노",
         "abbr": "67",
         "logo": null,
-        "score": null,
+        "score": 72,
         "linescores": [],
         "leaders": []
       },
@@ -7479,7 +7449,7 @@
         "name": "정관장",
         "abbr": "57",
         "logo": null,
-        "score": null,
+        "score": 56,
         "linescores": [],
         "leaders": []
       }
@@ -7487,8 +7457,8 @@
     {
       "id": "S50G01N8",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-11-30T14:00:00+09:00",
@@ -7500,7 +7470,7 @@
         "name": "KCC",
         "abbr": "24",
         "logo": null,
-        "score": null,
+        "score": 60,
         "linescores": [],
         "leaders": []
       },
@@ -7509,7 +7479,7 @@
         "name": "한국가스공사",
         "abbr": "68",
         "logo": null,
-        "score": null,
+        "score": 73,
         "linescores": [],
         "leaders": []
       }
@@ -7517,8 +7487,8 @@
     {
       "id": "S50G01N9",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-11-30T16:00:00+09:00",
@@ -7530,7 +7500,7 @@
         "name": "SK",
         "abbr": "19",
         "logo": null,
-        "score": null,
+        "score": 81,
         "linescores": [],
         "leaders": []
       },
@@ -7539,7 +7509,7 @@
         "name": "LG",
         "abbr": "36",
         "logo": null,
-        "score": null,
+        "score": 83,
         "linescores": [],
         "leaders": []
       }
@@ -8953,6 +8923,96 @@
         "linescores": [],
         "leaders": []
       }
+    },
+    {
+      "id": "S50G01N24",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-22T13:00:00+09:00",
+      "venue": "경희대 선승관",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S50G01N24/20261222",
+      "home": {
+        "id": "kt",
+        "name": "KT",
+        "abbr": "18",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "sk",
+        "name": "SK",
+        "abbr": "19",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "S50G01N25",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-22T15:00:00+09:00",
+      "venue": "경희대 선승관",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S50G01N25/20261222",
+      "home": {
+        "id": "db",
+        "name": "DB",
+        "abbr": "28",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "-",
+        "name": "정관장",
+        "abbr": "57",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "S49G01N111",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-22T19:00:00+09:00",
+      "venue": "Jamsil Student Gymnasium",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S49G01N111/20261222",
+      "home": {
+        "id": "seoul-samsung-thunders",
+        "name": "Seoul Samsung Thunders",
+        "abbr": "SST",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "ulsan-hyundai-mobis-phoebus",
+        "name": "Ulsan Hyundai Mobis Phoebus",
+        "abbr": "UHMP",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
     }
   ],
   "news": [
@@ -9433,13 +9493,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-11-29T15:20:41.759Z",
-    "rosters": "2026-11-29T15:20:41.759Z",
-    "playerStats": "2026-11-29T15:20:41.759Z",
-    "standings": "2026-11-29T15:20:41.759Z",
-    "games": "2026-11-29T15:20:41.759Z",
+    "teams": "2026-11-30T18:49:27.729Z",
+    "rosters": "2026-11-30T18:49:27.729Z",
+    "playerStats": "2026-11-30T18:49:27.729Z",
+    "standings": "2026-11-30T18:49:27.729Z",
+    "games": "2026-11-30T18:49:27.729Z",
     "news": "2026-11-22T14:22:40.058Z",
-    "leaders": "2026-11-29T15:20:41.759Z"
+    "leaders": "2026-11-30T18:49:27.729Z"
   },
   "carriedOver": [
     "news"
