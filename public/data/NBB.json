@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-11-30T18:50:38.706Z",
+  "fetchedAt": "2026-12-02T01:48:56.157Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -15913,6 +15913,32 @@
   ],
   "news": [
     {
+      "id": "NBB-brasil-vence-o-m-xico-e-garante-vaga-na-",
+      "league": "NBB",
+      "title": "Brazil beats Mexico and secures a spot in the 2027 Basketball World Cup",
+      "originalTitle": "Brasil vence o México e garante vaga na Copa do Mundo de basquete de 2027",
+      "translatedFrom": "pt",
+      "description": "Brazil has qualified for the Men's Basketball World Cup, which will take place from August 27 to September 12, 2027, in Qatar. The national team secured its spot by beating Mexico 85-71 on Monday at Ibirapuera in São Paulo. The result secures an early spot for Coach A's team.",
+      "published": "2026-12-01T01:03:48.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/59hg401b1lK54yJEos596PNOIfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/m/VPhjnuSgGt6cWQ65nyfA/whatsapp-image-2026-11-30-at-23.01.57.jpeg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/11/30/brasil-vence-o-mexico-e-garante-vaga-na-copa-do-mundo-de-basquete-de-2027.ghtml"
+    },
+    {
+      "id": "NBB-flamengo-fecha-acordo-para-mandar-jogos-",
+      "league": "NBB",
+      "title": "Flamengo seals deal to host NBB games at Arena Niterói",
+      "originalTitle": "Flamengo fecha acordo para mandar jogos do NBB na Arena Niterói",
+      "translatedFrom": "pt",
+      "description": "Flamengo 73-84 Franca | Highlights | NBB 2025/26 Flamengo announced on Monday an agreement to host some basketball games at Arena Niterói in the Rio Metropolitan Region. As a result, the games against Osasco and Pinheiros at the end of December are confirmed for the arena.",
+      "published": "2026-11-30T22:06:25.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/H6O9HdoHgxJLKVo6N1W4UTXeuCw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/e/kv3RGeQ42Bz3lTwj50Tg/flamengo-arena-niteroi.jpeg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/11/30/flamengo-fecha-acordo-para-mandar-jogos-do-nbb-na-arena-niteroi.ghtml"
+    },
+    {
       "id": "NBB-brasil-vence-os-eua-em-ibirapuera-lotado",
       "league": "NBB",
       "title": "Brazil beats the U.S. in a packed Ibirapuera and moves closer to a spot in the Basketball World Cup",
@@ -16080,32 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/MpnRpPrdCxajRazl266xWod9HTk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/9/UAW9FrRMKBwsLy0gQIxA/captura-de-tela-2026-11-14-005724.png",
       "url": "https://ge.globo.com/basquete/noticia/2026/11/14/flamengo-atropela-paisas-na-estreia-das-quartas-de-final-da-liga-sul-americana-de-basquete.ghtml"
-    },
-    {
-      "id": "NBB-nbb-pato-basquete-vence-o-caxias-do-sul-",
-      "league": "NBB",
-      "title": "NBB: Pato Basquete beats Caxias do Sul in a game decided on the last shot",
-      "originalTitle": "NBB: Pato Basquete vence o Caxias do Sul em jogo decidido no último arremesso",
-      "translatedFrom": "pt",
-      "description": "Pato Basquete beats Botafogo by one point in the NBB With excitement right up to the last shot, Pato Basquete beat Caxias do Sul 79-77 at the Sesi Gymnasium in Caxias do Sul in the Novo Basquete Brasil (NBB) 2026/2027. The Paraná team trailed for most of the game and...",
-      "published": "2026-11-13T01:13:43.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/O1KrGGOpv2GEIRI3bw3DJPd2MKg=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/H/Y/lFevInSDiWwloMy2mrjw/whatsapp-image-2026-11-12-at-21.58.51.jpeg",
-      "url": "https://ge.globo.com/pr/basquete/nbb/noticia/2026/11/12/nbb-pato-basquete-vence-o-caxias-do-sul-em-jogo-decidido-no-ultimo-arremesso.ghtml"
-    },
-    {
-      "id": "NBB-franca-domina-segundo-tempo-vence-botafo",
-      "league": "NBB",
-      "title": "Franca dominates the second half, beats Botafogo, and wraps up its Rio series with a perfect record",
-      "originalTitle": "Franca domina segundo tempo, vence Botafogo e fecha sequência no Rio com 100%",
-      "translatedFrom": "pt",
-      "description": "In Rio de Janeiro (RJ), Franca beats Flamengo and wins its first away game in the NBB. Sesi Franca defeated Botafogo 83-60 on Thursday night at the Oscar Zelaya Arena in the NBB. As a result, the team from São Paulo secured two consecutive victories in Rio de Janeiro, having also defeated Flamengo.",
-      "published": "2026-11-13T00:59:57.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/CoPYCljvfMweN4BPUTcRli3uP2U=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Q/G/ZrX5jUSEiMhsTUVj21vA/foto-wallacelima-11-3-.jpg",
-      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/11/12/franca-domina-segundo-tempo-vence-botafogo-e-fecha-sequencia-no-rio-com-100percent.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-11-30T18:50:38.706Z",
-    "news": "2026-11-30T18:50:38.706Z"
+    "games": "2026-12-02T01:48:56.157Z",
+    "news": "2026-12-02T01:48:56.157Z"
   },
   "carriedOver": [
     "teams",

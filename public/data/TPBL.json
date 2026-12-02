@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-11-30T18:50:29.432Z",
+  "fetchedAt": "2026-12-02T01:48:42.489Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -4497,6 +4497,58 @@
   ],
   "news": [
     {
+      "id": "TPBL-570",
+      "league": "TPBL",
+      "title": "December 1, 2026 Player Transfers",
+      "originalTitle": "2026.12.01 球員異動",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-01T10:39:01.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/570/CuftI1yeKTSTAj8If5Rgx1j3woqL03kOqqg4iGEt.png?20261201184321",
+      "url": "https://tpbl.basketball/news/570"
+    },
+    {
+      "id": "TPBL-569",
+      "league": "TPBL",
+      "title": "🥇 | Best-performing player in a week | 🦁 Drew 🤫",
+      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦁 德魯 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-01T09:05:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/569/rXnQCqCwHAqYrt1UTrjpmkTFLAxU2tble1nnKDTU.jpg?20261201161808",
+      "url": "https://tpbl.basketball/news/569"
+    },
+    {
+      "id": "TPBL-568",
+      "league": "TPBL",
+      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🦄 Chen Zhenjie FOR REAL 🤫",
+      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦄 陳振傑 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-01T09:04:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/568/qrE85hBwWbyiWOYRr4dHooOLSB9Kt0kZj1CboBzl.jpg?20261201161705",
+      "url": "https://tpbl.basketball/news/568"
+    },
+    {
+      "id": "TPBL-567",
+      "league": "TPBL",
+      "title": "TPBL Joins Forces with Seven Teams to Launch the \"FOR REAL LOVE Spreading Happiness\" Christmas Initiative. The main visual was unveiled today, inviting fans to convey their sentiments through gifts and handwritten greetings.",
+      "originalTitle": "TPBL 攜手七支球團啟動「FOR REAL LOVE傳遞幸福」聖誕企劃 主視覺今日公開 邀球迷以禮物與手寫祝福傳遞心意",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-01T05:07:24.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/567/L2zuKWGtT9btkoQCN348D5eimP5tjYDkhvyKJwPt.jpg?20261201131057",
+      "url": "https://tpbl.basketball/news/567"
+    },
+    {
       "id": "TPBL-564",
       "league": "TPBL",
       "title": "November 29, 2026 League Announcement - Postponed Match Information",
@@ -4599,58 +4651,6 @@
       "tag": "League",
       "image": "https://assets.tpbl.basketball/production/posts/539/66knnX0NNMa0lwtpOU6xmLkwcemHt2VLFWyBQiO5.png?20261112153949",
       "url": "https://tpbl.basketball/news/539"
-    },
-    {
-      "id": "TPBL-532",
-      "league": "TPBL",
-      "title": "🥇 | Best-performing player 🛡️ in a week 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🛡️ 馬利 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-10T06:34:23.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/532/1AioFAcWfOPW7eSuLCzGYYCeUgUcWApaFS5aUiYR.jpg?20261110143546",
-      "url": "https://tpbl.basketball/news/532"
-    },
-    {
-      "id": "TPBL-531",
-      "league": "TPBL",
-      "title": "🥇 | Best-performing player in a single week 🛡️ Lin Tingqian 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🛡️ 林庭謙 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-10T06:09:16.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/531/CsuBWSfhuuBP1iCdyVVCwvT6WN1TFEn0f8FJIsMx.jpg?20261110143400",
-      "url": "https://tpbl.basketball/news/531"
-    },
-    {
-      "id": "TPBL-553",
-      "league": "TPBL",
-      "title": "Lin Ting-Chien scored a game-high 29 points, reaching over 100 points for two consecutive games. The Taipei Mars defeated the Leopards to secure their second consecutive victory.",
-      "originalTitle": "林庭謙攻下全場最高29分 連續兩場得分破百 臺北戰神擊敗雲豹拿下二連勝",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-08T13:00:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/541/kWczlKfN6qgeJOAWGv9FvZpBXgtG4SvK0xZCaAyx.jpg?20261112174710",
-      "url": "https://tpbl.basketball/news/553"
-    },
-    {
-      "id": "TPBL-552",
-      "league": "TPBL",
-      "title": "Taipei Fubon Braves' Home Opener: First Win of the Season with All Five Starters Scoring Double-Digits, Defeating the Taichung Dreamers 103-90",
-      "originalTitle": "臺北戰神主場開幕戰 本季首勝開張 全隊五人得分上雙 以103比90擊敗夢想家",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-07T13:00:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/538/oNyzPmHewPALYA6K7xJuAjR29DjJE44nFLBkjKvG.jpg?20261112174142",
-      "url": "https://tpbl.basketball/news/552"
     }
   ],
   "leaders": {
@@ -5116,12 +5116,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-11-30T18:50:29.432Z",
-    "rosters": "2026-11-30T18:50:29.432Z",
-    "playerStats": "2026-11-30T18:50:29.432Z",
-    "standings": "2026-11-30T18:50:29.432Z",
-    "games": "2026-11-30T18:50:29.432Z",
-    "news": "2026-11-30T18:50:29.432Z",
-    "leaders": "2026-11-30T18:50:29.432Z"
+    "teams": "2026-12-02T01:48:42.489Z",
+    "rosters": "2026-12-02T01:48:42.489Z",
+    "playerStats": "2026-12-02T01:48:42.489Z",
+    "standings": "2026-12-02T01:48:42.489Z",
+    "games": "2026-12-02T01:48:42.489Z",
+    "news": "2026-12-02T01:48:42.489Z",
+    "leaders": "2026-12-02T01:48:42.489Z"
   }
 }

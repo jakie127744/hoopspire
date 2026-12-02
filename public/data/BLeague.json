@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-11-30T18:49:18.655Z",
+  "fetchedAt": "2026-12-02T01:47:30.497Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -23,8 +23,7 @@
   "notes": [
     "player stats from bleague.jp (338 players)",
     "Leaders require at least 8 games played.",
-    "standings from bleague.jp (2026-27)",
-    "Kept the previous run's news — the source returned nothing this time."
+    "standings from bleague.jp (2026-27)"
   ],
   "teams": [
     {
@@ -16331,36 +16330,6 @@
   },
   "games": [
     {
-      "id": "bl-506601",
-      "league": "BLeague",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-17T19:05:00+09:00",
-      "venue": null,
-      "city": null,
-      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506601",
-      "home": {
-        "id": "2488",
-        "name": "Nagasaki Velca",
-        "abbr": "NAG",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 86,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "728",
-        "name": "SeaHorses Mikawa",
-        "abbr": "SEA",
-        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": 69,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
       "id": "bl-506602",
       "league": "BLeague",
       "status": "final",
@@ -19213,17 +19182,17 @@
   ],
   "news": [
     {
-      "id": "BLeague-dwightramosleadsasiaallstarsaftertopping",
+      "id": "BLeague-bleaguesgrowthunderpinsjapansworldcupqua",
       "league": "BLeague",
-      "title": "Dwight Ramos leads Asia All-Stars after topping Japan B.League votes",
+      "title": "B.League’s growth underpins Japan’s World Cup qualification",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "MANILA, Philippines—Levanga Hokkaido’s Filipino import Dwight Ramos will captain the Asia All-Stars at the 2027 Japan B.League All-Star Week after emerging as the team’s top vote-getter. The B.League announced Thursday that Ramos will lead the Asia All-Stars in the Sports Depo Al",
-      "published": "2026-11-26T16:50:33.000Z",
+      "description": "Despite the absence of U.S.-based stars Rui Hachimura and Yuki Kawamura, Japan’s men’s basketball team was confident of securing Fiba 2027 World Cup qualification with back-to-back road wins in the latest window, guard Yudai Baba said. Coach Dai Oketani’s team, comprised entirely",
+      "published": "2026-12-01T15:35:57.000Z",
       "byline": "Inquirer Sports",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/09/0T1A9797.jpg",
-      "url": "https://sports.inquirer.net/708727/dwight-ramos-leads-asia-all-stars-after-topping-japan-b-league-votes"
+      "image": "https://sports.inquirer.net/files/2026/12/gr6njlkz4mxdlbta6fbh.jpeg",
+      "url": "https://sports.inquirer.net/709487/b-leagues-growth-underpins-japans-world-cup-qualification"
     }
   ],
   "leaders": {
@@ -19689,15 +19658,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-11-30T18:49:18.655Z",
-    "rosters": "2026-11-30T18:49:18.655Z",
-    "playerStats": "2026-11-30T18:49:18.655Z",
-    "standings": "2026-11-30T18:49:18.655Z",
-    "games": "2026-11-30T18:49:18.655Z",
-    "news": "2026-11-27T16:25:51.346Z",
-    "leaders": "2026-11-30T18:49:18.655Z"
-  },
-  "carriedOver": [
-    "news"
-  ]
+    "teams": "2026-12-02T01:47:30.497Z",
+    "rosters": "2026-12-02T01:47:30.497Z",
+    "playerStats": "2026-12-02T01:47:30.497Z",
+    "standings": "2026-12-02T01:47:30.497Z",
+    "games": "2026-12-02T01:47:30.497Z",
+    "news": "2026-12-02T01:47:30.497Z",
+    "leaders": "2026-12-02T01:47:30.497Z"
+  }
 }
