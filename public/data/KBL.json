@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026",
-  "fetchedAt": "2026-12-02T01:47:40.737Z",
+  "fetchedAt": "2026-12-03T06:43:35.203Z",
   "sources": [
     {
       "name": "kbl.or.kr",
@@ -24,8 +24,7 @@
     "standings from api.kbl.or.kr (2026-2027)",
     "rosters: https://api.kbl.or.kr/player/list?teamCode=seoul-samsung-thunders — HTTP 404",
     "player stats from api.kbl.or.kr (S49G01, 77 games)",
-    "Leaders require at least 6 games played.",
-    "Kept the previous run's news — the source returned nothing this time."
+    "Leaders require at least 6 games played."
   ],
   "teams": [
     {
@@ -7125,36 +7124,6 @@
   },
   "games": [
     {
-      "id": "S49G01N75",
-      "league": "KBL",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-18T19:00:00+09:00",
-      "venue": "Jamsil Student Gymnasium",
-      "city": null,
-      "url": "https://www.kbl.or.kr/match/record/S49G01N75/20261118",
-      "home": {
-        "id": "seoul-samsung-thunders",
-        "name": "Seoul Samsung Thunders",
-        "abbr": "SST",
-        "logo": null,
-        "score": 94,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "changwon-lg-sakers",
-        "name": "Changwon LG Sakers",
-        "abbr": "CLS",
-        "logo": null,
-        "score": 88,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
       "id": "S49G01N76",
       "league": "KBL",
       "status": "final",
@@ -7577,8 +7546,8 @@
     {
       "id": "S50G01N13",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-12-02T12:00:00+09:00",
@@ -7590,7 +7559,7 @@
         "name": "현대모비스",
         "abbr": "31",
         "logo": null,
-        "score": null,
+        "score": 78,
         "linescores": [],
         "leaders": []
       },
@@ -7599,7 +7568,7 @@
         "name": "한국가스공사",
         "abbr": "68",
         "logo": null,
-        "score": null,
+        "score": 82,
         "linescores": [],
         "leaders": []
       }
@@ -7607,8 +7576,8 @@
     {
       "id": "S50G01N14",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-12-02T14:00:00+09:00",
@@ -7620,7 +7589,7 @@
         "name": "KCC",
         "abbr": "24",
         "logo": null,
-        "score": null,
+        "score": 61,
         "linescores": [],
         "leaders": []
       },
@@ -7629,7 +7598,7 @@
         "name": "KT",
         "abbr": "18",
         "logo": null,
-        "score": null,
+        "score": 76,
         "linescores": [],
         "leaders": []
       }
@@ -7637,8 +7606,8 @@
     {
       "id": "S50G01N15",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-12-02T16:00:00+09:00",
@@ -7650,7 +7619,7 @@
         "name": "DB",
         "abbr": "28",
         "logo": null,
-        "score": null,
+        "score": 66,
         "linescores": [],
         "leaders": []
       },
@@ -7659,7 +7628,7 @@
         "name": "상무",
         "abbr": "29",
         "logo": null,
-        "score": null,
+        "score": 87,
         "linescores": [],
         "leaders": []
       }
@@ -9013,21 +8982,81 @@
         "linescores": [],
         "leaders": []
       }
+    },
+    {
+      "id": "S49G01N113",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-24T19:00:00+09:00",
+      "venue": "Busan Sajik Gymnasium",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S49G01N113/20261224",
+      "home": {
+        "id": "busan-kcc-egis",
+        "name": "Busan KCC Egis",
+        "abbr": "BKE",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "wonju-db-promy",
+        "name": "Wonju DB Promy",
+        "abbr": "WDP",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "S49G01N114",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-24T19:00:00+09:00",
+      "venue": "Suwon KT Sonicboom Arena",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S49G01N114/20261224",
+      "home": {
+        "id": "suwon-kt-sonicboom",
+        "name": "Suwon KT Sonicboom",
+        "abbr": "SKS",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "anyang-jung-kwan-jang",
+        "name": "Anyang Jung Kwan Jang",
+        "abbr": "AJKJ",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
     }
   ],
   "news": [
     {
-      "id": "KBL-1",
+      "id": "KBL-kbl",
       "league": "KBL",
-      "title": "Hyundai Mobis → Seung-woo Kim, Kogas → Joo-young Lee, Samsung → Joo-eon Sim, Sono → Seong-hee Woo. Behind the scenes of the first-round draft. There were shocking rumors and sudden changes.",
-      "originalTitle": "현대모비스→김승우, 가스공사→이주영, 삼성→심주언, 소노→우성희. 1라운드 지명 비하인드. 충격적 소문&급선회 있었다",
+      "title": "The KBL league, which is resuming with the slogan 'The break is over, the heat is on again,' has been attracting attention since its start… Numerous 'Different Dreams' matches between fierce competitors for the top and middle positions are taking place.",
+      "originalTitle": "'휴식 끝, 열전 어게인'재개하는 KBL리그 시작부터 관심 쏠쏠…치열한 선두-중위권 경쟁팀 '동상이몽' 매치 속출",
       "translatedFrom": "ko",
-      "description": "There were no surprises. The first round went as expected, except for Goyang Sono. The 2026 KBL Rookie Draft was held on the 20th at Jamsil Students' Gymnasium. A record-high 30 players were selected. The first round, which received the most attention, went as expected. Suwon KT selected Dong-geun Lee (Korea University) as the first overall pick. He is a multi-position forward with outstanding athleticism. KT had already",
-      "published": "2026-11-22T05:04:17.000Z",
+      "description": "The 2026–2027 men's professional basketball season is gearing up again after the international break. During the break of at least two weeks, each team spent valuable time on reorganizing their lineups, including much-needed rest, recovery of injured players, and strengthening their roster with new players. Before the break, the league was buzzing with Seoul Samsung's surge to the top and fierce competition in the middle of the standings. Now, attention is focused on whether the break will bring about a change in the standings.",
+      "published": "2026-12-02T22:21:37.000Z",
       "byline": "Chosun",
       "tag": "Report",
-      "image": "https://www.chosun.com/resizer/v2/G5TDMYTBGJRWIMRRHE3TMYJXGU.jpg?auth=a75c5c921928a73af4278c0744059cda571da660a36497eb9f6808de8a9b2cef&smart=true&width=700&height=393",
-      "url": "https://www.chosun.com/sports/basketball/2026/11/22/MIYWKZRUMQ4WEZBRGYZWGNZRHE/"
+      "image": "https://www.chosun.com/resizer/v2/GU4GENBSG4YDKZRUHBRDQYTGME.jpg?auth=e994476fcbb13f13fbf9556e1c97a156d8aa8652f5cd736c13efa7c468111cfd&smart=true&width=700&height=466",
+      "url": "https://www.chosun.com/sports/basketball/2026/12/03/GQYDKNJTHEZDMZRXG5QTEMZSMI/"
     }
   ],
   "leaders": {
@@ -9493,15 +9522,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-02T01:47:40.737Z",
-    "rosters": "2026-12-02T01:47:40.737Z",
-    "playerStats": "2026-12-02T01:47:40.737Z",
-    "standings": "2026-12-02T01:47:40.737Z",
-    "games": "2026-12-02T01:47:40.737Z",
-    "news": "2026-11-22T14:22:40.058Z",
-    "leaders": "2026-12-02T01:47:40.737Z"
-  },
-  "carriedOver": [
-    "news"
-  ]
+    "teams": "2026-12-03T06:43:35.203Z",
+    "rosters": "2026-12-03T06:43:35.203Z",
+    "playerStats": "2026-12-03T06:43:35.203Z",
+    "standings": "2026-12-03T06:43:35.203Z",
+    "games": "2026-12-03T06:43:35.203Z",
+    "news": "2026-12-03T06:43:35.203Z",
+    "leaders": "2026-12-03T06:43:35.203Z"
+  }
 }
