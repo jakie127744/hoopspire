@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-04T14:35:27.843Z",
+  "fetchedAt": "2026-12-05T15:26:35.231Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,64 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-04-caxias-do-cearense",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-04T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "caxias-do",
+        "name": "Caxias do",
+        "abbr": "CAX",
+        "logo": null,
+        "score": 84,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "cearense",
+        "name": "Cearense",
+        "abbr": "CEA",
+        "logo": null,
+        "score": 66,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-04-u-corinth--unifacisa",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-04T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "u-corinth-",
+        "name": "U.Corinth.",
+        "abbr": "U.C",
+        "logo": null,
+        "score": 64,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "unifacisa",
+        "name": "UniFacisa",
+        "abbr": "UNI",
+        "logo": null,
+        "score": 74,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-03-paulist--osasco",
       "league": "NBB",
       "status": "final",
@@ -15851,64 +15909,6 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-21-sesi-fra--mogi",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-21T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sesi-fra-",
-        "name": "Sesi/Fra.",
-        "abbr": "SES",
-        "logo": null,
-        "score": 90,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "mogi",
-        "name": "Mogi",
-        "abbr": "MOG",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-21-pato-paulist-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-21T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 80,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-04T14:35:27.843Z",
-    "news": "2026-12-04T14:35:27.843Z"
+    "games": "2026-12-05T15:26:35.231Z",
+    "news": "2026-12-05T15:26:35.231Z"
   },
   "carriedOver": [
     "teams",
