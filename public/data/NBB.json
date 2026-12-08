@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-07T18:57:38.775Z",
+  "fetchedAt": "2026-12-08T17:58:12.396Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,35 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-07-cruzeiro-sao-jose",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-07T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "cruzeiro",
+        "name": "Cruzeiro",
+        "abbr": "CRU",
+        "logo": null,
+        "score": 89,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "sao-jose",
+        "name": "Sao Jose",
+        "abbr": "SAO",
+        "logo": null,
+        "score": 79,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-05-paulist--pinheiros",
       "league": "NBB",
       "status": "final",
@@ -15880,38 +15909,22 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-22-u-corinth--minas",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-22T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "u-corinth-",
-        "name": "U.Corinth.",
-        "abbr": "U.C",
-        "logo": null,
-        "score": 71,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "minas",
-        "name": "Minas",
-        "abbr": "MIN",
-        "logo": null,
-        "score": 88,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-gui-santos-entra-no-top-6-de-brasileiros",
+      "league": "NBB",
+      "title": "Gui Santos enters the top 6 Brazilians with the most points in the NBA, and Curry shines on his return",
+      "originalTitle": "Gui Santos entra no top 6 de brasileiros com mais pontos na NBA, e Curry brilha em retorno",
+      "translatedFrom": "pt",
+      "description": "Stephen Curry returns from injury and scores 47 points for the Warriors in the NBA. Gui Santos has reached another important milestone in the NBA. On Monday night, the 24-year-old Brazilian overtook Cristiano Felício and took sixth place in the ranking of the country's top scorers in the history of the American league.",
+      "published": "2026-12-08T06:17:10.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/JhjEn2pli0sYkRHqQerbGowM0K0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/t/YnuQpvTzaLhxwjPqTFrA/2026-12-08t015952z-63669949-mt1usatoday30540781-rtrmadp-3-nba-golden-state-warriors-at-new-orleans-pelicans.jpg",
+      "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/08/gui-santos-entra-no-top-6-de-brasileiros-com-mais-pontos-na-historia-da-nba.ghtml"
+    },
     {
       "id": "NBB-mogi-perde-para-o-nacional-uru-na-prorro",
       "league": "NBB",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/aUrMwRBZpRKyCedgre7FElCVA5I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/o/hC9OyRRWiD9JTy3SnURg/afp-20261117-2305464118-v1-highres-goldenstatewarriorsvneworleanspelicans.jpg",
       "url": "https://ge.globo.com/basquete/nba/noticia/2026/11/17/gui-santos-se-torna-o-setimo-brasileiro-a-marcar-mais-de-1000-pontos-na-nba-veja-lista.ghtml"
-    },
-    {
-      "id": "NBB-doncic-desenha-a-pr-pria-jogada-marca-43",
-      "league": "NBB",
-      "title": "Dončić designs his own play, scores 43 points, and leads the Lakers to their eighth consecutive win",
-      "originalTitle": "Doncic desenha a própria jogada, marca 43 pontos e lidera oitava vitória seguida dos Lakers",
-      "translatedFrom": "pt",
-      "description": "Highlights | Phoenix Suns 123-131 Los Angeles Lakers | NBA 2026/2027 Luka Dončić once again showed that he will be a strong candidate for MVP of the season. Last Sunday, the star scored 43 points and led the Los Angeles Lakers to a 131-123 victory over the Phoenix Suns, their eighth consecutive win.",
-      "published": "2026-11-16T11:31:59.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/FXSN34aN75fg75te9dw_0Qq7qlU=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/i/z/OiwwYeTGGv8bFL6uFaKQ/luka.jpg",
-      "url": "https://ge.globo.com/basquete/nba/noticia/2026/11/16/doncic-desenha-a-propria-jogada-marca-43-pontos-e-lidera-oitava-vitoria-seguida-dos-lakers.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-07T18:57:38.775Z",
-    "news": "2026-12-07T18:57:38.775Z"
+    "games": "2026-12-08T17:58:12.396Z",
+    "news": "2026-12-08T17:58:12.396Z"
   },
   "carriedOver": [
     "teams",

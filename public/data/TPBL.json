@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-07T18:57:24.464Z",
+  "fetchedAt": "2026-12-08T17:58:00.291Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -4851,6 +4851,84 @@
   ],
   "news": [
     {
+      "id": "TPBL-577",
+      "league": "TPBL",
+      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 👑 Landers Nolley II FOR REAL 🤫",
+      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 👑 努利（Landers Nolley II）𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-08T06:11:28.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/577/UVMFXLS8KhSnbKSuypsJlyilidbzs20VvxvFhaTj.jpg?20261208141234",
+      "url": "https://tpbl.basketball/news/577"
+    },
+    {
+      "id": "TPBL-576",
+      "league": "TPBL",
+      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🔱 Su Wen-Ju FOR REAL 🤫",
+      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🔱 蘇文儒 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-08T06:10:09.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/576/3vQ9YRvpTOUsdmsf4gQpaiQLDgJBFqiZ4wrzGfyD.jpg?20261208141123",
+      "url": "https://tpbl.basketball/news/576"
+    },
+    {
+      "id": "TPBL-575",
+      "league": "TPBL",
+      "title": "🏆 AWARDS FOR REAL｜LEXAR TPBL November–December Best Import Player 🔱 Kaohsiung Aquas Rosco Allen",
+      "originalTitle": "🏆 𝐀𝐖𝐀𝐑𝐃𝐒 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋｜LEXAR TPBL 10 - 11 月最佳外援 🔱 高雄全家海神 洛斯柯（Rosco Allen）",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-07T07:05:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/575/OD4BzGzpadbNQfd3fxktHDmzqX1HUJwyoMRnJyF3.jpg?20261208103225",
+      "url": "https://tpbl.basketball/news/575"
+    },
+    {
+      "id": "TPBL-574",
+      "league": "TPBL",
+      "title": "🏆 AWARDS FOR REAL｜LEXAR TPBL October–November MVP 🛡️ Taipei Taishin Mars Lin Ting-Chien",
+      "originalTitle": "🏆 𝐀𝐖𝐀𝐑𝐃𝐒 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋｜LEXAR TPBL 10 - 11 月 MVP 🛡️ 臺北台新戰神 林庭謙",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-07T07:00:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/574/U8XdpzlZuhBzK7IDSuNXqcD5QstvwMRKJ5j946x4.jpg?20261208103038",
+      "url": "https://tpbl.basketball/news/574"
+    },
+    {
+      "id": "TPBL-579",
+      "league": "TPBL",
+      "title": "The Lioneers secured two consecutive home victories, defeating the New Taipei CTBC DEA by a 9-point margin.",
+      "originalTitle": "攻城獅收下主場二連勝 9分差擊退新北中信特攻",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-06T13:00:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/573/XMhYyV5H7nz5064FnyvkFrppIL7ZAe2YcW0xtZcD.jpg?20261206212417",
+      "url": "https://tpbl.basketball/news/579"
+    },
+    {
+      "id": "TPBL-578",
+      "league": "TPBL",
+      "title": "Fighting with the power of Sister Lisa, the Lioneers defeated the Taipei Mars by a 4-point margin.",
+      "originalTitle": "帶著Lisa姐的力量拚戰 攻城獅4分差擊退臺北台新戰神",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-05T13:00:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/572/iuvdUXlDMdKubUSXk5z8BBJDLdX8a7z89A5OjRlC.jpg?20261205220725",
+      "url": "https://tpbl.basketball/news/578"
+    },
+    {
       "id": "TPBL-571",
       "league": "TPBL",
       "title": "[100 Reasons to Love Basketball Vol. 042] Su Wen-ru: The unseen efforts will eventually become your own light",
@@ -4927,84 +5005,6 @@
       "tag": "League",
       "image": "https://assets.tpbl.basketball/production/posts/564/tXs9IrxOWUIHutYkkHwwpLIGn09NkOT6s2cB2CDU.png?20261129134559",
       "url": "https://tpbl.basketball/news/564"
-    },
-    {
-      "id": "TPBL-563",
-      "league": "TPBL",
-      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🔱 Calvin FOR REAL 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🔱 加爾文 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-24T06:06:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/563/fNY0W89mobhoRf8XAyLhvQb4rTDRafsjZEllfKrj.jpg?20261124115023",
-      "url": "https://tpbl.basketball/news/563"
-    },
-    {
-      "id": "TPBL-562",
-      "league": "TPBL",
-      "title": "🥇 | Best-performing player in a week ⚡️ Abbasi 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 ⚡️ 阿巴西 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-24T06:05:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/562/UUBMjNEIHaGRnfEHleJy30LbIBhZMTRMBrgTd8Mr.jpg?20261124114837",
-      "url": "https://tpbl.basketball/news/562"
-    },
-    {
-      "id": "TPBL-561",
-      "league": "TPBL",
-      "title": "11/23/2026 Player Transfers",
-      "originalTitle": "2026.11.23 球員異動",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-23T07:14:46.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/561/uCf4bAeiZ8KlhtYoB7j3ADF2unJjz1u1GmwnguDT.png?20261123151612",
-      "url": "https://tpbl.basketball/news/561"
-    },
-    {
-      "id": "TPBL-546",
-      "league": "TPBL",
-      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 👑 Craig FOR REAL 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 👑 克雷格 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-17T06:11:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/546/w3K4kerfalModoPdMN1zH9ILPeIjvfaomJoSsbEl.jpg?20261117105714",
-      "url": "https://tpbl.basketball/news/546"
-    },
-    {
-      "id": "TPBL-545",
-      "league": "TPBL",
-      "title": "🥇 | Best-performing player in a single week 👑 Lin Shuwei 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 👑 林書緯 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-17T06:10:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/545/dTbB8I2aNUjO18ZR7rd0EuJSIzDiZKWLKU2amkfS.jpg?20261117105539",
-      "url": "https://tpbl.basketball/news/545"
-    },
-    {
-      "id": "TPBL-544",
-      "league": "TPBL",
-      "title": "[100 Reasons to Love Basketball Vol. 041】Jiahao Wei: You don't have to be ready to start. Learn to face your imperfect self.",
-      "originalTitle": "【一百種喜歡籃球的原因 Vol. 041】魏嘉豪：不必準備好才開始，學著面對不完美的自己",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-13T06:56:53.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/544/MAzGiH4eThVZVC4w8yPS2DxmvmHLEsyj4WCbKsvM.jpg?20261113150337",
-      "url": "https://tpbl.basketball/news/544"
     }
   ],
   "leaders": {
@@ -5470,12 +5470,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-07T18:57:24.464Z",
-    "rosters": "2026-12-07T18:57:24.464Z",
-    "playerStats": "2026-12-07T18:57:24.464Z",
-    "standings": "2026-12-07T18:57:24.464Z",
-    "games": "2026-12-07T18:57:24.464Z",
-    "news": "2026-12-07T18:57:24.464Z",
-    "leaders": "2026-12-07T18:57:24.464Z"
+    "teams": "2026-12-08T17:58:00.291Z",
+    "rosters": "2026-12-08T17:58:00.291Z",
+    "playerStats": "2026-12-08T17:58:00.291Z",
+    "standings": "2026-12-08T17:58:00.291Z",
+    "games": "2026-12-08T17:58:00.291Z",
+    "news": "2026-12-08T17:58:00.291Z",
+    "leaders": "2026-12-08T17:58:00.291Z"
   }
 }
