@@ -1,7 +1,7 @@
 {
   "league": "CBA",
   "season": "2026",
-  "fetchedAt": "2026-12-08T17:57:47.728Z",
+  "fetchedAt": "2026-12-09T20:21:45.520Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -16229,6 +16229,35 @@
   },
   "games": [
     {
+      "id": "ab-CBA-2026-12-08-shandong-guangsha",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-08T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "shandong",
+        "name": "Shandong",
+        "abbr": "SHA",
+        "logo": null,
+        "score": 101,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "guangsha",
+        "name": "Guangsha",
+        "abbr": "GUA",
+        "logo": null,
+        "score": 94,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-CBA-2026-12-07-beijing-sichuan",
       "league": "CBA",
       "status": "final",
@@ -18489,51 +18518,9 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-CBA-2026-10-21-qingdao-liaoning",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-21T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "qingdao",
-        "name": "Qingdao",
-        "abbr": "QIN",
-        "logo": null,
-        "score": 93,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "liaoning",
-        "name": "Liaoning",
-        "abbr": "LIA",
-        "logo": null,
-        "score": 97,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
-    {
-      "id": "CBA-chinesediverquanhongchandazzlesonsnowspa",
-      "league": "CBA",
-      "title": "Chinese diver Quan Hongchan dazzles on snow, sparking speculation about Winter Olympic run",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Already a triple Olympic gold medallist, China diving star Quan Hongchan has set social media tongues wagging with her skills on snow, raising questions over whether her future lies on the mountain and not the pool. The 19-year-old posted pictures of herself hitting the slopes in",
-      "published": "2026-12-08T09:37:12.000Z",
-      "byline": "South China Morning Post",
-      "tag": "Report",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/0284a634-face-4a68-9ecc-2fdadedeec83_1e713872.jpg?itok=VD1cDV05&v=1796718973",
-      "url": "https://www.scmp.com/sport/china/article/3377271/chinese-diver-quan-hongchan-dazzles-snow-sparking-speculation-about-winter-olympic-run"
-    },
     {
       "id": "CBA-chinasparaathletehuangzenglibreakswomens",
       "league": "CBA",
@@ -19016,8 +19003,8 @@
     "playerStats": "2026-09-20T00:20:07.377Z",
     "leaders": "2026-09-20T00:20:07.377Z",
     "standings": "2026-09-20T00:20:07.377Z",
-    "games": "2026-12-08T17:57:47.728Z",
-    "news": "2026-12-08T17:57:47.728Z"
+    "games": "2026-12-09T20:21:45.520Z",
+    "news": "2026-12-09T20:21:45.520Z"
   },
   "carriedOver": [
     "teams",

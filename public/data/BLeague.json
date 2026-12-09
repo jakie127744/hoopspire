@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-12-08T17:56:44.343Z",
+  "fetchedAt": "2026-12-09T20:19:53.687Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -3623,7 +3623,7 @@
         "name": "Dejon Jarreau",
         "nameLocal": "デジョン・ジャロウ",
         "jersey": "77",
-        "position": "SG/SF",
+        "position": "PG/SG",
         "height": null,
         "weight": null,
         "age": null,
@@ -4440,6 +4440,18 @@
         "nameLocal": "松本 健児リオン",
         "jersey": "1",
         "position": "SG",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1772175995/files/user/common/img/logo/2026/m/nv.png"
+      },
+      {
+        "id": "51000730",
+        "name": "Junyon Che",
+        "nameLocal": "ジュンヨン・チェ",
+        "jersey": "2",
+        "position": "SF/PF",
         "height": null,
         "weight": null,
         "age": null,
@@ -20417,13 +20429,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-08T17:56:44.343Z",
-    "rosters": "2026-12-08T17:56:44.343Z",
-    "playerStats": "2026-12-08T17:56:44.343Z",
-    "standings": "2026-12-08T17:56:44.343Z",
-    "games": "2026-12-08T17:56:44.343Z",
+    "teams": "2026-12-09T20:19:53.687Z",
+    "rosters": "2026-12-09T20:19:53.687Z",
+    "playerStats": "2026-12-09T20:19:53.687Z",
+    "standings": "2026-12-09T20:19:53.687Z",
+    "games": "2026-12-09T20:19:53.687Z",
     "news": "2026-12-03T06:43:21.189Z",
-    "leaders": "2026-12-08T17:56:44.343Z"
+    "leaders": "2026-12-09T20:19:53.687Z"
   },
   "carriedOver": [
     "news"

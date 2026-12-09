@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-08T17:58:12.396Z",
+  "fetchedAt": "2026-12-09T20:21:59.105Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,35 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-08-osasco-u-corinth-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-08T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "osasco",
+        "name": "Osasco",
+        "abbr": "OSA",
+        "logo": null,
+        "score": 78,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "u-corinth-",
+        "name": "U.Corinth.",
+        "abbr": "U.C",
+        "logo": null,
+        "score": 71,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-07-cruzeiro-sao-jose",
       "league": "NBB",
       "status": "final",
@@ -15880,35 +15909,6 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-23-bauru-mogi",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-23T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "bauru",
-        "name": "Bauru",
-        "abbr": "BAU",
-        "logo": null,
-        "score": 61,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "mogi",
-        "name": "Mogi",
-        "abbr": "MOG",
-        "logo": null,
-        "score": 79,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-08T17:58:12.396Z",
-    "news": "2026-12-08T17:58:12.396Z"
+    "games": "2026-12-09T20:21:59.105Z",
+    "news": "2026-12-09T20:21:59.105Z"
   },
   "carriedOver": [
     "teams",
