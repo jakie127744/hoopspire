@@ -1,7 +1,7 @@
 {
   "league": "PBA",
   "season": "2026",
-  "fetchedAt": "2026-12-08T17:57:36.896Z",
+  "fetchedAt": "2026-12-09T01:26:33.576Z",
   "sources": [
     {
       "name": "Wikipedia (CC BY-SA)",
@@ -14711,6 +14711,19 @@
   ],
   "news": [
     {
+      "id": "PBA-chotpushesasideunwantedmemoryastntgoesfo",
+      "league": "PBA",
+      "title": "Chot pushes aside unwanted memory as TNT goes for jugular vs Ginebra",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "SCHEDULE: 2026 PBA Governors’ Cup semifinals TNT coach Chot Reyes would rather have a selective memory than recall that one time he failed to capitalize on a similar opportunity he has now. “Don’t remind me,” Reyes said with a smile when PBA chief statistician Fidel Mangonon III ",
+      "published": "2026-12-09T05:30:03.000Z",
+      "byline": "Inquirer Sports",
+      "tag": "Report",
+      "image": "https://sports.inquirer.net/files/2026/12/1347944.png",
+      "url": "https://sports.inquirer.net/710494/chot-pushes-unwanted-memory-off-his-mind-as-tnt-goes-for-jugular-vs-ginebra"
+    },
+    {
       "id": "PBA-rememberingseville",
       "league": "PBA",
       "title": "Remembering Seville",
@@ -14787,45 +14800,6 @@
       "tag": "Report",
       "image": "https://sports.inquirer.net/files/2026/12/Alec-Stockton-07december2026.jpg",
       "url": "https://sports.inquirer.net/710275/fiberxers-rebound-from-stinging-game-1-loss-with-authoritative-win-to-even-semis-series-with-road-warriors"
-    },
-    {
-      "id": "PBA-pbaerickarejolainsistsp85mcheckinnorthpo",
-      "league": "PBA",
-      "title": "PBA: Erick Arejola insists P85M check in NorthPort sale was legal",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines–Erick Arejola broke his silence on the controversy surrounding the P85 million check Titan Ultra paid under his name as part of the conditions to purchase the NorthPort franchise. Arejola insisted the transaction was done legally, saying he received the paymen",
-      "published": "2026-12-07T02:18:31.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2025/01/IMG_1062_PBA-Season-49-Commissioners-Cup-Ginebra-Northport_Erick-Arejola-scaled.jpg",
-      "url": "https://sports.inquirer.net/710310/pba-erick-arejola-insists-p85m-check-in-northport-sale-was-legal"
-    },
-    {
-      "id": "PBA-pbacameronclarksetsthetoneforconvergeing",
-      "league": "PBA",
-      "title": "PBA: Cameron Clark sets the tone for Converge in Game 2 rout of NLEX",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines–Converge equaled the PBA Governors’ Cup semifinal series at 1-1 with a 129-112 win over NLEX on Sunday behind a first-quarter surge at Mall of Asia Arena. The FiberXers scored 43 points in the opening period while allowing 27 to set the tone for the blowout th",
-      "published": "2026-12-07T01:45:29.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image11-2.jpg",
-      "url": "https://sports.inquirer.net/710307/pba-cameron-clark-sets-the-tone-for-converge-in-game-2-rout-of-nlex"
-    },
-    {
-      "id": "PBA-pbasemistntralliesin4thtotake20serieslea",
-      "league": "PBA",
-      "title": "PBA semis: TNT rallies in 4th to take 2-0 series lead vs Ginebra",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines—TNT roared back from a 14-point deficit at the start of the fourth quarter and stunned Barangay Ginebra, 86-81, to take a 2-0 lead in the PBA Governors’ Cup semifinals on Sunday at Mall of Asia Arena. The Tropang 5G trailed 73-59 entering the payoff period, bu",
-      "published": "2026-12-06T23:23:13.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image6-5.jpg",
-      "url": "https://sports.inquirer.net/710251/pba-semis-tnt-rallies-in-4th-to-take-2-0-series-lead-vs-ginebra"
     },
     {
       "id": "PBA-threehappyiranstiflesgilasincrucialfibaw",
@@ -15330,12 +15304,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-08T17:57:36.896Z",
-    "rosters": "2026-12-08T17:57:36.896Z",
+    "teams": "2026-12-09T01:26:33.576Z",
+    "rosters": "2026-12-09T01:26:33.576Z",
     "playerStats": "2026-09-20T00:19:42.997Z",
-    "standings": "2026-12-08T17:57:36.896Z",
-    "games": "2026-12-08T17:57:36.896Z",
-    "news": "2026-12-08T17:57:36.896Z",
+    "standings": "2026-12-09T01:26:33.576Z",
+    "games": "2026-12-09T01:26:33.576Z",
+    "news": "2026-12-09T01:26:33.576Z",
     "leaders": "2026-09-20T00:19:42.997Z"
   },
   "carriedOver": [
