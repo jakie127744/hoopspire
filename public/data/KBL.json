@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026",
-  "fetchedAt": "2026-12-09T20:20:02.647Z",
+  "fetchedAt": "2026-12-10T22:14:20.038Z",
   "sources": [
     {
       "name": "kbl.or.kr",
@@ -23,7 +23,7 @@
   "notes": [
     "standings from api.kbl.or.kr (2026-2027)",
     "rosters: https://api.kbl.or.kr/player/list?teamCode=anyang-jung-kwan-jang — HTTP 404",
-    "player stats from api.kbl.or.kr (S49G01, 90 games)",
+    "player stats from api.kbl.or.kr (S49G01, 91 games)",
     "Leaders require at least 7 games played.",
     "Kept the previous run's news — the source returned nothing this time."
   ],
@@ -49,22 +49,32 @@
       "logo": null
     },
     {
-      "id": "wonju-db-promy",
-      "league": "KBL",
-      "name": "Wonju DB Promy",
-      "nameLocal": "원주 DB 프로미",
-      "shortName": "Wonju DB Promy",
-      "abbr": "WDP",
-      "city": null,
-      "logo": null
-    },
-    {
       "id": "seoul-sk-knights",
       "league": "KBL",
       "name": "Seoul SK Knights",
       "nameLocal": "서울 SK 나이츠",
       "shortName": "Seoul SK Knights",
       "abbr": "SSK",
+      "city": null,
+      "logo": null
+    },
+    {
+      "id": "daegu-korea-gas-corporation",
+      "league": "KBL",
+      "name": "Daegu Korea Gas Corporation",
+      "nameLocal": "대구 한국가스공사 페가수스",
+      "shortName": "Daegu Korea Gas Corporation",
+      "abbr": "DKGC",
+      "city": null,
+      "logo": null
+    },
+    {
+      "id": "wonju-db-promy",
+      "league": "KBL",
+      "name": "Wonju DB Promy",
+      "nameLocal": "원주 DB 프로미",
+      "shortName": "Wonju DB Promy",
+      "abbr": "WDP",
       "city": null,
       "logo": null
     },
@@ -85,16 +95,6 @@
       "nameLocal": "부산 KCC 이지스",
       "shortName": "Busan KCC Egis",
       "abbr": "BKE",
-      "city": null,
-      "logo": null
-    },
-    {
-      "id": "daegu-korea-gas-corporation",
-      "league": "KBL",
-      "name": "Daegu Korea Gas Corporation",
-      "nameLocal": "대구 한국가스공사 페가수스",
-      "shortName": "Daegu Korea Gas Corporation",
-      "abbr": "DKGC",
       "city": null,
       "logo": null
     },
@@ -7617,23 +7617,6 @@
       },
       {
         "team": {
-          "id": "wonju-db-promy",
-          "name": "Wonju DB Promy",
-          "abbr": "WDP",
-          "logo": null
-        },
-        "wins": 9,
-        "losses": 9,
-        "pct": ".500",
-        "gamesBehind": "4.5",
-        "pointsFor": null,
-        "pointsAgainst": null,
-        "diff": null,
-        "streak": "W 1",
-        "seed": 3
-      },
-      {
-        "team": {
           "id": "seoul-sk-knights",
           "name": "Seoul SK Knights",
           "abbr": "SSK",
@@ -7648,6 +7631,40 @@
         "diff": null,
         "streak": "L 1",
         "seed": 3
+      },
+      {
+        "team": {
+          "id": "daegu-korea-gas-corporation",
+          "name": "Daegu Korea Gas Corporation",
+          "abbr": "DKGC",
+          "logo": null
+        },
+        "wins": 9,
+        "losses": 9,
+        "pct": ".500",
+        "gamesBehind": "4.5",
+        "pointsFor": null,
+        "pointsAgainst": null,
+        "diff": null,
+        "streak": "W 3",
+        "seed": 3
+      },
+      {
+        "team": {
+          "id": "wonju-db-promy",
+          "name": "Wonju DB Promy",
+          "abbr": "WDP",
+          "logo": null
+        },
+        "wins": 9,
+        "losses": 10,
+        "pct": ".474",
+        "gamesBehind": "5",
+        "pointsFor": null,
+        "pointsAgainst": null,
+        "diff": null,
+        "streak": "L 1",
+        "seed": 5
       },
       {
         "team": {
@@ -7682,23 +7699,6 @@
         "diff": null,
         "streak": "W 2",
         "seed": 5
-      },
-      {
-        "team": {
-          "id": "daegu-korea-gas-corporation",
-          "name": "Daegu Korea Gas Corporation",
-          "abbr": "DKGC",
-          "logo": null
-        },
-        "wins": 8,
-        "losses": 9,
-        "pct": ".471",
-        "gamesBehind": "5",
-        "pointsFor": null,
-        "pointsAgainst": null,
-        "diff": null,
-        "streak": "W 2",
-        "seed": 7
       },
       {
         "team": {
@@ -8627,8 +8627,8 @@
     {
       "id": "S49G01N91",
       "league": "KBL",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-12-10T19:00:00+09:00",
@@ -8640,7 +8640,7 @@
         "name": "Daegu Korea Gas Corporation",
         "abbr": "DKGC",
         "logo": null,
-        "score": null,
+        "score": 86,
         "linescores": [],
         "leaders": []
       },
@@ -8649,7 +8649,7 @@
         "name": "Wonju DB Promy",
         "abbr": "WDP",
         "logo": null,
-        "score": null,
+        "score": 81,
         "linescores": [],
         "leaders": []
       }
@@ -9951,7 +9951,7 @@
       "statusDetail": "Scheduled",
       "period": null,
       "clock": null,
-      "date": "2026-12-31T22:00:00+09:00",
+      "date": "2026-12-31T21:30:00+09:00",
       "venue": "Anyang Gymnasium",
       "city": null,
       "url": "https://www.kbl.or.kr/match/record/S49G01N127/20261231",
@@ -9968,6 +9968,66 @@
         "id": "seoul-samsung-thunders",
         "name": "Seoul Samsung Thunders",
         "abbr": "SST",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "S49G01N128",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-01T14:00:00+09:00",
+      "venue": "Wonju Gymnasium",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S49G01N128/20270101",
+      "home": {
+        "id": "wonju-db-promy",
+        "name": "Wonju DB Promy",
+        "abbr": "WDP",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "changwon-lg-sakers",
+        "name": "Changwon LG Sakers",
+        "abbr": "CLS",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "S49G01N129",
+      "league": "KBL",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-01T16:30:00+09:00",
+      "venue": "Dongcheon Gymnasium",
+      "city": null,
+      "url": "https://www.kbl.or.kr/match/record/S49G01N129/20270101",
+      "home": {
+        "id": "ulsan-hyundai-mobis-phoebus",
+        "name": "Ulsan Hyundai Mobis Phoebus",
+        "abbr": "UHMP",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "seoul-sk-knights",
+        "name": "Seoul SK Knights",
+        "abbr": "SSK",
         "logo": null,
         "score": null,
         "linescores": [],
@@ -10453,13 +10513,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-09T20:20:02.647Z",
-    "rosters": "2026-12-09T20:20:02.647Z",
-    "playerStats": "2026-12-09T20:20:02.647Z",
-    "standings": "2026-12-09T20:20:02.647Z",
-    "games": "2026-12-09T20:20:02.647Z",
+    "teams": "2026-12-10T22:14:20.038Z",
+    "rosters": "2026-12-10T22:14:20.038Z",
+    "playerStats": "2026-12-10T22:14:20.038Z",
+    "standings": "2026-12-10T22:14:20.038Z",
+    "games": "2026-12-10T22:14:20.038Z",
     "news": "2026-12-03T06:43:35.203Z",
-    "leaders": "2026-12-09T20:20:02.647Z"
+    "leaders": "2026-12-10T22:14:20.038Z"
   },
   "carriedOver": [
     "news"

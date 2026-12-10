@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-09T20:21:59.105Z",
+  "fetchedAt": "2026-12-10T22:15:29.924Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,64 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-09-cearense-pato",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-09T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "cearense",
+        "name": "Cearense",
+        "abbr": "CEA",
+        "logo": null,
+        "score": 75,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "pato",
+        "name": "Pato",
+        "abbr": "PAT",
+        "logo": null,
+        "score": 77,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-09-botafogo-bauru",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-09T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "botafogo",
+        "name": "Botafogo",
+        "abbr": "BOT",
+        "logo": null,
+        "score": 91,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "bauru",
+        "name": "Bauru",
+        "abbr": "BAU",
+        "logo": null,
+        "score": 92,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-08-osasco-u-corinth-",
       "league": "NBB",
       "status": "final",
@@ -15851,67 +15909,22 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-24-brasilia-paulist-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-24T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "brasilia",
-        "name": "Brasilia",
-        "abbr": "BRA",
-        "logo": null,
-        "score": 91,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 73,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-24-pato-botafogo",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-24T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 89,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "botafogo",
-        "name": "Botafogo",
-        "abbr": "BOT",
-        "logo": null,
-        "score": 88,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-quimsa-vence-franca-em-estreia-na-champi",
+      "league": "NBB",
+      "title": "Quimsa defeats Franca in their debut in the Basketball Champions League Americas 26/27",
+      "originalTitle": "Quimsa vence Franca em estreia na Champions League das Américas 26/27",
+      "translatedFrom": "pt",
+      "description": "Franca defeats Pato Basquete on the road and notches its seventh consecutive victory in the NBB. Quimsa-ARG defeated Sesi Franca Basquete 76-62 on Wednesday night in Santiago Del Estero, Argentina, in the first round of Group D of the Basketball Champions League Americas (BCLA) 2026/2027. The top scorer of the",
+      "published": "2026-12-10T01:59:17.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/tYCyQO75KlHZn56bq5NnOpFuC7o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/B/5uVIEYSBAcYvbAZm6jOw/whatsapp-image-2026-12-09-at-22.14.10.jpeg",
+      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/09/quimsa-vence-franca-em-estreia-na-champions-league-das-americas-2627.ghtml"
+    },
     {
       "id": "NBB-gui-santos-entra-no-top-6-de-brasileiros",
       "league": "NBB",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/7LLN83ZQT3VwiAVYywTwXJ17vNA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/3/NVsZAjQhOmSftDJ5aGxA/fotojet-60-.jpg",
       "url": "https://ge.globo.com/ap/noticia/2026/11/18/amapa-tera-cinco-atletas-na-selecao-brasileira-de-basquete-master-em-competicao-na-argentina.ghtml"
-    },
-    {
-      "id": "NBB-gui-santos-se-torna-o-s-timo-brasileiro-",
-      "league": "NBB",
-      "title": "Gui Santos becomes the seventh Brazilian to score over 1,000 points in the NBA; see the list",
-      "originalTitle": "Gui Santos se torna o sétimo brasileiro a marcar mais de 1000 pontos na NBA; veja lista",
-      "translatedFrom": "pt",
-      "description": "New Orleans Pelicans 115 – 94 Golden State Warriors | Highlights | NBA 2026/27 Gui Santos became the seventh Brazilian to score more than 1,000 points in the NBA regular season. Last Monday, the forward scored 12 points in the Golden State Warriors' loss to the New Orleans Pelicans.",
-      "published": "2026-11-17T11:43:50.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/aUrMwRBZpRKyCedgre7FElCVA5I=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/o/hC9OyRRWiD9JTy3SnURg/afp-20261117-2305464118-v1-highres-goldenstatewarriorsvneworleanspelicans.jpg",
-      "url": "https://ge.globo.com/basquete/nba/noticia/2026/11/17/gui-santos-se-torna-o-setimo-brasileiro-a-marcar-mais-de-1000-pontos-na-nba-veja-lista.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-09T20:21:59.105Z",
-    "news": "2026-12-09T20:21:59.105Z"
+    "games": "2026-12-10T22:15:29.924Z",
+    "news": "2026-12-10T22:15:29.924Z"
   },
   "carriedOver": [
     "teams",

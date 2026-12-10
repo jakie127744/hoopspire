@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-12-09T20:19:53.687Z",
+  "fetchedAt": "2026-12-10T22:14:09.961Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -23,8 +23,7 @@
   "notes": [
     "player stats from bleague.jp (339 players)",
     "Leaders require at least 8 games played.",
-    "standings from bleague.jp (2026-27)",
-    "Kept the previous run's news — the source returned nothing this time."
+    "standings from bleague.jp (2026-27)"
   ],
   "teams": [
     {
@@ -973,6 +972,18 @@
     ],
     "697": [
       {
+        "id": "36414",
+        "name": "Worth Smith",
+        "nameLocal": "ワース・スミス",
+        "jersey": "1",
+        "position": "PF",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1783026141/files/user/common/img/logo/2026/m/sn.png"
+      },
+      {
         "id": "51000655",
         "name": "Jake Van Tubbergen",
         "nameLocal": "ジェイク・ヴァン・タバーゲン",
@@ -1074,6 +1085,18 @@
         "nameLocal": "ヴィット・ブラウン",
         "jersey": "21",
         "position": "C/PF",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1783026141/files/user/common/img/logo/2026/m/sn.png"
+      },
+      {
+        "id": "51000731",
+        "name": "リヴァース 怜央",
+        "nameLocal": null,
+        "jersey": "23",
+        "position": "SG/SF",
         "height": null,
         "weight": null,
         "age": null,
@@ -19949,21 +19972,111 @@
         "linescores": [],
         "leaders": []
       }
+    },
+    {
+      "id": "bl-506732",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-01T14:05:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506732",
+      "home": {
+        "id": "718",
+        "name": "Kobe Storks",
+        "abbr": "KOB",
+        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "716",
+        "name": "Shinshu Brave Warriors",
+        "abbr": "SHI",
+        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "bl-506731",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-01T15:05:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506731",
+      "home": {
+        "id": "727",
+        "name": "Kawasaki Brave Thunders",
+        "abbr": "KAW",
+        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "693",
+        "name": "Akita Northern Happinets",
+        "abbr": "AKI",
+        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "bl-506730",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-01T17:05:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=506730",
+      "home": {
+        "id": "706",
+        "name": "Alvark Tokyo",
+        "abbr": "ALV",
+        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "713",
+        "name": "Gunma Crane Thunders",
+        "abbr": "GUN",
+        "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
     }
   ],
   "news": [
     {
-      "id": "BLeague-bleaguesgrowthunderpinsjapansworldcupqua",
+      "id": "BLeague-anthonybennettformerno1nbapickjoinsbleag",
       "league": "BLeague",
-      "title": "B.League’s growth underpins Japan’s World Cup qualification",
+      "title": "Anthony Bennett, former No. 1 NBA pick, joins B.League club",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "Despite the absence of U.S.-based stars Rui Hachimura and Yuki Kawamura, Japan’s men’s basketball team was confident of securing Fiba 2027 World Cup qualification with back-to-back road wins in the latest window, guard Yudai Baba said. Coach Dai Oketani’s team, comprised entirely",
-      "published": "2026-12-01T15:35:57.000Z",
+      "description": "The Kagawa Five Arrows of the second-tier B.League One announced Tuesday the signing of former No. 1 NBA draft pick Anthony Bennett. READ: B.League’s growth underpins Japan’s World Cup qualification The 203-centimeter Canadian forward, selected first overall by the Cleveland Cava",
+      "published": "2026-12-10T14:40:04.000Z",
       "byline": "Inquirer Sports",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/gr6njlkz4mxdlbta6fbh.jpeg",
-      "url": "https://sports.inquirer.net/709487/b-leagues-growth-underpins-japans-world-cup-qualification"
+      "image": "https://sports.inquirer.net/files/2026/12/AFP__20150902__Mvd6711368__v1__HighRes__BasketMexicoFibaCubCan.jpg",
+      "url": "https://sports.inquirer.net/710675/anthony-bennett-former-no-1-nba-pick-joins-b-league-club"
     }
   ],
   "leaders": {
@@ -20429,15 +20542,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-09T20:19:53.687Z",
-    "rosters": "2026-12-09T20:19:53.687Z",
-    "playerStats": "2026-12-09T20:19:53.687Z",
-    "standings": "2026-12-09T20:19:53.687Z",
-    "games": "2026-12-09T20:19:53.687Z",
-    "news": "2026-12-03T06:43:21.189Z",
-    "leaders": "2026-12-09T20:19:53.687Z"
-  },
-  "carriedOver": [
-    "news"
-  ]
+    "teams": "2026-12-10T22:14:09.961Z",
+    "rosters": "2026-12-10T22:14:09.961Z",
+    "playerStats": "2026-12-10T22:14:09.961Z",
+    "standings": "2026-12-10T22:14:09.961Z",
+    "games": "2026-12-10T22:14:09.961Z",
+    "news": "2026-12-10T22:14:09.961Z",
+    "leaders": "2026-12-10T22:14:09.961Z"
+  }
 }
