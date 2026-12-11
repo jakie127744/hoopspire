@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-10T22:15:29.924Z",
+  "fetchedAt": "2026-12-11T23:08:02.906Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,93 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-10-unifacisa-brasilia",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-10T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "unifacisa",
+        "name": "UniFacisa",
+        "abbr": "UNI",
+        "logo": null,
+        "score": 73,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "brasilia",
+        "name": "Brasilia",
+        "abbr": "BRA",
+        "logo": null,
+        "score": 59,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-10-mogi-flamengo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-10T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "mogi",
+        "name": "Mogi",
+        "abbr": "MOG",
+        "logo": null,
+        "score": 84,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "flamengo",
+        "name": "Flamengo",
+        "abbr": "FLA",
+        "logo": null,
+        "score": 96,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-10-osasco-caxias-do",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-10T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "osasco",
+        "name": "Osasco",
+        "abbr": "OSA",
+        "logo": null,
+        "score": 66,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "caxias-do",
+        "name": "Caxias do",
+        "abbr": "CAX",
+        "logo": null,
+        "score": 65,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-09-cearense-pato",
       "league": "NBB",
       "status": "final",
@@ -15822,96 +15909,35 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-27-pinheiros-u-corinth-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-27T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "pinheiros",
-        "name": "Pinheiros",
-        "abbr": "PIN",
-        "logo": null,
-        "score": 75,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "u-corinth-",
-        "name": "U.Corinth.",
-        "abbr": "U.C",
-        "logo": null,
-        "score": 63,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-26-corinthi--sesi-fra-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-26T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "corinthi-",
-        "name": "Corinthi.",
-        "abbr": "COR",
-        "logo": null,
-        "score": 78,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "sesi-fra-",
-        "name": "Sesi/Fra.",
-        "abbr": "SES",
-        "logo": null,
-        "score": 48,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-26-mogi-unifacisa",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-26T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "mogi",
-        "name": "Mogi",
-        "abbr": "MOG",
-        "logo": null,
-        "score": 78,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "unifacisa",
-        "name": "UniFacisa",
-        "abbr": "UNI",
-        "logo": null,
-        "score": 70,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-david-jackson-do-franca-vira-recordista-",
+      "league": "NBB",
+      "title": "David Jackson of Franca becomes the record holder for most games played in the Basketball Champions League Americas",
+      "originalTitle": "David Jackson, do Franca, vira recordista de jogos na Champions League das Américas",
+      "translatedFrom": "pt",
+      "description": "Franca defeats Pato Basquete on the road and notches its seventh consecutive victory in the NBB. Shooting guard David Jackson of Sesi Franca Basquete has become the player with the most games played in the history of the seven editions of the Basketball Champions League Americas (BCLA). The milestone of 57 games was reached on Thursday night, at",
+      "published": "2026-12-11T18:03:41.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/4yuOBGbDw2na-72ZNoHSzqNj8Rs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/K/p9KJBsSUmUyywnvPC7jw/whatsapp-image-2026-12-11-at-00.20.17.jpeg",
+      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/11/david-jackson-do-franca-vira-recordista-de-jogos-na-champions-league-das-americas.ghtml"
+    },
+    {
+      "id": "NBB-franca-vence-aguada-e-pe-arol-supera-min",
+      "league": "NBB",
+      "title": "Franca beats Aguada, and Peñarol beats Minas in the Basketball Champions League Americas 26/27",
+      "originalTitle": "Franca vence Aguada, e Peñarol supera Minas na Champions League das Américas 26/27",
+      "translatedFrom": "pt",
+      "description": "Franca defeats Pato Basquete on the road and notches its seventh consecutive victory in the NBB. Franca beat Aguada 88-73 on Thursday in the Basketball Champions League Americas. In another game of the round, Minas was defeated by Peñarol 90-78. The competition is taking place in Santiago del Estero.",
+      "published": "2026-12-11T03:44:56.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/pKMRAZHkFbIKIPGwnnDYpMnjYvw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/r/FuBpIwTwa5cgkwJcaN5A/snapgram.io-n3gqn1e399ha.jpg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/11/franca-vence-aguada-e-penarol-supera-minas-na-champions-league-das-americas-2627.ghtml"
+    },
     {
       "id": "NBB-quimsa-vence-franca-em-estreia-na-champi",
       "league": "NBB",
@@ -16080,32 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/TnX9ZSRN3bCFtQAlFHJW07gEQ04=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/j/skkdBqTZijGVjHVDDyjg/img-5883-768x512.jpg",
       "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/basquete/nbb/noticia/2026/11/22/arrasador-no-inicio-corinthians-vence-sao-jose-fora-de-casa-pelo-nbb.ghtml"
-    },
-    {
-      "id": "NBB-sele-o-brasileira-de-basquete-convocada-",
-      "league": "NBB",
-      "title": "The Brazilian national basketball team is called up for games that could secure a spot in the World Cup.",
-      "originalTitle": "Seleção brasileira de basquete é convocada para jogos que podem garantir vaga na Copa do Mundo",
-      "translatedFrom": "pt",
-      "description": "Oscar Schmidt honored with Brazilian national basketball team jersey The Brazilian men's national basketball team was announced on Wednesday (18th) for the games against the United States and Mexico in the World Cup Qualifiers, which will take place on November 27th and 30th at the",
-      "published": "2026-11-18T15:43:08.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/4SwlxBQJpDHYwqnMAkHkCi7wDI8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/S/V/0Ax6XATv6Ey7xOUnaRBA/brasil-convocacao-eliminatorias.webp",
-      "url": "https://ge.globo.com/basquete/noticia/2026/11/18/selecao-brasileira-de-basquete-e-convocada-para-jogos-que-podem-garantir-vaga-na-copa-do-mundo.ghtml"
-    },
-    {
-      "id": "NBB-amap-ter-cinco-atletas-na-sele-o-brasile",
-      "league": "NBB",
-      "title": "Amapá will have five athletes on the Brazilian Master Basketball Team competing in Argentina",
-      "originalTitle": "Amapá terá cinco atletas na Seleção Brasileira de Basquete Master em competição na Argentina",
-      "translatedFrom": "pt",
-      "description": "Plácido, Manuel Felipe, Sath, Everton, and Rodrigo will be part of the Brazilian Master Basketball Team competing in Argentina. Personal archive. Amapá basketball will have five representatives on the Brazilian Master Basketball Team that will compete in the Maxxys Games 2026 in Mar del Plata, Argentina.",
-      "published": "2026-11-18T14:14:48.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/7LLN83ZQT3VwiAVYywTwXJ17vNA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/G/3/NVsZAjQhOmSftDJ5aGxA/fotojet-60-.jpg",
-      "url": "https://ge.globo.com/ap/noticia/2026/11/18/amapa-tera-cinco-atletas-na-selecao-brasileira-de-basquete-master-em-competicao-na-argentina.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-10T22:15:29.924Z",
-    "news": "2026-12-10T22:15:29.924Z"
+    "games": "2026-12-11T23:08:02.906Z",
+    "news": "2026-12-11T23:08:02.906Z"
   },
   "carriedOver": [
     "teams",

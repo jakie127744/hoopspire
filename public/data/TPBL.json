@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-10T22:15:17.905Z",
+  "fetchedAt": "2026-12-11T23:07:47.560Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -485,7 +485,7 @@
         "weight": "104 kg",
         "age": null,
         "country": null,
-        "headshot": null
+        "headshot": "https://assets.tpbl.basketball/production/players/17252/uK9tcoz0FGnZlsTzSTzwZejzhUMVnh8addLjpiVI.png?20261211110117"
       },
       {
         "id": "76",
@@ -3099,7 +3099,7 @@
       "height": "201 cm",
       "weight": "104 kg",
       "country": null,
-      "headshot": null,
+      "headshot": "https://assets.tpbl.basketball/production/players/17252/uK9tcoz0FGnZlsTzSTzwZejzhUMVnh8addLjpiVI.png?20261211110117",
       "teamId": "4",
       "teamName": "Lioneers",
       "gamesPlayed": 1,
@@ -5470,12 +5470,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-10T22:15:17.905Z",
-    "rosters": "2026-12-10T22:15:17.905Z",
-    "playerStats": "2026-12-10T22:15:17.905Z",
-    "standings": "2026-12-10T22:15:17.905Z",
-    "games": "2026-12-10T22:15:17.905Z",
-    "news": "2026-12-10T22:15:17.905Z",
-    "leaders": "2026-12-10T22:15:17.905Z"
+    "teams": "2026-12-11T23:07:47.560Z",
+    "rosters": "2026-12-11T23:07:47.560Z",
+    "playerStats": "2026-12-11T23:07:47.560Z",
+    "standings": "2026-12-11T23:07:47.560Z",
+    "games": "2026-12-11T23:07:47.560Z",
+    "news": "2026-12-11T23:07:47.560Z",
+    "leaders": "2026-12-11T23:07:47.560Z"
   }
 }
