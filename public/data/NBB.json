@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-11T23:08:02.906Z",
+  "fetchedAt": "2026-12-12T21:53:43.040Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,35 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-11-corinthi--bauru",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-11T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "corinthi-",
+        "name": "Corinthi.",
+        "abbr": "COR",
+        "logo": null,
+        "score": 89,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "bauru",
+        "name": "Bauru",
+        "abbr": "BAU",
+        "logo": null,
+        "score": 83,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-10-unifacisa-brasilia",
       "league": "NBB",
       "status": "final",
@@ -15822,96 +15851,22 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-28-botafogo-caxias-do",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-28T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "botafogo",
-        "name": "Botafogo",
-        "abbr": "BOT",
-        "logo": null,
-        "score": 84,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "caxias-do",
-        "name": "Caxias do",
-        "abbr": "CAX",
-        "logo": null,
-        "score": 82,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-27-minas-pato",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-27T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "minas",
-        "name": "Minas",
-        "abbr": "MIN",
-        "logo": null,
-        "score": 86,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 65,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-27-cruzeiro-brasilia",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-27T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "cruzeiro",
-        "name": "Cruzeiro",
-        "abbr": "CRU",
-        "logo": null,
-        "score": 80,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "brasilia",
-        "name": "Brasilia",
-        "abbr": "BRA",
-        "logo": null,
-        "score": 89,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-minas-vence-ferro-de-virada-nos-segundos",
+      "league": "NBB",
+      "title": "Minas comes from behind to beat Ferro in the final seconds and clinch their first victory in the Basketball Champions League Americas",
+      "originalTitle": "Minas vence Ferro de virada nos segundos finais e conquista primeira vitória na Champions das Américas",
+      "translatedFrom": "pt",
+      "description": "Golden State Warriors 142-117 Denver Nuggets | Highlights | Round 23 | NBA 26/27 Minas secured their first victory in the Basketball Champions League Americas this Friday (11). In a game played at the Héctor Etchart Gymnasium in Buenos Aires, the Brazilian team defeated Ferro.",
+      "published": "2026-12-12T03:10:46.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/6X5lL_rTMWGhZrMyziANbE1NK_Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/Z/24ar9XSGmccx2f7gM8QA/rccokyakpdctuby0husv.webp",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/12/minas-vence-ferro-de-virada-nos-segundos-finais-e-conquista-primeira-vitoria-na-champions-das-americas.ghtml"
+    },
     {
       "id": "NBB-david-jackson-do-franca-vira-recordista-",
       "league": "NBB",
@@ -16093,19 +16048,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/hLop9DdwkCWB2Bq5AdzcvC4zvGY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/J/OICXIMTXq9a6kbNGWliQ/raf02481.png",
       "url": "https://ge.globo.com/basquete/noticia/2026/11/22/com-yago-inspirado-flamengo-supera-o-basquete-cearense-por-92-a-66.ghtml"
-    },
-    {
-      "id": "NBB-arrasador-no-in-cio-corinthians-vence-s-",
-      "league": "NBB",
-      "title": "Starting strong, Corinthians beat São José away in the NBB",
-      "originalTitle": "Arrasador no início, Corinthians vence São José fora de casa pelo NBB",
-      "translatedFrom": "pt",
-      "description": "São José 67-86 Corinthians | Highlights | NBB 2026/2027 Corinthians beat São José Basketball 86-67 on the morning of Sunday, 22nd, at the Linneu de Moura gymnasium in São José dos Campos, in the NBB. It was Corinthians' fourth consecutive victory, while São José suffered their second defeat.",
-      "published": "2026-11-22T19:57:49.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/TnX9ZSRN3bCFtQAlFHJW07gEQ04=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/j/skkdBqTZijGVjHVDDyjg/img-5883-768x512.jpg",
-      "url": "https://ge.globo.com/sp/vale-do-paraiba-regiao/basquete/nbb/noticia/2026/11/22/arrasador-no-inicio-corinthians-vence-sao-jose-fora-de-casa-pelo-nbb.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16518,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-11T23:08:02.906Z",
-    "news": "2026-12-11T23:08:02.906Z"
+    "games": "2026-12-12T21:53:43.040Z",
+    "news": "2026-12-12T21:53:43.040Z"
   },
   "carriedOver": [
     "teams",
