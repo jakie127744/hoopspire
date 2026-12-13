@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-12T21:53:43.040Z",
+  "fetchedAt": "2026-12-13T21:11:05.411Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,64 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-12-sao-jose-flamengo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-12T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "sao-jose",
+        "name": "Sao Jose",
+        "abbr": "SAO",
+        "logo": null,
+        "score": 81,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "flamengo",
+        "name": "Flamengo",
+        "abbr": "FLA",
+        "logo": null,
+        "score": 80,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-12-mogi-botafogo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-12T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "mogi",
+        "name": "Mogi",
+        "abbr": "MOG",
+        "logo": null,
+        "score": 109,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "botafogo",
+        "name": "Botafogo",
+        "abbr": "BOT",
+        "logo": null,
+        "score": 65,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-11-corinthi--bauru",
       "league": "NBB",
       "status": "final",
@@ -15793,67 +15851,35 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-28-paulist--sesi-fra-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-28T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 65,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "sesi-fra-",
-        "name": "Sesi/Fra.",
-        "abbr": "SES",
-        "logo": null,
-        "score": 62,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-28-sao-jose-unifacisa",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-28T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sao-jose",
-        "name": "Sao Jose",
-        "abbr": "SAO",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "unifacisa",
-        "name": "UniFacisa",
-        "abbr": "UNI",
-        "logo": null,
-        "score": 97,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-pato-basquete-segura-rea-o-do-osasco-e-v",
+      "league": "NBB",
+      "title": "Pato Basquete holds off Osasco's comeback and wins its second consecutive game in the NBB",
+      "originalTitle": "Pato Basquete segura reação do Osasco e vence segunda seguida no NBB",
+      "translatedFrom": "pt",
+      "description": "Pato Basquete defeats Caxias in the NBB Pato Basquete defeated Basket Osasco this Sunday at the Sesi Gymnasium in Pato Branco (PR) by a score of 72-65 in the Novo Basquete Brasil (NBB) and remains in contention for the Super 8 Cup. The Paraná team dominated the game, but had a scare in the final stretch, when Osasco...",
+      "published": "2026-12-13T16:49:46.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/mgAV67CVaLCRgbNilv3gIlBYgA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/w/X0QU2hTqOyQsufFyZpow/pato-basquete.jpg",
+      "url": "https://ge.globo.com/pr/basquete/nbb/noticia/2026/12/13/pato-basquete-segura-reacao-do-osasco-e-vence-segunda-seguida-no-nbb.ghtml"
+    },
+    {
+      "id": "NBB-pinheiros-vence-bigu-na-estreia-da-champ",
+      "league": "NBB",
+      "title": "Pinheiros defeats Biguá in the opening game of the Basketball Champions League Americas",
+      "originalTitle": "Pinheiros vence Biguá na estreia da Champions League das Américas de Basquete",
+      "translatedFrom": "pt",
+      "description": "Pinheiros won their opening game in the Basketball Champions League Americas (BCLA). Playing in Paysandú, Uruguay, the São Paulo team defeated the home team, Club Biguá, 97-86. The star of the game was Bahamian point guard Domnick Bridgewater, who led all scorers with 23 points, five more than...",
+      "published": "2026-12-13T02:27:59.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/SGWzm_BQ7G1tg2V4LIZHY_9N43c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/s/Rezt8WSNaaBBbm8qzyEw/pinheiros.jpg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/12/pinheiros-vence-bigua-na-estreia-da-champions-league-das-americas-de-basquete.ghtml"
+    },
     {
       "id": "NBB-minas-vence-ferro-de-virada-nos-segundos",
       "league": "NBB",
@@ -16022,32 +16048,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/Y9ZFjMyTEYqyfpgBFvBe2H3toQQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/4/JYeV2nQ96WBHU0XZZZzQ/061a5125.jpg",
       "url": "https://ge.globo.com/basquete/noticia/2026/11/27/brasil-vence-os-eua-em-ibirapuera-lotado-e-se-aproxima-de-vaga-na-copa-do-mundo-de-basquete.ghtml"
-    },
-    {
-      "id": "NBB-gui-santos-tem-melhor-partida-da-tempora",
-      "league": "NBB",
-      "title": "Gui Santos has his best game of the season in a hard-fought Warriors win",
-      "originalTitle": "Gui Santos tem melhor partida da temporada em vitória acirrada dos Warriors",
-      "translatedFrom": "pt",
-      "description": "Boston Celtics 87 - 88 Golden State Warriors | Highlights | NBA Gui Santos had his best game of the 2026/27 season so far. Last Sunday, the Brazilian scored 13 points in the Golden State Warriors' narrow 88-87 victory over the Boston Celtics. Earning a spot on the team after",
-      "published": "2026-11-23T11:35:46.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/hbOY3miy_0fvL90SUuSgz81fNJ0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/b/dAmC9RTnOgRArhq3Ptvg/2026-11-23t000950z-941309526-mt1usatoday30430624-rtrmadp-3-nba-boston-celtics-at-golden-state-warriors.jpg",
-      "url": "https://ge.globo.com/basquete/nba/noticia/2026/11/23/gui-santos-tem-melhor-partida-da-temporada-em-vitoria-acirrada-dos-warriors.ghtml"
-    },
-    {
-      "id": "NBB-com-yago-inspirado-flamengo-supera-o-bas",
-      "league": "NBB",
-      "title": "With Yago in top form, Flamengo beat Basquete Cearense 92-66; see how it went down.",
-      "originalTitle": "Com Yago inspirado, Flamengo supera o Basquete Cearense por 92 a 66; veja como foi",
-      "translatedFrom": "pt",
-      "description": "Basquete Cearense 66-92 Flamengo | Highlights | NBB 2026/2027 Flamengo defeated Basquete Cearense 92-66 this Sunday (22) at the Olympic Training Center in Fortaleza in the fifth round of the NBB 2026/27. After an evenly matched first half, in which they went into halftime trailing by 3",
-      "published": "2026-11-22T22:25:10.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/hLop9DdwkCWB2Bq5AdzcvC4zvGY=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/c/J/OICXIMTXq9a6kbNGWliQ/raf02481.png",
-      "url": "https://ge.globo.com/basquete/noticia/2026/11/22/com-yago-inspirado-flamengo-supera-o-basquete-cearense-por-92-a-66.ghtml"
     }
   ],
   "leaders": {
@@ -16518,8 +16518,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-12T21:53:43.040Z",
-    "news": "2026-12-12T21:53:43.040Z"
+    "games": "2026-12-13T21:11:05.411Z",
+    "news": "2026-12-13T21:11:05.411Z"
   },
   "carriedOver": [
     "teams",

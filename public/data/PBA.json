@@ -1,7 +1,7 @@
 {
   "league": "PBA",
   "season": "2026",
-  "fetchedAt": "2026-12-09T20:21:34.424Z",
+  "fetchedAt": "2026-12-13T21:10:36.162Z",
   "sources": [
     {
       "name": "Wikipedia (CC BY-SA)",
@@ -30,8 +30,8 @@
   ],
   "notes": [
     "pba.ph is behind a Cloudflare bot check; built from Wikipedia instead.",
-    "roster Terrafirma Dyip: https://en.wikipedia.org/w/api.php?action=parse&format=json&prop=text&page=Terrafirma%20Dyip — HTTP 429",
-    "PBA results labels left unattributed: Macau BB",
+    "news Rappler: https://www.rappler.com/sports/feed/ — HTTP 403",
+    "PBA results labels left unattributed: Titan UGR, Macau BB",
     "PBA standings: 2026 Governors' Cup from Wikipedia's group tables (they cite pba.ph); 13 records re-added from the page's results.",
     "PBA_PH: bot-check page; skipped",
     "PBA_COMM: bot-check page; skipped",
@@ -137,16 +137,6 @@
       "abbr": "TD",
       "company": "Terrafirma Realty Development Corporation",
       "wikiPage": "Terrafirma Dyip",
-      "logo": null
-    },
-    {
-      "id": "titan-ultra-giant-risers",
-      "league": "PBA",
-      "name": "Titan Ultra Giant Risers",
-      "shortName": "Titan Ultra Giant Risers",
-      "abbr": "TUGR",
-      "company": "Pureblends Corporation",
-      "wikiPage": "Titan Ultra Giant Risers",
       "logo": null
     },
     {
@@ -259,8 +249,8 @@
         "headshot": null
       },
       {
-        "id": "barangay-ginebra-san-miguel-john-abis-r-",
-        "name": "John Abis (R)",
+        "id": "barangay-ginebra-san-miguel-john-abis",
+        "name": "John Abis",
         "jersey": "22",
         "position": "F",
         "height": "6' 3\"",
@@ -319,18 +309,6 @@
         "headshot": null
       },
       {
-        "id": "barangay-ginebra-san-miguel-justin-brownlee-gi-",
-        "name": "Justin Brownlee (GI)",
-        "jersey": "32",
-        "position": "F",
-        "height": "6' 6\"",
-        "weight": "220 lbs",
-        "age": 38,
-        "country": null,
-        "college": "St. John's",
-        "headshot": null
-      },
-      {
         "id": "barangay-ginebra-san-miguel-kemark-cari-o",
         "name": "Kemark Cariño",
         "jersey": "33",
@@ -343,8 +321,8 @@
         "headshot": null
       },
       {
-        "id": "barangay-ginebra-san-miguel-sonny-estil-r-",
-        "name": "Sonny Estil (R)",
+        "id": "barangay-ginebra-san-miguel-sonny-estil",
+        "name": "Sonny Estil",
         "jersey": "34",
         "position": "F",
         "height": "6' 3\"",
@@ -399,7 +377,7 @@
         "position": "G",
         "height": "6' 1\"",
         "weight": "180 lbs",
-        "age": 34,
+        "age": 35,
         "country": null,
         "college": "McKendree",
         "headshot": null
@@ -563,8 +541,8 @@
     ],
     "converge-fiberxers": [
       {
-        "id": "converge-fiberxers-juan-g-mez-de-lia-o-r-",
-        "name": "Juan Gómez de Liaño (R)",
+        "id": "converge-fiberxers-juan-g-mez-de-lia-o",
+        "name": "Juan Gómez de Liaño",
         "jersey": "1",
         "position": "G",
         "height": "6' 0\"",
@@ -611,8 +589,8 @@
         "headshot": null
       },
       {
-        "id": "converge-fiberxers-john-lloyd-clemente-r-",
-        "name": "John Lloyd Clemente (R)",
+        "id": "converge-fiberxers-john-lloyd-clemente",
+        "name": "John Lloyd Clemente",
         "jersey": "9",
         "position": "G/F",
         "height": "6' 3\"",
@@ -659,8 +637,8 @@
         "headshot": null
       },
       {
-        "id": "converge-fiberxers-kurt-reyson-in-",
-        "name": "Kurt Reyson (IN)",
+        "id": "converge-fiberxers-kurt-reyson",
+        "name": "Kurt Reyson",
         "jersey": "13",
         "position": "G",
         "height": "5' 10\"",
@@ -728,18 +706,6 @@
         "age": 40,
         "country": null,
         "college": "Far Eastern",
-        "headshot": null
-      },
-      {
-        "id": "converge-fiberxers-cameron-clark-gi-",
-        "name": "Cameron Clark (GI)",
-        "jersey": "23",
-        "position": "F",
-        "height": "6' 7\"",
-        "weight": "210 lbs",
-        "age": 35,
-        "country": null,
-        "college": "Oklahoma",
         "headshot": null
       },
       {
@@ -883,7 +849,7 @@
         "position": "F",
         "height": "6' 3\"",
         "weight": "185 lbs",
-        "age": 35,
+        "age": 36,
         "country": null,
         "college": "San Beda",
         "headshot": null
@@ -1199,21 +1165,9 @@
         "position": "C",
         "height": "6' 7\"",
         "weight": "210 lbs",
-        "age": 35,
+        "age": 36,
         "country": null,
         "college": "San Sebastian",
-        "headshot": null
-      },
-      {
-        "id": "nlex-road-warriors-baser-amer-fa-",
-        "name": "Baser Amer (FA)",
-        "jersey": "3",
-        "position": "G",
-        "height": "6' 0\"",
-        "weight": "170 lbs",
-        "age": 34,
-        "country": null,
-        "college": "San Beda",
         "headshot": null
       },
       {
@@ -1301,8 +1255,8 @@
         "headshot": null
       },
       {
-        "id": "nlex-road-warriors-robbie-herndon-in-",
-        "name": "Robbie Herndon (IN)",
+        "id": "nlex-road-warriors-robbie-herndon",
+        "name": "Robbie Herndon",
         "jersey": "11",
         "position": "G/F",
         "height": "6' 3\"",
@@ -2003,73 +1957,13 @@
         "headshot": null
       }
     ],
-    "titan-ultra-giant-risers": [
+    "terrafirma-dyip": [
       {
-        "id": "titan-ultra-giant-risers-rr-garcia",
-        "name": "RR Garcia",
-        "jersey": "1",
-        "position": "G",
-        "height": "5' 11\"",
-        "weight": "165 lbs",
-        "age": 36,
-        "country": null,
-        "college": "Far Eastern",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-fran-yu",
-        "name": "Fran Yu",
-        "jersey": "3",
-        "position": "G",
-        "height": "5' 9\"",
-        "weight": "154 lbs",
-        "age": 28,
-        "country": null,
-        "college": "Letran",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-bryan-sajonia",
-        "name": "Bryan Sajonia",
-        "jersey": "4",
-        "position": "G",
-        "height": "6' 0\"",
-        "weight": null,
-        "age": 26,
-        "country": null,
-        "college": "San Beda",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-ato-ular",
-        "name": "Ato Ular",
-        "jersey": "5",
+        "id": "terrafirma-dyip-ira-bataller-fa-",
+        "name": "Ira Bataller (FA)",
+        "jersey": "0",
         "position": "F",
         "height": "6' 4\"",
-        "weight": "196 lbs",
-        "age": 31,
-        "country": null,
-        "college": "Letran",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-denzel-wong",
-        "name": "Denzel Wong",
-        "jersey": "8",
-        "position": "G",
-        "height": "5' 8\"",
-        "weight": null,
-        "age": 33,
-        "country": null,
-        "college": "Asia Pacific",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-paolo-javillonar",
-        "name": "Paolo Javillonar",
-        "jersey": "9",
-        "position": "F/C",
-        "height": "6' 6\"",
         "weight": null,
         "age": 26,
         "country": null,
@@ -2077,159 +1971,195 @@
         "headshot": null
       },
       {
-        "id": "titan-ultra-giant-risers-aljun-melecio",
-        "name": "Aljun Melecio",
-        "jersey": "11",
+        "id": "terrafirma-dyip-juami-tiongson",
+        "name": "Juami Tiongson",
+        "jersey": "3",
         "position": "G",
-        "height": "5' 8\"",
-        "weight": "160 lbs",
-        "age": 28,
-        "country": null,
-        "college": "De La Salle",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-roi-sumang",
-        "name": "Roi Sumang",
-        "jersey": "12",
-        "position": "G",
-        "height": "5' 8\"",
-        "weight": "160 lbs",
+        "height": "5' 10\"",
+        "weight": "175 lbs",
         "age": 35,
-        "country": null,
-        "college": "UE",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-john-amores",
-        "name": "John Amores",
-        "jersey": "13",
-        "position": "G",
-        "height": "6' 2\"",
-        "weight": "178 lbs",
-        "age": 27,
-        "country": null,
-        "college": "José Rizal",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-von-pessumal",
-        "name": "Von Pessumal",
-        "jersey": "19",
-        "position": "G/F",
-        "height": "6' 2\"",
-        "weight": "185 lbs",
-        "age": 33,
         "country": null,
         "college": "Ateneo",
         "headshot": null
       },
       {
-        "id": "titan-ultra-giant-risers-aris-dionisio",
-        "name": "Aris Dionisio",
-        "jersey": "21",
-        "position": "F",
-        "height": "6' 4\"",
-        "weight": null,
-        "age": 31,
-        "country": null,
-        "college": "St. Clare",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-cade-flores",
-        "name": "Cade Flores",
-        "jersey": "22",
-        "position": "F",
-        "height": "6' 5\"",
-        "weight": "214 lbs",
-        "age": 28,
-        "country": null,
-        "college": "Arellano",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-mark-omega",
-        "name": "Mark Omega",
-        "jersey": "23",
-        "position": "C",
-        "height": "6' 5\"",
-        "weight": null,
-        "age": 26,
-        "country": null,
-        "college": "Letran",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-joshua-munzon",
-        "name": "Joshua Munzon",
-        "jersey": "24",
-        "position": "G/F",
-        "height": "6' 4\"",
-        "weight": "200 lbs",
-        "age": 31,
-        "country": null,
-        "college": "Cal State LA",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-axel-i-igo",
-        "name": "Axel Iñigo",
-        "jersey": "26",
+        "id": "terrafirma-dyip-paul-garcia",
+        "name": "Paul Garcia",
+        "jersey": "4",
         "position": "G",
-        "height": "5' 9\"",
-        "weight": null,
-        "age": 32,
-        "country": null,
-        "college": "Far Eastern",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-king-caralipio",
-        "name": "King Caralipio",
-        "jersey": "27",
-        "position": "F",
-        "height": "6' 2\"",
-        "weight": "176 lbs",
-        "age": 29,
-        "country": null,
-        "college": "Letran",
-        "headshot": null
-      },
-      {
-        "id": "titan-ultra-giant-risers-mark-sangco",
-        "name": "Mark Sangco",
-        "jersey": "28",
-        "position": "F",
-        "height": "6' 5\"",
-        "weight": null,
+        "height": "5' 11\"",
+        "weight": "170 lbs",
         "age": 27,
         "country": null,
-        "college": "St. Benilde",
+        "college": "Ateneo",
         "headshot": null
       },
       {
-        "id": "titan-ultra-giant-risers-mario-barasi",
-        "name": "Mario Barasi",
-        "jersey": "–",
+        "id": "terrafirma-dyip-keith-zaldivar",
+        "name": "Keith Zaldivar",
+        "jersey": "5",
         "position": "C",
-        "height": "6' 8\"",
+        "height": "6' 6\"",
         "weight": null,
-        "age": 26,
+        "age": 30,
         "country": null,
         "college": "Adamson",
         "headshot": null
       },
       {
-        "id": "titan-ultra-giant-risers-james-martinez",
-        "name": "James Martinez",
-        "jersey": "–",
+        "id": "terrafirma-dyip-louie-sangalang",
+        "name": "Louie Sangalang",
+        "jersey": "6",
+        "position": "F/C",
+        "height": "6' 4\"",
+        "weight": "198 lbs",
+        "age": 28,
+        "country": null,
+        "college": "Letran",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-chris-miller",
+        "name": "Chris Miller",
+        "jersey": "8",
+        "position": "G",
+        "height": "6' 2\"",
+        "weight": "180 lbs",
+        "age": 33,
+        "country": null,
+        "college": "Salem",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-cj-catapusan",
+        "name": "CJ Catapusan",
+        "jersey": "9",
+        "position": "F",
+        "height": "6' 3\"",
+        "weight": null,
+        "age": 29,
+        "country": null,
+        "college": "UP",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-aljon-mariano",
+        "name": "Aljon Mariano",
+        "jersey": "10",
+        "position": "F",
+        "height": "6' 3\"",
+        "weight": "175 lbs",
+        "age": 34,
+        "country": null,
+        "college": "UST",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-ben-adamos",
+        "name": "Ben Adamos",
+        "jersey": "11",
+        "position": "C",
+        "height": "6' 7\"",
+        "weight": "200 lbs",
+        "age": 30,
+        "country": null,
+        "college": "UPHSD",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-maverick-ahanmisi-fa-",
+        "name": "Maverick Ahanmisi (FA)",
+        "jersey": "13",
+        "position": "G",
+        "height": "6' 2\"",
+        "weight": "190 lbs",
+        "age": 35,
+        "country": null,
+        "college": "Minnesota",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-geo-chiu",
+        "name": "Geo Chiu",
+        "jersey": "18",
+        "position": "C",
+        "height": "6' 10\"",
+        "weight": "249 lbs",
+        "age": 25,
+        "country": null,
+        "college": "Ateneo",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-joseph-eriobu",
+        "name": "Joseph Eriobu",
+        "jersey": "23",
+        "position": "F",
+        "height": "6' 4\"",
+        "weight": "198 lbs",
+        "age": 34,
+        "country": null,
+        "college": "Mapúa",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-mark-nonoy",
+        "name": "Mark Nonoy",
+        "jersey": "24",
         "position": "G",
         "height": "5' 9\"",
-        "weight": "170 lbs",
-        "age": 39,
+        "weight": null,
+        "age": 26,
         "country": null,
-        "college": "UE",
+        "college": "De La Salle",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-jm-bravo",
+        "name": "JM Bravo",
+        "jersey": "26",
+        "position": "F",
+        "height": "6' 4\"",
+        "weight": null,
+        "age": 26,
+        "country": null,
+        "college": "Lyceum",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-shawn-umali",
+        "name": "Shawn Umali",
+        "jersey": "28",
+        "position": "F/C",
+        "height": "6' 4\"",
+        "weight": "242 lbs",
+        "age": 26,
+        "country": null,
+        "college": "St. Benilde",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-didat-hanapi",
+        "name": "Didat Hanapi",
+        "jersey": "30",
+        "position": "G/F",
+        "height": "6' 2\"",
+        "weight": null,
+        "age": 25,
+        "country": null,
+        "college": "Adamson",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-brent-paraiso",
+        "name": "Brent Paraiso",
+        "jersey": "38",
+        "position": "G",
+        "height": "6' 1\"",
+        "weight": "190 lbs",
+        "age": 28,
+        "country": null,
+        "college": "Letran",
         "headshot": null
       }
     ],
@@ -2367,8 +2297,8 @@
         "headshot": null
       },
       {
-        "id": "tnt-tropang-5g-jayson-castro-fa-",
-        "name": "Jayson Castro (FA)",
+        "id": "tnt-tropang-5g-jayson-castro",
+        "name": "Jayson Castro",
         "jersey": "17",
         "position": "G",
         "height": "5' 10\"",
@@ -2475,8 +2405,8 @@
         "headshot": null
       },
       {
-        "id": "tnt-tropang-5g-jeo-ambohot",
-        "name": "Jeo Ambohot",
+        "id": "tnt-tropang-5g-jeo-ambohot-in-",
+        "name": "Jeo Ambohot (IN)",
         "jersey": "60",
         "position": "F/C",
         "height": "6' 7\"",
@@ -2711,7 +2641,7 @@
         "team": {
           "id": "titan-ultra-giant-risers",
           "name": "Titan Ultra Giant Risers",
-          "abbr": "TUGR",
+          "abbr": "TGR",
           "logo": null
         },
         "wins": 2,
@@ -2836,7 +2766,7 @@
             "team": {
               "id": "titan-ultra-giant-risers",
               "name": "Titan Ultra Giant Risers",
-              "abbr": "TUGR",
+              "abbr": "TGR",
               "logo": null
             },
             "wins": 2,
@@ -2962,6 +2892,93 @@
     ]
   },
   "games": [
+    {
+      "id": "ab-PBA-2026-12-11-nlex-rw-fiberxers",
+      "league": "PBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-11T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "nlex-road-warriors",
+        "name": "NLEX Road Warriors",
+        "abbr": "NLE",
+        "logo": null,
+        "score": 108,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "converge-fiberxers",
+        "name": "Converge FiberXers",
+        "abbr": "CON",
+        "logo": null,
+        "score": 107,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-PBA-2026-12-09-ginebra-k-tnt-trop-",
+      "league": "PBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-09T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "barangay-ginebra-san-miguel",
+        "name": "Barangay Ginebra San Miguel",
+        "abbr": "BAR",
+        "logo": null,
+        "score": 74,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "tnt-tropang-5g",
+        "name": "TNT Tropang 5G",
+        "abbr": "TNT",
+        "logo": null,
+        "score": 82,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-PBA-2026-12-09-fiberxers-nlex-rw",
+      "league": "PBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-09T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "converge-fiberxers",
+        "name": "Converge FiberXers",
+        "abbr": "CON",
+        "logo": null,
+        "score": 88,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "nlex-road-warriors",
+        "name": "NLEX Road Warriors",
+        "abbr": "NLE",
+        "logo": null,
+        "score": 109,
+        "linescores": [],
+        "leaders": []
+      }
+    },
     {
       "id": "ab-PBA-2026-12-06-ginebra-k-tnt-trop-",
       "league": "PBA",
@@ -3698,8 +3715,8 @@
       "venue": null,
       "city": null,
       "home": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 117,
@@ -3852,8 +3869,8 @@
         "leaders": []
       },
       "away": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 115,
@@ -3930,8 +3947,8 @@
       "venue": null,
       "city": null,
       "home": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 119,
@@ -4220,8 +4237,8 @@
       "venue": null,
       "city": null,
       "home": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 113,
@@ -4345,8 +4362,8 @@
         "leaders": []
       },
       "away": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 80,
@@ -4510,8 +4527,8 @@
       "venue": null,
       "city": null,
       "home": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 132,
@@ -4780,8 +4797,8 @@
         "leaders": []
       },
       "away": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 105,
@@ -4925,8 +4942,8 @@
         "leaders": []
       },
       "away": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 126,
@@ -5041,8 +5058,8 @@
         "leaders": []
       },
       "away": {
-        "id": "titan-ultra-giant-risers",
-        "name": "Titan Ultra Giant Risers",
+        "id": "titan-ugr",
+        "name": "Titan UGR",
         "abbr": "TIT",
         "logo": null,
         "score": 103,
@@ -5191,93 +5208,6 @@
         "abbr": "PHO",
         "logo": null,
         "score": 81,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-PBA-2026-07-18-terrafi--sm-beer-",
-      "league": "PBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-07-18T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "terrafirma-dyip",
-        "name": "Terrafirma Dyip",
-        "abbr": "TER",
-        "logo": null,
-        "score": 104,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "san-miguel-beermen",
-        "name": "San Miguel Beermen",
-        "abbr": "SAN",
-        "logo": null,
-        "score": 109,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-PBA-2026-07-18-rain-or-s--meralco-b",
-      "league": "PBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-07-18T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "rain-or-shine-elasto-painters",
-        "name": "Rain or Shine Elasto Painters",
-        "abbr": "RAI",
-        "logo": null,
-        "score": 114,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "meralco-bolts",
-        "name": "Meralco Bolts",
-        "abbr": "MER",
-        "logo": null,
-        "score": 122,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-PBA-2026-07-17-macau-bb-fiberxers",
-      "league": "PBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-07-17T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "macau-bb",
-        "name": "Macau BB",
-        "abbr": "MAC",
-        "logo": null,
-        "score": 124,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "converge-fiberxers",
-        "name": "Converge FiberXers",
-        "abbr": "CON",
-        "logo": null,
-        "score": 149,
         "linescores": [],
         "leaders": []
       }
@@ -14494,303 +14424,108 @@
   ],
   "news": [
     {
-      "id": "PBA-pbanlexroutsconvergetomoveclosertohistor",
+      "id": "PBA-pbajimmyalapagssuccessatnlexnotasurprise",
       "league": "PBA",
-      "title": "PBA: NLEX routs Converge to move closer to historic Finals berth",
+      "title": "PBA: Jimmy Alapag’s success at NLEX not a surprise for ex-Kings staffer",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "SCHEDULE: 2026 PBA Governors’ Cup semifinals ANTIPOLO—NLEX moved on the doorstep of its first-ever Finals appearance after blowing out Converge, 109-88, on Wednesday for a 2-1 lead in the 2026 PBA Governors’ Cup semis at Ynares Center here. The Road Warriors pulled off a role-rev",
-      "published": "2026-12-10T00:06:49.000Z",
+      "description": "Former NBA player and coach Bobby Jackson is glad to see his good friend Jimmy Alapag translate the knowledge gained from his time with the Sacramento Kings into a PBA Finals stint as NLEX mentor. Jackson was on hand to watch Alapag steer the Road Warriors to a 108-107 escape act",
+      "published": "2026-12-14T04:20:56.000Z",
       "byline": "Inquirer Sports",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image1-2.jpg",
-      "url": "https://sports.inquirer.net/710643/pba-nlex-routs-converge-to-move-closer-to-historic-finals-berth"
+      "image": "https://sports.inquirer.net/files/2026/12/IMG_2178_PBA-50-Governors-Cup-semifinals-Converge-NLEX_Jimmy-Alapag-scaled.jpg",
+      "url": "https://sports.inquirer.net/711190/alapag-gaining-success-at-nlex-not-a-surprise-for-ex-sacramento-staffer"
     },
     {
-      "id": "PBA-pbachotreyeshopeshungercarriestnttogover",
+      "id": "PBA-pbaconvergesdeltapinedacallsforlastingof",
       "league": "PBA",
-      "title": "PBA: Chot Reyes hopes hunger carries TNT to Governors’ Cup crown",
+      "title": "PBA: Converge’s Delta Pineda calls for lasting officiating reforms",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "ANTIPOLO—Making it six straight times in the Finals is no ordinary feat for TNT. Though back in familiar territory, the Tropang 5G will be aiming to end a string of successive losses when they face either the NLEX Road Warriors or Converge FiberXers for the PBA Governors’ Cup cro",
-      "published": "2026-12-09T23:27:39.000Z",
+      "description": "MANILA, Philippines–Converge coach Delta Pineda is hopeful that the non-call in the semifinal loss to NLEX that eliminated his team in the 2026 PBA Governors’ Cup can help the league impose better measures on its officiating. Pineda came out with a statement before midnight Satur",
+      "published": "2026-12-13T18:39:20.000Z",
       "byline": "Inquirer Sports",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image4-1.jpg",
-      "url": "https://sports.inquirer.net/710621/pba-chot-reyes-hopes-hunger-carries-tnt-to-governors-cup-crown"
+      "image": "https://sports.inquirer.net/files/2026/12/IMG_2681_PBA-50-Governors-Cup-semifinals-Converge-NLEX_Delta-Pineda-scaled.jpg",
+      "url": "https://sports.inquirer.net/711036/pba-converges-delta-pineda-calls-for-lasting-officiating-reforms"
     },
     {
-      "id": "PBA-pbaginebrassemisexitendsdecadelongfinals",
+      "id": "PBA-siblingwartntnlexgoallout",
       "league": "PBA",
-      "title": "PBA: Ginebra’s semis exit ends decade-long Finals run for SMC teams",
+      "title": "Sibling war: TNT, NLEX go all out",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "ANTIPOLO—San Miguel Corporation’s long streak of PBA Finals appearances came to an end on Wednesday. Barangay Ginebra’s 3-0 semifinal loss to TNT in the 2026 Governors’ Cup semifinals at Ynares Center here marked the first time in 10 years that an SMC team failed to make the PBA’",
-      "published": "2026-12-09T21:53:07.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image10-ginebra-tim-cone-huddle.jpg",
-      "url": "https://sports.inquirer.net/710613/pba-ginebra-exit-ends-decade-long-finals-run-for-smc-teams"
-    },
-    {
-      "id": "PBA-pbatntcompletessweepofginebratoreachsixt",
-      "league": "PBA",
-      "title": "PBA: TNT completes sweep of Ginebra to reach sixth straight Finals",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "SCHEDULE: 2026 PBA Governors’ Cup semifinals ANTIPOLO—TNT marched to a sixth consecutive Finals appearance after defeating Barangay Ginebra, 82-74, on Wednesday to complete a 3-0 sweep of the 2026 PBA Governors’ Cup semifinals at Ynares Center here. Jordan Heading delivered three",
-      "published": "2026-12-09T21:25:35.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image8-1.jpg",
-      "url": "https://sports.inquirer.net/710607/pba-tnt-completes-sweep-of-ginebra-to-reach-sixth-straight-finals"
-    },
-    {
-      "id": "PBA-chotreyesknowstheburdentimconecarriesbec",
-      "league": "PBA",
-      "title": "Chot Reyes knows the burden Tim Cone carries — because he has walked the same road",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "ANTIPOLO — Chot Reyes knows how difficult it is to juggle Gilas Pilipinas and PBA coaching duties, having been in that position one too many times. That’s why he consoled Tim Cone after TNT ousted Ginebra in the Season 50 Governors’ Cup semifinals Wednesday, as he feels for the s",
-      "published": "2026-12-09T14:33:58.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/11/2027-FIBA-World-Cup-Gilas-vs-Iran-Tim-Cone-150x150.jpg",
-      "url": "https://tiebreakertimes.com.ph/tbt/chot-reyes-knows-the-burden-tim-cone-carries-because-he-has-walked-the-same-road/392361"
-    },
-    {
-      "id": "PBA-roadwarriorsonvergeofoustingfiberxersinp",
-      "league": "PBA",
-      "title": "Road Warriors on verge of ousting FiberXers in PBA semis series",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "The NLEX Road Warriors are a win away from a first-ever PBA Finals stint after blasting the Converge FiberXers, 109-88, in Game 3 of their best-of-five Governors’ Cup semifinal series Wednesday at the Ynares Center in Antipolo.",
-      "published": "2026-12-09T14:33:00.000Z",
+      "description": "The PBA Season 50 Governors’ Cup titular series offers a different look, a refreshing new flavor.",
+      "published": "2026-12-13T16:00:00.000Z",
       "byline": "PhilStar",
       "tag": "Report",
       "image": null,
-      "url": "https://www.philstar.com/sports/2026/12/09/2575762/road-warriors-verge-ousting-fiberxers-pba-semis-series"
+      "url": "https://www.philstar.com/sports/2026/12/14/2576703/sibling-war-tnt-nlex-go-all-out"
     },
     {
-      "id": "PBA-pbanlexblowsoutconvergeingame3toregainse",
+      "id": "PBA-pbaseason51stickstomarch2027startdespite",
       "league": "PBA",
-      "title": "PBA: NLEX blows out Converge in Game 3 to regain semis series lead",
+      "title": "PBA Season 51 sticks to March 2027 start despite calls for earlier opener",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "NLEX regained control of its PBA Season 50 Governors' Cup best-of-five semifinals series against Converge after pulling off a 109-88 thrashing in Game 3 on Wednesday at the Ynares Center Antipolo.",
-      "published": "2026-12-09T14:30:56.000Z",
-      "byline": "GMA News",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012159/pba-nlex-blows-out-converge-in-game-3-to-regain-semis-series-lead/story/"
-    },
-    {
-      "id": "PBA-nlexmaulsconvergemovesonewinawayfrommaid",
-      "league": "PBA",
-      "title": "NLEX mauls Converge, moves one win away from maiden PBA Finals appearance",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "ANTIPOLO — NLEX moved one win away from clinching its maiden PBA Finals appearance following a 109-88 victory over Converge in Game 3 of the Season 50 Governors’ Cup semis, Wednesday night at the Ynares Center here. After getting blasted in Game 2, the Road Warriors punched back ",
-      "published": "2026-12-09T14:21:42.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/12/2026-PBA-Governors-Cup-Semifinals-Game-3-NLEX-vs-Converge-L-Jay-Gonzales-150x150.jpg",
-      "url": "https://tiebreakertimes.com.ph/tbt/nlex-mauls-converge-moves-one-win-away-from-maiden-pba-finals-appearance/392356"
-    },
-    {
-      "id": "PBA-pbaayearafterachillesinjuryrondaehollisj",
-      "league": "PBA",
-      "title": "PBA: A year after Achilles injury, Rondae Hollis-Jefferson returns to finals with TNT",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Last year, Rondae Hollis-Jefferson experienced one of the biggest setbacks of his career after sustaining an Achilles tear in an EASL game in December 2025.",
-      "published": "2026-12-09T14:11:11.000Z",
-      "byline": "GMA News",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012155/pba-a-year-after-achilles-injury-rondae-hollis-jefferson-returns-to-finals-with-tnt/story/"
-    },
-    {
-      "id": "PBA-timconeproudofginebrasoverachievingcampa",
-      "league": "PBA",
-      "title": "Tim Cone proud of Ginebra’s overachieving campaign despite early exit",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "ANTIPOLO – Ginebra met a harsh end to its PBA Season 50 campaign on Wednesday night, yet Coach Tim Cone remained pleased with how his team managed to exceed expectations during the entire Governors’ Cup. Even though the Kings got swept by TNT, the league’s winningest mentor belie",
-      "published": "2026-12-09T13:14:13.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/12/2026-PBA-Governors-Cup-Semifinals-Game-3-TNT-vs-Ginebra-Jordan-Murphy-1-150x150.jpg",
-      "url": "https://tiebreakertimes.com.ph/tbt/tim-cone-proud-of-ginebras-overachieving-campaign-despite-early-exit/392344"
-    },
-    {
-      "id": "PBA-pbajordanheadingdropshugetripleslateastn",
-      "league": "PBA",
-      "title": "PBA: Jordan Heading drops huge triples late as TNT sweeps Barangay Ginebra in semis",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Jordan Heading caught fire from downtown to help turn a close game into an 82-74 win for TNT against Barangay Ginebra in Game 3 of the PBA Season 50 Governors' Cup semifinals on Wednesday at the Ynares Center Antipolo.",
-      "published": "2026-12-09T12:15:03.000Z",
-      "byline": "GMA News",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012145/pba-jordan-heading-drops-huge-triples-late-as-tnt-sweeps-ginebra-in-semis/story/"
-    },
-    {
-      "id": "PBA-tropang5gdisposeofginkingstomakepbafinal",
-      "league": "PBA",
-      "title": "Tropang 5G dispose of Gin Kings to make PBA finals",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "TNT is heading to the PBA Governors’ Cup finals after sweeping Barangay Ginebra, 82-74, in their semifinal bracket Wednesday evening at the Ynares Center in Antipolo.",
-      "published": "2026-12-09T11:33:00.000Z",
-      "byline": "PhilStar",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.philstar.com/sports/2026/12/09/2575726/tropang-5g-dispose-gin-kings-make-pba-finals"
-    },
-    {
-      "id": "PBA-tntsweepsginebramarchesintosixthstraight",
-      "league": "PBA",
-      "title": "TNT sweeps Ginebra, marches into sixth straight PBA Finals",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "ANTIPOLO – Jordan Heading powered the closeout as a vengeful TNT finished off Barangay Ginebra, 82-74, to sweep its way into the PBA Season 50 Governors’ Cup Finals, Wednesday evening at the Ynares Center here. The lefty gunner finished with 17 points, including a personal 9-0 ru",
-      "published": "2026-12-09T11:31:01.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/12/2026-PBA-Governors-Cup-Semifinals-Game-3-TNT-vs-Ginebra-Rondae-Hollis-Jefferson-1-150x150.jpg",
-      "url": "https://tiebreakertimes.com.ph/tbt/tnt-sweeps-ginebra-marches-into-sixth-straight-pba-finals/392320"
-    },
-    {
-      "id": "PBA-williemarcialreprimandsbaltazarsemeradov",
-      "league": "PBA",
-      "title": "Willie Marcial reprimands Baltazar, Semerad over physical exchanges",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "ANTIPOLO — Justine Baltazar and Tony Semerad have been reprimanded for their physical exchanges during the first two games of the PBA Season 50 Governors’ Cup semifinal series between NLEX and Converge. Both players have been admonished by Commissioner Willie Marcial during halft",
-      "published": "2026-12-09T10:52:00.000Z",
+      "description": "The PBA is still opening its 51st season in March, after all. As plans to start earlier fell through, the league confirmed that the 2027 competitions are set for a March 7 start at the SMART Araneta Coliseum, “Ayun ang napag-desisyunan ng ating board,” Commissioner Willie Marcial",
+      "published": "2026-12-13T11:50:41.000Z",
       "byline": "Tiebreaker Times",
       "tag": "Report",
       "image": null,
-      "url": "https://tiebreakertimes.com.ph/tbt/willie-marcial-reprimands-baltazar-semerad-over-physical-exchanges/392315"
+      "url": "https://tiebreakertimes.com.ph/tbt/pba-season-51-sticks-to-march-2027-start-despite-calls-for-earlier-opener/392610"
     },
     {
-      "id": "PBA-djfennerreadyfornextchallengewithpbadraf",
+      "id": "PBA-2026batangpinoykicksoffinbacolod",
       "league": "PBA",
-      "title": "DJ Fenner ready for next challenge with PBA Draft in sight",
+      "title": "2026 Batang Pinoy kicks off in Bacolod",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "DJ Fenner is keeping his sights on the PBA after helping Abra Solid North capture the SportsPlus Maharlika Pilipinas Basketball League championship, with the 33-year-old forward eyeing a spot in the January 17 Rookie Draft. The 6-foot-6 Fil-Am, who emerged as one of the standout ",
-      "published": "2026-12-09T08:36:12.000Z",
+      "description": "BACOLOD CITY—Around 36,000 delegates from 207 local government units (LGUs) converged in this city as the 2026 Batang Pinoy officially opened on Saturday, Dec. 12, with an estimated 40,000 people attending the opening ceremonies at the 25-hectare Panaad Park and Sports Complex. T",
+      "published": "2026-12-13T10:18:02.000Z",
+      "byline": "Inquirer Sports",
+      "tag": "Report",
+      "image": "https://sports.inquirer.net/files/2026/12/Biggest-Batang-Pinoy-kicks-off-in-Bacolod-.jpg",
+      "url": "https://sports.inquirer.net/710959/2026-batang-pinoy-kicks-off-in-bacolod"
+    },
+    {
+      "id": "PBA-game2brigetteeyesfittingchampionshipfare",
+      "league": "PBA",
+      "title": "‘Game 2 Brigette’ eyes fitting championship farewell with UST",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "There was Game 6 Klay Thompson in the NBA. There was Game 7 Glenn Khobuntin in the PBA. In the UAAP, there is Game 2 Brigette Santos. And she hopes that trend continues in the UAAP Season 89 Collegiate Women’s Basketball Finals, with the odds more in her favor this time around. F",
+      "published": "2026-12-13T10:01:47.000Z",
       "byline": "Tiebreaker Times",
       "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/09/2026-MPBL-Abra-def-Caloocan-DJ-Fenner-150x150.jpeg",
-      "url": "https://tiebreakertimes.com.ph/tbt/dj-fenner-ready-for-next-challenge-with-pba-draft-in-sight/392309"
+      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/12/UAAP-89-WBB-Finals-G1-UST-vs.-NU-Brig-Santos-0886-150x150.jpg",
+      "url": "https://tiebreakertimes.com.ph/tbt/game-2-brigette-eyes-fitting-championship-farewell-with-ust/392603"
     },
     {
-      "id": "PBA-chotpushesasideunwantedmemoryastntgoesfo",
+      "id": "PBA-bitterendforfiberxersasmissedcallmarsexi",
       "league": "PBA",
-      "title": "Chot pushes aside unwanted memory as TNT goes for jugular vs Ginebra",
+      "title": "Bitter end for FiberXers as missed call mars exit",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "SCHEDULE: 2026 PBA Governors’ Cup semifinals TNT coach Chot Reyes would rather have a selective memory than recall that one time he failed to capitalize on a similar opportunity he has now. “Don’t remind me,” Reyes said with a smile when PBA chief statistician Fidel Mangonon III ",
-      "published": "2026-12-09T05:30:03.000Z",
+      "description": "In some distant branch of reality of the multiverse, Cameron Clark made his way to the foul line, knocked down two free throws and kept Converge’s PBA Governors’ Cup campaign alive. This reality wasn’t as kind to Clark and the FiberXers. “Clear as day, it was a foul,” the Converg",
+      "published": "2026-12-13T04:10:33.000Z",
       "byline": "Inquirer Sports",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/1347944.png",
-      "url": "https://sports.inquirer.net/710494/chot-pushes-unwanted-memory-off-his-mind-as-tnt-goes-for-jugular-vs-ginebra"
+      "image": "https://sports.inquirer.net/files/2026/12/Coach-Delta-Pineda-13December2026.jpg",
+      "url": "https://sports.inquirer.net/710932/bitter-end-for-fiberxers-as-missed-call-mars-exit"
     },
     {
-      "id": "PBA-pbaup20chotreyeswantsnorepeatofwhathappe",
+      "id": "PBA-pbaadmitsmistakelateinnlexssemiswinoverc",
       "league": "PBA",
-      "title": "PBA: Up 2-0, Chot Reyes wants no repeat of what happened 16 years ago",
+      "title": "PBA admits mistake late in NLEX’s semis win over Converge",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "MANILA, Philippines–TNT coach Chot Reyes would rather have a select memory than recall that one time he failed to capitalize on a similar opportunity he has now. “Wag mo nang paalala (Don’t remind me about that),” Reyes said with a smile when he was reminded by PBA chief statisti",
-      "published": "2026-12-08T14:44:29.000Z",
+      "description": "MANILA, Philippines–The PBA acknowledged on Saturday that a foul should have been called during the controversial final seconds of the Governors’ Cup semifinals between Converge and NLEX. PBA commissioner Willie Marcial said the referee responsible for not calling a foul on the R",
+      "published": "2026-12-12T19:47:40.000Z",
       "byline": "Inquirer Sports",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image11-3.jpg",
-      "url": "https://sports.inquirer.net/710472/pba-up-2-0-chot-reyes-wants-no-repeat-of-what-happened-16-years-ago"
-    },
-    {
-      "id": "PBA-conefinedp20000bypbaforconfrontingoffici",
-      "league": "PBA",
-      "title": "Cone fined P20,000 by PBA for confronting officials after Game 2 loss",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines–Coach Tim Cone was fined P20,000 for trying to confront officials after Barangay Ginebra’s 86-81 loss in Game 2 of the PBA Governors’ Cup semifinals. PBA commissioner Willie Marcial said Cone was penalized for violating league guidelines that prohibited any me",
-      "published": "2026-12-08T14:13:18.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image3-9.jpg",
-      "url": "https://sports.inquirer.net/710469/cone-fined-p20000-by-pba-for-confronting-officials-after-game-2-loss"
-    },
-    {
-      "id": "PBA-pbathompsonginebrastayinghopefuldespitef",
-      "league": "PBA",
-      "title": "PBA: Thompson, Ginebra staying hopeful despite facing elimination",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines–Scottie Thompson said it is not the right time for Barangay Ginebra to lose any hope of a comeback in the PBA Governors’ Cup semifinals despite being on the brink of elimination down 0-2 against TNT. Thompson and the Gin Kings will try to prevent a sweep in We",
-      "published": "2026-12-08T13:41:36.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image20-1.jpg",
-      "url": "https://sports.inquirer.net/710466/pba-thompson-ginebra-staying-hopeful-despite-facing-elimination"
-    },
-    {
-      "id": "PBA-pbafinesnlexsenochvaldezp30000forpunches",
-      "league": "PBA",
-      "title": "PBA fines NLEX’s Enoch Valdez P30,000 for punch, escapes suspension",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines–NLEX’s Enoch Valdez was slapped with a P30,000 fine by the PBA after swinging at the head of Converge’s Justine Baltazar with a closed fist during Game 2 of the Governors’ Cup semifinals. PBA Commissioner Willie Marcial met Valdez on Monday, and he explained h",
-      "published": "2026-12-08T13:25:15.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/PBA-Image13-6.jpg",
-      "url": "https://sports.inquirer.net/710463/pba-fines-nlexs-enoch-valdez-p30000-for-punch-escapes-suspension"
-    },
-    {
-      "id": "PBA-threehappyiranstiflesgilasincrucialfibaw",
-      "league": "PBA",
-      "title": "Three-happy Iran stifles Gilas in crucial FIBA World Cup qualifier clash",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Gilas Pilipinas’ FIBA World Cup hopes are no longer in its hands after dropping a crucial game to longtime rival Iran to end the Asian qualifiers’ fifth window",
-      "published": "2026-11-29T11:50:38.000Z",
-      "byline": "Rappler",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.rappler.com/sports/gilas-pilipinas/philippines-iran-fiba-world-cup-asian-qualifiers-november-29-2026/"
-    },
-    {
-      "id": "PBA-boatwrightdebutsstrongasgilasroutssyriai",
-      "league": "PBA",
-      "title": "Boatwright debuts strong as Gilas routs Syria in FIBA World Cup qualifiers",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "New naturalized Filipino Bennie Boatwright and star center Kai Sotto live up to the hype as Gilas Pilipinas pummels Syria to kick off its fifth-window campaign in the 2027 FIBA World Cup Asian qualifiers",
-      "published": "2026-11-27T13:59:55.000Z",
-      "byline": "Rappler",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.rappler.com/sports/gilas-pilipinas/philippines-syria-fiba-world-cup-asian-qualifiers-november-27-2026/"
-    },
-    {
-      "id": "PBA-gilashirayaouttochasephilippinewomensbas",
-      "league": "PBA",
-      "title": "Gilas Hiraya out to chase Philippine women’s basketball dreams",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Armed with a new name and fresh off an Asian Games silver-medal breakthrough, Gilas Hiraya sets its sights on historic women’s basketball milestones in 2027",
-      "published": "2026-11-22T07:00:00.000Z",
-      "byline": "Rappler",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.rappler.com/people/athletes/gilas-hiraya-philippine-women-basketball-dreams/"
+      "image": "https://sports.inquirer.net/files/2026/06/IMG_0333_Gilas-Pilipinas-press-con-and-open-practice_Commissioner-Willie-Marcial-scaled.jpg",
+      "url": "https://sports.inquirer.net/710907/pba-admits-mistake-late-in-nlexs-semis-win-over-converge"
     }
   ],
   "leaders": {
@@ -15256,12 +14991,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-09T20:21:34.424Z",
-    "rosters": "2026-12-09T20:21:34.424Z",
+    "teams": "2026-12-13T21:10:36.162Z",
+    "rosters": "2026-12-13T21:10:36.162Z",
     "playerStats": "2026-09-20T00:19:42.997Z",
-    "standings": "2026-12-09T20:21:34.424Z",
-    "games": "2026-12-09T20:21:34.424Z",
-    "news": "2026-12-09T20:21:34.424Z",
+    "standings": "2026-12-13T21:10:36.162Z",
+    "games": "2026-12-13T21:10:36.162Z",
+    "news": "2026-12-13T21:10:36.162Z",
     "leaders": "2026-09-20T00:19:42.997Z"
   },
   "carriedOver": [
