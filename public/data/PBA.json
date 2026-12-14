@@ -1,7 +1,7 @@
 {
   "league": "PBA",
   "season": "2026",
-  "fetchedAt": "2026-12-13T21:10:36.162Z",
+  "fetchedAt": "2026-12-14T05:51:32.818Z",
   "sources": [
     {
       "name": "Wikipedia (CC BY-SA)",
@@ -30,7 +30,6 @@
   ],
   "notes": [
     "pba.ph is behind a Cloudflare bot check; built from Wikipedia instead.",
-    "news Rappler: https://www.rappler.com/sports/feed/ — HTTP 403",
     "PBA results labels left unattributed: Titan UGR, Macau BB",
     "PBA standings: 2026 Governors' Cup from Wikipedia's group tables (they cite pba.ph); 13 records re-added from the page's results.",
     "PBA_PH: bot-check page; skipped",
@@ -14437,6 +14436,19 @@
       "url": "https://sports.inquirer.net/711190/alapag-gaining-success-at-nlex-not-a-surprise-for-ex-sacramento-staffer"
     },
     {
+      "id": "PBA-tonysemeradoffinalsboundnlexnamedpbaplay",
+      "league": "PBA",
+      "title": "Tony Semerad of finals-bound NLEX named PBA Player of the Week",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Tony Semerad earned the nod as the final winner of the PBA Press Corps Player of the Week for the 50th season after playing a role in NLEX’s march to its first-ever finals appearance.",
+      "published": "2026-12-14T02:03:00.000Z",
+      "byline": "PhilStar",
+      "tag": "Report",
+      "image": null,
+      "url": "https://www.philstar.com/sports/2026/12/14/2576787/tony-semerad-finals-bound-nlex-named-pba-player-week"
+    },
+    {
       "id": "PBA-pbaconvergesdeltapinedacallsforlastingof",
       "league": "PBA",
       "title": "PBA: Converge’s Delta Pineda calls for lasting officiating reforms",
@@ -14515,17 +14527,17 @@
       "url": "https://sports.inquirer.net/710932/bitter-end-for-fiberxers-as-missed-call-mars-exit"
     },
     {
-      "id": "PBA-pbaadmitsmistakelateinnlexssemiswinoverc",
+      "id": "PBA-threehappyiranstiflesgilasincrucialfibaw",
       "league": "PBA",
-      "title": "PBA admits mistake late in NLEX’s semis win over Converge",
+      "title": "Three-happy Iran stifles Gilas in crucial FIBA World Cup qualifier clash",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "MANILA, Philippines–The PBA acknowledged on Saturday that a foul should have been called during the controversial final seconds of the Governors’ Cup semifinals between Converge and NLEX. PBA commissioner Willie Marcial said the referee responsible for not calling a foul on the R",
-      "published": "2026-12-12T19:47:40.000Z",
-      "byline": "Inquirer Sports",
+      "description": "Gilas Pilipinas’ FIBA World Cup hopes are no longer in its hands after dropping a crucial game to longtime rival Iran to end the Asian qualifiers’ fifth window",
+      "published": "2026-11-29T11:50:38.000Z",
+      "byline": "Rappler",
       "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/06/IMG_0333_Gilas-Pilipinas-press-con-and-open-practice_Commissioner-Willie-Marcial-scaled.jpg",
-      "url": "https://sports.inquirer.net/710907/pba-admits-mistake-late-in-nlexs-semis-win-over-converge"
+      "image": null,
+      "url": "https://www.rappler.com/sports/gilas-pilipinas/philippines-iran-fiba-world-cup-asian-qualifiers-november-29-2026/"
     }
   ],
   "leaders": {
@@ -14991,12 +15003,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-13T21:10:36.162Z",
-    "rosters": "2026-12-13T21:10:36.162Z",
+    "teams": "2026-12-14T05:51:32.818Z",
+    "rosters": "2026-12-14T05:51:32.818Z",
     "playerStats": "2026-09-20T00:19:42.997Z",
-    "standings": "2026-12-13T21:10:36.162Z",
-    "games": "2026-12-13T21:10:36.162Z",
-    "news": "2026-12-13T21:10:36.162Z",
+    "standings": "2026-12-14T05:51:32.818Z",
+    "games": "2026-12-14T05:51:32.818Z",
+    "news": "2026-12-14T05:51:32.818Z",
     "leaders": "2026-09-20T00:19:42.997Z"
   },
   "carriedOver": [
