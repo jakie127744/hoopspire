@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-13T21:10:51.322Z",
+  "fetchedAt": "2026-12-15T01:08:54.479Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -5003,6 +5003,19 @@
   ],
   "news": [
     {
+      "id": "TPBL-589",
+      "league": "TPBL",
+      "title": "December 14, 2026 Alliance Announcement",
+      "originalTitle": "2026.12.14 聯盟公告",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-14T13:09:53.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/589/IL31wPLmf5sEJYvLiwPKgoZOmVABjV67c4A6ywBI.png?20261214211203",
+      "url": "https://tpbl.basketball/news/589"
+    },
+    {
       "id": "TPBL-577",
       "league": "TPBL",
       "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 👑 Landers Nolley II FOR REAL 🤫",
@@ -5144,19 +5157,6 @@
       "tag": "League",
       "image": "https://assets.tpbl.basketball/production/posts/567/L2zuKWGtT9btkoQCN348D5eimP5tjYDkhvyKJwPt.jpg?20261201131057",
       "url": "https://tpbl.basketball/news/567"
-    },
-    {
-      "id": "TPBL-564",
-      "league": "TPBL",
-      "title": "November 29, 2026 League Announcement - Postponed Match Information",
-      "originalTitle": "2026.11.29 聯盟公告-延賽資訊",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-11-29T05:28:33.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/564/tXs9IrxOWUIHutYkkHwwpLIGn09NkOT6s2cB2CDU.png?20261129134559",
-      "url": "https://tpbl.basketball/news/564"
     }
   ],
   "leaders": {
@@ -5622,12 +5622,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-13T21:10:51.322Z",
-    "rosters": "2026-12-13T21:10:51.322Z",
-    "playerStats": "2026-12-13T21:10:51.322Z",
-    "standings": "2026-12-13T21:10:51.322Z",
-    "games": "2026-12-13T21:10:51.322Z",
-    "news": "2026-12-13T21:10:51.322Z",
-    "leaders": "2026-12-13T21:10:51.322Z"
+    "teams": "2026-12-15T01:08:54.479Z",
+    "rosters": "2026-12-15T01:08:54.479Z",
+    "playerStats": "2026-12-15T01:08:54.479Z",
+    "standings": "2026-12-15T01:08:54.479Z",
+    "games": "2026-12-15T01:08:54.479Z",
+    "news": "2026-12-15T01:08:54.479Z",
+    "leaders": "2026-12-15T01:08:54.479Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-13T21:11:05.411Z",
+  "fetchedAt": "2026-12-15T01:09:06.749Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,64 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-13-pato-osasco",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-13T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "pato",
+        "name": "Pato",
+        "abbr": "PAT",
+        "logo": null,
+        "score": 72,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "osasco",
+        "name": "Osasco",
+        "abbr": "OSA",
+        "logo": null,
+        "score": 65,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-13-cearense-brasilia",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-13T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "cearense",
+        "name": "Cearense",
+        "abbr": "CEA",
+        "logo": null,
+        "score": 63,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "brasilia",
+        "name": "Brasilia",
+        "abbr": "BRA",
+        "logo": null,
+        "score": 72,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-12-sao-jose-flamengo",
       "league": "NBB",
       "status": "final",
@@ -15855,6 +15913,19 @@
   ],
   "news": [
     {
+      "id": "NBB-pinheiros-perde-para-o-gimnasia-e-sofre-",
+      "league": "NBB",
+      "title": "Pinheiros loses to Gimnasia and suffers its first defeat in the BCLA",
+      "originalTitle": "Pinheiros perde para o Gimnasia e sofre primeira derrota na BCLA",
+      "translatedFrom": "pt",
+      "description": "Initial plugin text After making a winning debut in the Basketball Champions League Americas (BCLA), Pinheiros lost their second game in Group C of the competition. This Sunday, the São Paulo team faced Gimnasia from Argentina and was defeated 82-59. + Pinheiros beat Biguá in",
+      "published": "2026-12-14T02:04:34.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/Rg-ECEQ5pr5zg6INOqxzI7fgqGw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/8/Eie3CURCGxKxWbENRgVw/pinheiros.jpg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/13/pinheiros-perde-para-o-gimnasia-e-sofre-primeira-derrota-na-bcla.ghtml"
+    },
+    {
       "id": "NBB-pato-basquete-segura-rea-o-do-osasco-e-v",
       "league": "NBB",
       "title": "Pato Basquete holds off Osasco's comeback and wins its second consecutive game in the NBB",
@@ -16035,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/H6O9HdoHgxJLKVo6N1W4UTXeuCw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/e/kv3RGeQ42Bz3lTwj50Tg/flamengo-arena-niteroi.jpeg",
       "url": "https://ge.globo.com/basquete/noticia/2026/11/30/flamengo-fecha-acordo-para-mandar-jogos-do-nbb-na-arena-niteroi.ghtml"
-    },
-    {
-      "id": "NBB-brasil-vence-os-eua-em-ibirapuera-lotado",
-      "league": "NBB",
-      "title": "Brazil beats the U.S. in a packed Ibirapuera and moves closer to a spot in the Basketball World Cup",
-      "originalTitle": "Brasil vence os EUA em Ibirapuera lotado e se aproxima de vaga na Copa do Mundo de basquete",
-      "translatedFrom": "pt",
-      "description": "Brazil 92-88 USA | Highlights | Basketball World Cup Qualifiers The return of the Brazilian men's basketball team to one of the sport's most traditional venues ended in celebration. Back at Ibirapuera for an official game after 42 years, Brazil defeated the United States.",
-      "published": "2026-11-28T01:08:56.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/Y9ZFjMyTEYqyfpgBFvBe2H3toQQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/5/4/JYeV2nQ96WBHU0XZZZzQ/061a5125.jpg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/11/27/brasil-vence-os-eua-em-ibirapuera-lotado-e-se-aproxima-de-vaga-na-copa-do-mundo-de-basquete.ghtml"
     }
   ],
   "leaders": {
@@ -16518,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-13T21:11:05.411Z",
-    "news": "2026-12-13T21:11:05.411Z"
+    "games": "2026-12-15T01:09:06.749Z",
+    "news": "2026-12-15T01:09:06.749Z"
   },
   "carriedOver": [
     "teams",
