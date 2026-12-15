@@ -1,7 +1,7 @@
 {
   "league": "PBA",
   "season": "2026",
-  "fetchedAt": "2026-12-15T01:08:38.035Z",
+  "fetchedAt": "2026-12-15T12:10:38.690Z",
   "sources": [
     {
       "name": "Wikipedia (CC BY-SA)",
@@ -30,7 +30,6 @@
   ],
   "notes": [
     "pba.ph is behind a Cloudflare bot check; built from Wikipedia instead.",
-    "roster Terrafirma Dyip: https://en.wikipedia.org/w/api.php?action=parse&format=json&prop=text&page=Terrafirma%20Dyip — HTTP 429",
     "PBA results labels left unattributed: Titan UGR, Macau BB",
     "PBA standings: 2026 Governors' Cup from Wikipedia's group tables (they cite pba.ph); 13 records re-added from the page's results.",
     "PBA_PH: bot-check page; skipped",
@@ -1954,6 +1953,212 @@
         "age": 36,
         "country": null,
         "college": "Adamson",
+        "headshot": null
+      }
+    ],
+    "terrafirma-dyip": [
+      {
+        "id": "terrafirma-dyip-ira-bataller-fa-",
+        "name": "Ira Bataller (FA)",
+        "jersey": "0",
+        "position": "F",
+        "height": "6' 4\"",
+        "weight": null,
+        "age": 26,
+        "country": null,
+        "college": "Letran",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-juami-tiongson",
+        "name": "Juami Tiongson",
+        "jersey": "3",
+        "position": "G",
+        "height": "5' 10\"",
+        "weight": "175 lbs",
+        "age": 35,
+        "country": null,
+        "college": "Ateneo",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-paul-garcia",
+        "name": "Paul Garcia",
+        "jersey": "4",
+        "position": "G",
+        "height": "5' 11\"",
+        "weight": "170 lbs",
+        "age": 27,
+        "country": null,
+        "college": "Ateneo",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-keith-zaldivar",
+        "name": "Keith Zaldivar",
+        "jersey": "5",
+        "position": "C",
+        "height": "6' 6\"",
+        "weight": null,
+        "age": 30,
+        "country": null,
+        "college": "Adamson",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-louie-sangalang",
+        "name": "Louie Sangalang",
+        "jersey": "6",
+        "position": "F/C",
+        "height": "6' 4\"",
+        "weight": "198 lbs",
+        "age": 28,
+        "country": null,
+        "college": "Letran",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-chris-miller",
+        "name": "Chris Miller",
+        "jersey": "8",
+        "position": "G",
+        "height": "6' 2\"",
+        "weight": "180 lbs",
+        "age": 33,
+        "country": null,
+        "college": "Salem",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-cj-catapusan",
+        "name": "CJ Catapusan",
+        "jersey": "9",
+        "position": "F",
+        "height": "6' 3\"",
+        "weight": null,
+        "age": 29,
+        "country": null,
+        "college": "UP",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-aljon-mariano",
+        "name": "Aljon Mariano",
+        "jersey": "10",
+        "position": "F",
+        "height": "6' 3\"",
+        "weight": "175 lbs",
+        "age": 34,
+        "country": null,
+        "college": "UST",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-ben-adamos",
+        "name": "Ben Adamos",
+        "jersey": "11",
+        "position": "C",
+        "height": "6' 7\"",
+        "weight": "200 lbs",
+        "age": 30,
+        "country": null,
+        "college": "UPHSD",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-maverick-ahanmisi-fa-",
+        "name": "Maverick Ahanmisi (FA)",
+        "jersey": "13",
+        "position": "G",
+        "height": "6' 2\"",
+        "weight": "190 lbs",
+        "age": 35,
+        "country": null,
+        "college": "Minnesota",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-geo-chiu",
+        "name": "Geo Chiu",
+        "jersey": "18",
+        "position": "C",
+        "height": "6' 10\"",
+        "weight": "249 lbs",
+        "age": 25,
+        "country": null,
+        "college": "Ateneo",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-joseph-eriobu",
+        "name": "Joseph Eriobu",
+        "jersey": "23",
+        "position": "F",
+        "height": "6' 4\"",
+        "weight": "198 lbs",
+        "age": 34,
+        "country": null,
+        "college": "Mapúa",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-mark-nonoy",
+        "name": "Mark Nonoy",
+        "jersey": "24",
+        "position": "G",
+        "height": "5' 9\"",
+        "weight": null,
+        "age": 26,
+        "country": null,
+        "college": "De La Salle",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-jm-bravo",
+        "name": "JM Bravo",
+        "jersey": "26",
+        "position": "F",
+        "height": "6' 4\"",
+        "weight": null,
+        "age": 26,
+        "country": null,
+        "college": "Lyceum",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-shawn-umali",
+        "name": "Shawn Umali",
+        "jersey": "28",
+        "position": "F/C",
+        "height": "6' 4\"",
+        "weight": "242 lbs",
+        "age": 26,
+        "country": null,
+        "college": "St. Benilde",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-didat-hanapi",
+        "name": "Didat Hanapi",
+        "jersey": "30",
+        "position": "G/F",
+        "height": "6' 2\"",
+        "weight": null,
+        "age": 25,
+        "country": null,
+        "college": "Adamson",
+        "headshot": null
+      },
+      {
+        "id": "terrafirma-dyip-brent-paraiso",
+        "name": "Brent Paraiso",
+        "jersey": "38",
+        "position": "G",
+        "height": "6' 1\"",
+        "weight": "190 lbs",
+        "age": 28,
+        "country": null,
+        "college": "Letran",
         "headshot": null
       }
     ],
@@ -14296,32 +14501,6 @@
       "url": "https://www.philstar.com/sports/2026/12/15/2576882/hunger-games"
     },
     {
-      "id": "PBA-rogerpogoyproudofljaygonzalesgrowtheager",
-      "league": "PBA",
-      "title": "Roger Pogoy proud of L-Jay Gonzales’ growth, eager for Tams showdown in PBA Finals",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "It’s already a given that Roger Pogoy will serve as one of TNT’s defenders against Robert Bolick as NLEX stands in the way of going back-to-back in the PBA Season 50 Governors’ Cup Finals that commence this Wednesday. Both men have grown so familiar with one another after competi",
-      "published": "2026-12-14T13:37:31.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/12/2026-PBA-Governors-Cup-Semifinals-Game-3-NLEX-vs-Converge-L-Jay-Gonzales-150x150.jpg",
-      "url": "https://tiebreakertimes.com.ph/tbt/roger-pogoy-proud-of-l-jay-gonzales-growth-eager-for-tams-showdown-in-pba-finals/392711"
-    },
-    {
-      "id": "PBA-rhjknowswhattoexpectfromformerteammatebu",
-      "league": "PBA",
-      "title": "RHJ knows what to expect from former teammate Burton in PBA Finals",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Rondae Hollis-Jefferson and Deonte Burton are squaring off for the first time in the upcoming PBA Season 50 Governors’ Cup Finals, but don’t expect any sort of feeling-out phase whatsoever once the two set foot on the hardwood. Both attended the pre-Finals presser featuring TNT a",
-      "published": "2026-12-14T12:08:44.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": "https://cdn.tiebreakertimes.com.ph/wp-content/uploads/2026/12/2026-PBA-Governors-Cup-Semifinals-Game-4-NLEX-vs-Converge-Deonte-Burton-150x150.jpg",
-      "url": "https://tiebreakertimes.com.ph/tbt/rhj-knows-what-to-expect-from-former-teammate-burton-in-pba-finals/392705"
-    },
-    {
       "id": "PBA-pbachotreyesproudofhisformerplayerjimmya",
       "league": "PBA",
       "title": "PBA: Chot Reyes proud of his former player Jimmy Alapag as TNT, NLEX battle for Governors' Cup crown",
@@ -14335,32 +14514,6 @@
       "url": "https://www.gmanetwork.com/news/sports/basketball/1012605/pba-chot-reyes-proud-of-his-former-player-jimmy-alapag-as-tnt-nlex-battle-for-governors-cup-crown/story/"
     },
     {
-      "id": "PBA-chotreyesjimmyalapagrekindleoldtiesinhis",
-      "league": "PBA",
-      "title": "Chot Reyes, Jimmy Alapag rekindle old ties in historic all-MVP Finals showdown",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Chot Reyes is choosing to tune out the noise, as he wants TNT to focus on NLEX alone in the PBA Season 50 Governors’ Cup Finals. To say that the first-ever all-MVP titular duel is overflowing with storylines would be an understatement. But the veteran mentor spoke little about th",
-      "published": "2026-12-14T10:04:19.000Z",
-      "byline": "Tiebreaker Times",
-      "tag": "Report",
-      "image": null,
-      "url": "https://tiebreakertimes.com.ph/tbt/chot-reyes-jimmy-alapag-rekindle-old-ties-in-historic-all-mvp-finals-showdown/392689"
-    },
-    {
-      "id": "PBA-convergespinedaurgespbatostrengthenoffic",
-      "league": "PBA",
-      "title": "Converge's Pineda urges PBA to 'strengthen officiating standards', moves forward from non-call in NLEX series",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Converge head coach Dennis 'Delta\" Pineda urged the PBA to “strengthen officiating standards” following a controversial non-call during Game 4 of the Governors\" Cup semifinals between the FiberXers and NLEX.",
-      "published": "2026-12-14T06:24:20.000Z",
-      "byline": "GMA News",
-      "tag": "Report",
-      "image": null,
-      "url": "https://www.gmanetwork.com/news/sports/basketball/1012574/converge-s-pineda-urges-pba-to-strengthen-officiating-standards-moves-forward-from-non-call-in-nlex-se/story/"
-    },
-    {
       "id": "PBA-pbajimmyalapagssuccessatnlexnotasurprise",
       "league": "PBA",
       "title": "PBA: Jimmy Alapag’s success at NLEX not a surprise for ex-Kings staffer",
@@ -14372,19 +14525,6 @@
       "tag": "Report",
       "image": "https://sports.inquirer.net/files/2026/12/IMG_2178_PBA-50-Governors-Cup-semifinals-Converge-NLEX_Jimmy-Alapag-scaled.jpg",
       "url": "https://sports.inquirer.net/711190/alapag-gaining-success-at-nlex-not-a-surprise-for-ex-sacramento-staffer"
-    },
-    {
-      "id": "PBA-pbaconvergesdeltapinedacallsforlastingof",
-      "league": "PBA",
-      "title": "PBA: Converge’s Delta Pineda calls for lasting officiating reforms",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "MANILA, Philippines–Converge coach Delta Pineda is hopeful that the non-call in the semifinal loss to NLEX that eliminated his team in the 2026 PBA Governors’ Cup can help the league impose better measures on its officiating. Pineda came out with a statement before midnight Satur",
-      "published": "2026-12-13T18:39:20.000Z",
-      "byline": "Inquirer Sports",
-      "tag": "Report",
-      "image": "https://sports.inquirer.net/files/2026/12/IMG_2681_PBA-50-Governors-Cup-semifinals-Converge-NLEX_Delta-Pineda-scaled.jpg",
-      "url": "https://sports.inquirer.net/711036/pba-converges-delta-pineda-calls-for-lasting-officiating-reforms"
     },
     {
       "id": "PBA-threehappyiranstiflesgilasincrucialfibaw",
@@ -14863,12 +15003,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-15T01:08:38.035Z",
-    "rosters": "2026-12-15T01:08:38.035Z",
+    "teams": "2026-12-15T12:10:38.690Z",
+    "rosters": "2026-12-15T12:10:38.690Z",
     "playerStats": "2026-09-20T00:19:42.997Z",
-    "standings": "2026-12-15T01:08:38.035Z",
-    "games": "2026-12-15T01:08:38.035Z",
-    "news": "2026-12-15T01:08:38.035Z",
+    "standings": "2026-12-15T12:10:38.690Z",
+    "games": "2026-12-15T12:10:38.690Z",
+    "news": "2026-12-15T12:10:38.690Z",
     "leaders": "2026-09-20T00:19:42.997Z"
   },
   "carriedOver": [
