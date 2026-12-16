@@ -1,7 +1,7 @@
 {
   "league": "CBA",
   "season": "2026",
-  "fetchedAt": "2026-12-16T02:07:18.056Z",
+  "fetchedAt": "2026-12-16T16:56:31.223Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -16229,6 +16229,64 @@
   },
   "games": [
     {
+      "id": "ab-CBA-2026-12-15-qingdao-xinjiang",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-15T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "qingdao",
+        "name": "Qingdao",
+        "abbr": "QIN",
+        "logo": null,
+        "score": 90,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "xinjiang",
+        "name": "Xinjiang",
+        "abbr": "XIN",
+        "logo": null,
+        "score": 75,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-15-shenzhen-shandong",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-15T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "shenzhen",
+        "name": "Shenzhen",
+        "abbr": "SHE",
+        "logo": null,
+        "score": 81,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "shandong",
+        "name": "Shandong",
+        "abbr": "SHA",
+        "logo": null,
+        "score": 84,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-CBA-2026-12-14-beijing-fujian-s-",
       "league": "CBA",
       "status": "final",
@@ -18460,64 +18518,6 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-CBA-2026-10-29-xinjiang-nanjing",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-29T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "xinjiang",
-        "name": "Xinjiang",
-        "abbr": "XIN",
-        "logo": null,
-        "score": 84,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "nanjing",
-        "name": "Nanjing",
-        "abbr": "NAN",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-10-28-shenzhen-shanxi-l-",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-28T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shenzhen",
-        "name": "Shenzhen",
-        "abbr": "SHE",
-        "logo": null,
-        "score": 95,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "shanxi-l-",
-        "name": "Shanxi L.",
-        "abbr": "SHA",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
@@ -19003,8 +19003,8 @@
     "playerStats": "2026-09-20T00:20:07.377Z",
     "leaders": "2026-09-20T00:20:07.377Z",
     "standings": "2026-09-20T00:20:07.377Z",
-    "games": "2026-12-16T02:07:18.056Z",
-    "news": "2026-12-16T02:07:18.056Z"
+    "games": "2026-12-16T16:56:31.223Z",
+    "news": "2026-12-16T16:56:31.223Z"
   },
   "carriedOver": [
     "teams",

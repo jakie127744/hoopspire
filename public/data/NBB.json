@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-16T02:07:35.232Z",
+  "fetchedAt": "2026-12-16T16:56:52.020Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,64 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-15-botafogo-paulist-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-15T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "botafogo",
+        "name": "Botafogo",
+        "abbr": "BOT",
+        "logo": null,
+        "score": 80,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "paulist-",
+        "name": "Paulist.",
+        "abbr": "PAU",
+        "logo": null,
+        "score": 78,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-15-flamengo-corinthi-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-15T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "flamengo",
+        "name": "Flamengo",
+        "abbr": "FLA",
+        "logo": null,
+        "score": 80,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "corinthi-",
+        "name": "Corinthi.",
+        "abbr": "COR",
+        "logo": null,
+        "score": 82,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-14-caxias-do-u-corinth-",
       "league": "NBB",
       "status": "final",
@@ -15855,6 +15913,32 @@
   ],
   "news": [
     {
+      "id": "NBB-jogador-americano-de-basquete-volta-aos-",
+      "league": "NBB",
+      "title": "American basketball player returns to the US in a wheelchair after 19 months in prison in Indonesia",
+      "originalTitle": "Jogador americano de basquete volta aos EUA em cadeira de rodas após 19 meses preso na Indonésia",
+      "translatedFrom": "pt",
+      "description": "On Abre Aspas, Hortência talks about her relationship with Magic Paula and the dispute over the number 4 jersey. After 19 months in prison in Indonesia, where he played professional basketball, Jarred Shaw returned to the United States on Tuesday (15). The 36-year-old American arrived in Dallas, Texas, in a wheelchair.",
+      "published": "2026-12-16T14:59:17.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/etX9yggpRt6u2gLubjTOjIbYPtk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/z/wVFojRQzKploYNI3cdmA/jogador.jpg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/16/jogador-de-basquete-americano-volta-aos-eua-em-cadeira-de-rodas-apos-19-meses-preso-na-indonesia.ghtml"
+    },
+    {
+      "id": "NBB-nbb-corinthians-vence-flamengo-com-cesta",
+      "league": "NBB",
+      "title": "NBB: Corinthians beat Flamengo with Elinho's game-winning shot at the buzzer",
+      "originalTitle": "NBB: Corinthians vence Flamengo com cesta salvadora de Elinho no fim",
+      "translatedFrom": "pt",
+      "description": "Flamengo 80-82 Corinthians | Highlights | NBB 2026/27 A buzzer-beater by Elinho gave Corinthians an 82-80 victory over Flamengo on Tuesday night at Maracanãzinho in Rio. The Timão, who trailed until the last quarter, overtook the Rubro-Negro in the standings.",
+      "published": "2026-12-16T02:58:15.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/xJ6cmwt2Qsgz1erR4BVOcIDRw1c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/K/C/Es2eqNQfSKsshArtWMfQ/elinho-corinthians-nbb.jpg",
+      "url": "https://ge.globo.com/basquete/nbb/noticia/2026/12/15/nbb-corinthians-vence-o-flamengo-com-cesta-salvadora-de-elinho-no-fim.ghtml"
+    },
+    {
       "id": "NBB-pinheiros-perde-para-o-gimnasia-e-sofre-",
       "league": "NBB",
       "title": "Pinheiros loses to Gimnasia and suffers its first defeat in the BCLA",
@@ -16022,32 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/nQKk4cvxKMHcTPsEHJipdYsyORM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/P/RTooC6TfSCYWSgaLxZmA/whatsapp-image-2026-11-30-at-21.37.29.jpeg",
       "url": "https://ge.globo.com/basquete/noticia/2026/12/02/analise-classificacao-para-a-copa-do-mundo-reafirma-evolucao-do-brasil-sob-comando-de-petrovic.ghtml"
-    },
-    {
-      "id": "NBB-brasil-vence-o-m-xico-e-garante-vaga-na-",
-      "league": "NBB",
-      "title": "Brazil beats Mexico and secures a spot in the 2027 Basketball World Cup",
-      "originalTitle": "Brasil vence o México e garante vaga na Copa do Mundo de basquete de 2027",
-      "translatedFrom": "pt",
-      "description": "Brazil has qualified for the Men's Basketball World Cup, which will take place from August 27 to September 12, 2027, in Qatar. The national team secured its spot by beating Mexico 85-71 on Monday at Ibirapuera in São Paulo. The result secures an early spot for Coach A's team.",
-      "published": "2026-12-01T01:03:48.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/59hg401b1lK54yJEos596PNOIfw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/2/m/VPhjnuSgGt6cWQ65nyfA/whatsapp-image-2026-11-30-at-23.01.57.jpeg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/11/30/brasil-vence-o-mexico-e-garante-vaga-na-copa-do-mundo-de-basquete-de-2027.ghtml"
-    },
-    {
-      "id": "NBB-flamengo-fecha-acordo-para-mandar-jogos-",
-      "league": "NBB",
-      "title": "Flamengo seals deal to host NBB games at Arena Niterói",
-      "originalTitle": "Flamengo fecha acordo para mandar jogos do NBB na Arena Niterói",
-      "translatedFrom": "pt",
-      "description": "Flamengo 73-84 Franca | Highlights | NBB 2025/26 Flamengo announced on Monday an agreement to host some basketball games at Arena Niterói in the Rio Metropolitan Region. As a result, the games against Osasco and Pinheiros at the end of December are confirmed for the arena.",
-      "published": "2026-11-30T22:06:25.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/H6O9HdoHgxJLKVo6N1W4UTXeuCw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/e/kv3RGeQ42Bz3lTwj50Tg/flamengo-arena-niteroi.jpeg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/11/30/flamengo-fecha-acordo-para-mandar-jogos-do-nbb-na-arena-niteroi.ghtml"
     }
   ],
   "leaders": {
@@ -16518,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-16T02:07:35.232Z",
-    "news": "2026-12-16T02:07:35.232Z"
+    "games": "2026-12-16T16:56:52.020Z",
+    "news": "2026-12-16T16:56:52.020Z"
   },
   "carriedOver": [
     "teams",

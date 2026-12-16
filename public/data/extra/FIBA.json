@@ -1,6 +1,6 @@
 {
   "league": "FIBA",
-  "fetchedAt": "2026-12-16T02:07:49.355Z",
+  "fetchedAt": "2026-12-16T16:57:05.834Z",
   "sources": [
     {
       "name": "ESPN box scores",
@@ -2961,7 +2961,7 @@
     }
   ],
   "sectionsUpdatedAt": {
-    "news": "2026-12-16T02:07:49.355Z",
+    "news": "2026-12-16T16:57:05.834Z",
     "leaders": "2026-09-11T01:04:17.255Z",
     "playerStats": "2026-09-11T01:04:17.255Z"
   },
