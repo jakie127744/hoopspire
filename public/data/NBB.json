@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-15T01:09:06.749Z",
+  "fetchedAt": "2026-12-16T02:07:35.232Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,35 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-14-caxias-do-u-corinth-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-14T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "caxias-do",
+        "name": "Caxias do",
+        "abbr": "CAX",
+        "logo": null,
+        "score": 61,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "u-corinth-",
+        "name": "U.Corinth.",
+        "abbr": "U.C",
+        "logo": null,
+        "score": 60,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-13-pato-osasco",
       "league": "NBB",
       "status": "final",
@@ -15822,93 +15851,6 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-10-29-cruzeiro-pato",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-29T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "cruzeiro",
-        "name": "Cruzeiro",
-        "abbr": "CRU",
-        "logo": null,
-        "score": 76,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 68,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-29-minas-brasilia",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-29T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "minas",
-        "name": "Minas",
-        "abbr": "MIN",
-        "logo": null,
-        "score": 100,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "brasilia",
-        "name": "Brasilia",
-        "abbr": "BRA",
-        "logo": null,
-        "score": 61,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-29-osasco-pinheiros",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-29T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "osasco",
-        "name": "Osasco",
-        "abbr": "OSA",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "pinheiros",
-        "name": "Pinheiros",
-        "abbr": "PIN",
-        "logo": null,
-        "score": 89,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
@@ -16576,8 +16518,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-15T01:09:06.749Z",
-    "news": "2026-12-15T01:09:06.749Z"
+    "games": "2026-12-16T02:07:35.232Z",
+    "news": "2026-12-16T02:07:35.232Z"
   },
   "carriedOver": [
     "teams",
