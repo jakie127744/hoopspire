@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-16T16:56:37.256Z",
+  "fetchedAt": "2026-12-17T12:43:31.217Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -5003,6 +5003,45 @@
   ],
   "news": [
     {
+      "id": "TPBL-592",
+      "league": "TPBL",
+      "title": "December 17, 2026 – Player Transfers",
+      "originalTitle": "2026.12.17 球員異動",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-17T07:32:41.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/592/drwlZmpVtTv9fpsjXoAG9aC2PZA7Hvq1rvCZnEUk.png?20261217153408",
+      "url": "https://tpbl.basketball/news/592"
+    },
+    {
+      "id": "TPBL-591",
+      "league": "TPBL",
+      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🛡️ McGee FOR REAL 🤫",
+      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🛡️ 麥基 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-15T06:10:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/591/ZCTBpVzqGo1Q1M7Cez36alFoQxhZLpUWzoLZZi02.jpg?20261217151810",
+      "url": "https://tpbl.basketball/news/591"
+    },
+    {
+      "id": "TPBL-590",
+      "league": "TPBL",
+      "title": "🥇 | Best-performing player in a week ⚡️ Abbasi 🤫",
+      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 ⚡️ 阿巴西 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-15T06:05:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/590/9C7vJ0mDC15XqGWu5pCREsUNtrbTpEhpPE1J2hNM.jpg?20261217151633",
+      "url": "https://tpbl.basketball/news/590"
+    },
+    {
       "id": "TPBL-589",
       "league": "TPBL",
       "title": "December 14, 2026 Alliance Announcement",
@@ -5118,45 +5157,6 @@
       "tag": "League",
       "image": "https://assets.tpbl.basketball/production/posts/570/CuftI1yeKTSTAj8If5Rgx1j3woqL03kOqqg4iGEt.png?20261201184321",
       "url": "https://tpbl.basketball/news/570"
-    },
-    {
-      "id": "TPBL-569",
-      "league": "TPBL",
-      "title": "🥇 | Best-performing player in a week | 🦁 Drew 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦁 德魯 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-12-01T09:05:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/569/rXnQCqCwHAqYrt1UTrjpmkTFLAxU2tble1nnKDTU.jpg?20261201161808",
-      "url": "https://tpbl.basketball/news/569"
-    },
-    {
-      "id": "TPBL-568",
-      "league": "TPBL",
-      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🦄 Chen Zhenjie FOR REAL 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦄 陳振傑 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-12-01T09:04:00.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/568/qrE85hBwWbyiWOYRr4dHooOLSB9Kt0kZj1CboBzl.jpg?20261201161705",
-      "url": "https://tpbl.basketball/news/568"
-    },
-    {
-      "id": "TPBL-567",
-      "league": "TPBL",
-      "title": "TPBL Joins Forces with Seven Teams to Launch the \"FOR REAL LOVE Spreading Happiness\" Christmas Initiative. The main visual was unveiled today, inviting fans to convey their sentiments through gifts and handwritten greetings.",
-      "originalTitle": "TPBL 攜手七支球團啟動「FOR REAL LOVE傳遞幸福」聖誕企劃 主視覺今日公開 邀球迷以禮物與手寫祝福傳遞心意",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-12-01T05:07:24.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/567/L2zuKWGtT9btkoQCN348D5eimP5tjYDkhvyKJwPt.jpg?20261201131057",
-      "url": "https://tpbl.basketball/news/567"
     }
   ],
   "leaders": {
@@ -5622,12 +5622,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-16T16:56:37.256Z",
-    "rosters": "2026-12-16T16:56:37.256Z",
-    "playerStats": "2026-12-16T16:56:37.256Z",
-    "standings": "2026-12-16T16:56:37.256Z",
-    "games": "2026-12-16T16:56:37.256Z",
-    "news": "2026-12-16T16:56:37.256Z",
-    "leaders": "2026-12-16T16:56:37.256Z"
+    "teams": "2026-12-17T12:43:31.217Z",
+    "rosters": "2026-12-17T12:43:31.217Z",
+    "playerStats": "2026-12-17T12:43:31.217Z",
+    "standings": "2026-12-17T12:43:31.217Z",
+    "games": "2026-12-17T12:43:31.217Z",
+    "news": "2026-12-17T12:43:31.217Z",
+    "leaders": "2026-12-17T12:43:31.217Z"
   }
 }
