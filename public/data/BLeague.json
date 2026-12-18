@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-12-17T12:42:20.753Z",
+  "fetchedAt": "2026-12-18T12:18:41.098Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -2137,6 +2137,18 @@
         "headshot": "https://bleague.bl.kuroco-img.app/v=1772175996/files/user/common/img/logo/2026/m/ub.png"
       },
       {
+        "id": "51000715",
+        "name": "LG Gill",
+        "nameLocal": "エルジー・ギル",
+        "jersey": "26",
+        "position": "PF",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1772175996/files/user/common/img/logo/2026/m/ub.png"
+      },
+      {
         "id": "8597",
         "name": "Sean Ichioka",
         "nameLocal": "市岡 ショーン",
@@ -2348,6 +2360,18 @@
         "nameLocal": "原 修太",
         "jersey": "31",
         "position": "SG/SF",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1772175992/files/user/common/img/logo/2026/m/cj.png"
+      },
+      {
+        "id": "8452",
+        "name": "Aira Buraun",
+        "nameLocal": "アイラ・ブラウン",
+        "jersey": "33",
+        "position": "SF/PF",
         "height": null,
         "weight": null,
         "age": null,
@@ -18291,8 +18315,8 @@
     {
       "id": "bl-506672",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "live",
+      "statusDetail": "Live",
       "period": null,
       "clock": null,
       "date": "2026-12-18T19:05:00+09:00",
@@ -18304,7 +18328,7 @@
         "name": "Chiba Jets",
         "abbr": "CHI",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 87,
         "linescores": [],
         "leaders": []
       },
@@ -18313,7 +18337,7 @@
         "name": "Yokohama B-Corsairs",
         "abbr": "YOK",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 93,
         "linescores": [],
         "leaders": []
       }
@@ -18321,8 +18345,8 @@
     {
       "id": "bl-506673",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "live",
+      "statusDetail": "Live",
       "period": null,
       "clock": null,
       "date": "2026-12-18T19:05:00+09:00",
@@ -18334,7 +18358,7 @@
         "name": "Toyama Grouses",
         "abbr": "TOY",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 89,
         "linescores": [],
         "leaders": []
       },
@@ -18343,7 +18367,7 @@
         "name": "Nagasaki Velca",
         "abbr": "NAG",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 70,
         "linescores": [],
         "leaders": []
       }
@@ -18351,8 +18375,8 @@
     {
       "id": "bl-506674",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "live",
+      "statusDetail": "Live",
       "period": null,
       "clock": null,
       "date": "2026-12-18T19:05:00+09:00",
@@ -18364,7 +18388,7 @@
         "name": "San-en NeoPhoenix",
         "abbr": "SAN",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 83,
         "linescores": [],
         "leaders": []
       },
@@ -18373,7 +18397,7 @@
         "name": "Nagoya Diamond Dolphins",
         "abbr": "NAG",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 90,
         "linescores": [],
         "leaders": []
       }
@@ -18381,8 +18405,8 @@
     {
       "id": "bl-506676",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "live",
+      "statusDetail": "Live",
       "period": null,
       "clock": null,
       "date": "2026-12-18T19:05:00+09:00",
@@ -18394,7 +18418,7 @@
         "name": "Osaka Evessa",
         "abbr": "OSA",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 58,
         "linescores": [],
         "leaders": []
       },
@@ -18403,7 +18427,7 @@
         "name": "Utsunomiya Brex",
         "abbr": "UTS",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 73,
         "linescores": [],
         "leaders": []
       }
@@ -18411,8 +18435,8 @@
     {
       "id": "bl-506675",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "live",
+      "statusDetail": "Live",
       "period": null,
       "clock": null,
       "date": "2026-12-18T19:35:00+09:00",
@@ -18424,7 +18448,7 @@
         "name": "SeaHorses Mikawa",
         "abbr": "SEA",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 49,
         "linescores": [],
         "leaders": []
       },
@@ -18433,7 +18457,7 @@
         "name": "Shimane Susanoo Magic",
         "abbr": "SHI",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 55,
         "linescores": [],
         "leaders": []
       }
@@ -21317,13 +21341,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-17T12:42:20.753Z",
-    "rosters": "2026-12-17T12:42:20.753Z",
-    "playerStats": "2026-12-17T12:42:20.753Z",
-    "standings": "2026-12-17T12:42:20.753Z",
-    "games": "2026-12-17T12:42:20.753Z",
+    "teams": "2026-12-18T12:18:41.098Z",
+    "rosters": "2026-12-18T12:18:41.098Z",
+    "playerStats": "2026-12-18T12:18:41.098Z",
+    "standings": "2026-12-18T12:18:41.098Z",
+    "games": "2026-12-18T12:18:41.098Z",
     "news": "2026-12-11T23:06:41.669Z",
-    "leaders": "2026-12-17T12:42:20.753Z"
+    "leaders": "2026-12-18T12:18:41.098Z"
   },
   "carriedOver": [
     "news"

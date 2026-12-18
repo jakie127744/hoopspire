@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-17T12:43:40.276Z",
+  "fetchedAt": "2026-12-18T12:20:02.791Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,180 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-17-u-corinth--sao-jose",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-17T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "u-corinth-",
+        "name": "U.Corinth.",
+        "abbr": "U.C",
+        "logo": null,
+        "score": 85,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "sao-jose",
+        "name": "Sao Jose",
+        "abbr": "SAO",
+        "logo": null,
+        "score": 77,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-17-botafogo-corinthi-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-17T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "botafogo",
+        "name": "Botafogo",
+        "abbr": "BOT",
+        "logo": null,
+        "score": 70,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "corinthi-",
+        "name": "Corinthi.",
+        "abbr": "COR",
+        "logo": null,
+        "score": 81,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-17-flamengo-paulist-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-17T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "flamengo",
+        "name": "Flamengo",
+        "abbr": "FLA",
+        "logo": null,
+        "score": 88,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "paulist-",
+        "name": "Paulist.",
+        "abbr": "PAU",
+        "logo": null,
+        "score": 70,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-16-bauru-unifacisa",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-16T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "bauru",
+        "name": "Bauru",
+        "abbr": "BAU",
+        "logo": null,
+        "score": 81,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "unifacisa",
+        "name": "UniFacisa",
+        "abbr": "UNI",
+        "logo": null,
+        "score": 92,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-16-cruzeiro-mogi",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-16T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "cruzeiro",
+        "name": "Cruzeiro",
+        "abbr": "CRU",
+        "logo": null,
+        "score": 75,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "mogi",
+        "name": "Mogi",
+        "abbr": "MOG",
+        "logo": null,
+        "score": 89,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-16-brasilia-osasco",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-16T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "brasilia",
+        "name": "Brasilia",
+        "abbr": "BRA",
+        "logo": null,
+        "score": 83,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "osasco",
+        "name": "Osasco",
+        "abbr": "OSA",
+        "logo": null,
+        "score": 68,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-15-botafogo-paulist-",
       "league": "NBB",
       "status": "final",
@@ -15735,183 +15909,22 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-11-02-brasilia-botafogo",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-02T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "brasilia",
-        "name": "Brasilia",
-        "abbr": "BRA",
-        "logo": null,
-        "score": 76,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "botafogo",
-        "name": "Botafogo",
-        "abbr": "BOT",
-        "logo": null,
-        "score": 77,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-02-sao-jose-cearense",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-02T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sao-jose",
-        "name": "Sao Jose",
-        "abbr": "SAO",
-        "logo": null,
-        "score": 96,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "cearense",
-        "name": "Cearense",
-        "abbr": "CEA",
-        "logo": null,
-        "score": 53,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-01-flamengo-u-corinth-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-01T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "flamengo",
-        "name": "Flamengo",
-        "abbr": "FLA",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "u-corinth-",
-        "name": "U.Corinth.",
-        "abbr": "U.C",
-        "logo": null,
-        "score": 65,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-30-paulist--bauru",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-30T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "bauru",
-        "name": "Bauru",
-        "abbr": "BAU",
-        "logo": null,
-        "score": 75,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-30-botafogo-u-corinth-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-30T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "botafogo",
-        "name": "Botafogo",
-        "abbr": "BOT",
-        "logo": null,
-        "score": 80,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "u-corinth-",
-        "name": "U.Corinth.",
-        "abbr": "U.C",
-        "logo": null,
-        "score": 87,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-10-30-flamengo-caxias-do",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-10-30T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "flamengo",
-        "name": "Flamengo",
-        "abbr": "FLA",
-        "logo": null,
-        "score": 77,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "caxias-do",
-        "name": "Caxias do",
-        "abbr": "CAX",
-        "logo": null,
-        "score": 59,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-flamengo-vence-o-paulistano-e-encerra-se",
+      "league": "NBB",
+      "title": "Flamengo beats Paulistano and ends losing streak in the NBB",
+      "originalTitle": "Flamengo vence o Paulistano e encerra sequência de derrotas no NBB",
+      "translatedFrom": "pt",
+      "description": "Flamengo 88-70 Paulistano | Highlights | Round 10 | NBB 2026/2027 Flamengo bounced back in the Novo Basquete Brasil (NBB) and defeated Paulistano on Friday night (17) 88-70 at Maracanãzinho in Rio de Janeiro's North Zone. The match marked the Flamengo team's farewell to the arena.",
+      "published": "2026-12-18T01:08:44.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/VG85VyuUrW0y3OGdJffiMBy2i5o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/4/a1upWoQKAKAG0cjf6mfQ/776593-flamengo-x-paulistano-nbb-basquete-maracanazinho-17-12-2026-foto-julliana-nascimento-crf-39.jpg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/17/flamengo-vence-o-paulistano-e-encerra-sequencia-de-derrotas-no-nbb.ghtml"
+    },
     {
       "id": "NBB-jogador-americano-de-basquete-volta-aos-",
       "league": "NBB",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/xlkhu3dkIbEBf83fpUkZ8k7_QnM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/4/scsfQfQfa2gtcK8Omiaw/whatsapp-image-2026-12-02-at-23.59.11.jpeg",
       "url": "https://ge.globo.com/pr/basquete/nbb/noticia/2026/12/03/nbb-pinheiros-segura-pressao-do-pato-no-fim-e-garante-vitoria-fora-de-casa.ghtml"
-    },
-    {
-      "id": "NBB-an-lise-classifica-o-para-a-copa-do-mund",
-      "league": "NBB",
-      "title": "Analysis: World Cup qualification reaffirms Brazil's progress under Petrovic's leadership",
-      "originalTitle": "Análise: classificação para a Copa do Mundo reafirma evolução do Brasil sob comando de Petrovic",
-      "translatedFrom": "pt",
-      "description": "Pedro Maia analyzes Brazil's qualification for the 2027 Basketball World Cup. The Brazilian men's basketball team has secured its place in the 2027 World Cup and will be making its twentieth appearance in a World Cup. It's worth noting that Brazil is one of the few national teams that have always been",
-      "published": "2026-12-02T17:00:52.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/nQKk4cvxKMHcTPsEHJipdYsyORM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/6/P/RTooC6TfSCYWSgaLxZmA/whatsapp-image-2026-11-30-at-21.37.29.jpeg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/12/02/analise-classificacao-para-a-copa-do-mundo-reafirma-evolucao-do-brasil-sob-comando-de-petrovic.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-17T12:43:40.276Z",
-    "news": "2026-12-17T12:43:40.276Z"
+    "games": "2026-12-18T12:20:02.791Z",
+    "news": "2026-12-18T12:20:02.791Z"
   },
   "carriedOver": [
     "teams",
