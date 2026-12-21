@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-20T11:53:24.867Z",
+  "fetchedAt": "2026-12-21T14:44:22.853Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,35 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-20-sesi-fra--cearense",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-20T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "sesi-fra-",
+        "name": "Sesi/Fra.",
+        "abbr": "SES",
+        "logo": null,
+        "score": 82,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "cearense",
+        "name": "Cearense",
+        "abbr": "CEA",
+        "logo": null,
+        "score": 54,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-19-caxias-do-sao-jose",
       "league": "NBB",
       "status": "final",
@@ -15880,38 +15909,22 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-11-04-unifacisa-paulist-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-04T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "unifacisa",
-        "name": "UniFacisa",
-        "abbr": "UNI",
-        "logo": null,
-        "score": 71,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 63,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-oscar-schmidt-d-nome-a-novo-complexo-de-",
+      "league": "NBB",
+      "title": "Oscar Schmidt lends his name to a new basketball and urban art complex in São Paulo",
+      "originalTitle": "Oscar Schmidt dá nome a novo complexo de basquete e arte urbana em São Paulo",
+      "translatedFrom": "pt",
+      "description": "Memória MG honors Oscar Schmidt The city of Diadema, in the Greater São Paulo area, will inaugurate a sports and cultural complex on January 9, 2027, in honor of Oscar Schmidt, one of the greatest names in the history of Brazilian basketball. The venue occupies the traditional Praça da Mantiqueira, known as",
+      "published": "2026-12-20T15:00:00.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/gHkoDJvBYbmY_9kwNYpNu44nF_Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/u/U/VuN8TcSyiNzG1ZULklBA/oscar3.jpeg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/20/oscar-schmidt-da-nome-a-novo-complexo-de-basquete-e-arte-urbana-em-sao-paulo.ghtml"
+    },
     {
       "id": "NBB-flamengo-vence-o-paulistano-e-encerra-se",
       "league": "NBB",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/3Jt7eoWaqlUtcrE7JVX36DiTmBc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/f/t/vcleXGQ621GEitEjQAqw/flamengoxnacional-lsb-maracanazinho-05-12-2026-foto-paulareis-flamengo008a0428.jpg.jpeg",
       "url": "https://ge.globo.com/basquete/noticia/2026/12/05/flamengo-perde-para-o-nacional-por-um-ponto-e-fica-fora-da-final-da-liga-sul-americana.ghtml"
-    },
-    {
-      "id": "NBB-nbb-pinheiros-segura-press-o-do-pato-no-",
-      "league": "NBB",
-      "title": "NBB: Pinheiros withstands Pato's late pressure and secures an away win",
-      "originalTitle": "NBB: Pinheiros segura pressão do Pato no fim e garante vitória fora de casa",
-      "translatedFrom": "pt",
-      "description": "Pato Basquete beats Botafogo by one point in the NBB. Pinheiros beat Pato Basquete 79-71 on Wednesday night at the Sesi Gymnasium in Pato Branco in the 11th round of the Novo Basquete Brasil (NBB) 2026/2027. The São Paulo team opened up a 17-point lead, but saw the Paraná team...",
-      "published": "2026-12-03T13:22:11.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/xlkhu3dkIbEBf83fpUkZ8k7_QnM=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/4/scsfQfQfa2gtcK8Omiaw/whatsapp-image-2026-12-02-at-23.59.11.jpeg",
-      "url": "https://ge.globo.com/pr/basquete/nbb/noticia/2026/12/03/nbb-pinheiros-segura-pressao-do-pato-no-fim-e-garante-vitoria-fora-de-casa.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-20T11:53:24.867Z",
-    "news": "2026-12-20T11:53:24.867Z"
+    "games": "2026-12-21T14:44:22.853Z",
+    "news": "2026-12-21T14:44:22.853Z"
   },
   "carriedOver": [
     "teams",

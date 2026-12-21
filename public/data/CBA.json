@@ -1,7 +1,7 @@
 {
   "league": "CBA",
   "season": "2026",
-  "fetchedAt": "2026-12-20T11:53:09.771Z",
+  "fetchedAt": "2026-12-21T14:44:02.712Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -18546,19 +18546,6 @@
       "tag": "Report",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/bc94e349-fe06-40fe-b0e9-25b7c1360a70_f825fa58.jpg?itok=ofqVsixA&v=1797577304",
       "url": "https://www.scmp.com/sport/basketball/article/3378594/nba-continues-grow-global-reach-annual-pre-season-games-macau-and-qatar"
-    },
-    {
-      "id": "CBA-eileenguhitsbackatchinafansoverbacklashf",
-      "league": "CBA",
-      "title": "Eileen Gu hits back at China fans over backlash for slow response to Jacky Liang’s death",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Eileen Gu has accused some Chinese fans of bullying after facing a growing backlash over her perceived delay in commenting on the killing of chef Jacky Liang Jiecai in New York earlier this month. The decorated Olympian has been criticised for allegedly not speaking up quickly en",
-      "published": "2026-12-12T15:00:06.000Z",
-      "byline": "South China Morning Post",
-      "tag": "Report",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/60247ef9-77fe-4e55-9ef8-818c32a67f4a_686d2f59.jpg?itok=Z_KyWgMJ&v=1797088190",
-      "url": "https://www.scmp.com/sport/china/article/3377843/eileen-gu-hits-back-china-fans-over-backlash-slow-response-jacky-liangs-death"
     }
   ],
   "leaders": {
@@ -19029,8 +19016,8 @@
     "playerStats": "2026-09-20T00:20:07.377Z",
     "leaders": "2026-09-20T00:20:07.377Z",
     "standings": "2026-09-20T00:20:07.377Z",
-    "games": "2026-12-20T11:53:09.771Z",
-    "news": "2026-12-20T11:53:09.771Z"
+    "games": "2026-12-21T14:44:02.712Z",
+    "news": "2026-12-21T14:44:02.712Z"
   },
   "carriedOver": [
     "teams",
