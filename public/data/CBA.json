@@ -1,7 +1,7 @@
 {
   "league": "CBA",
   "season": "2026",
-  "fetchedAt": "2026-12-21T14:44:02.712Z",
+  "fetchedAt": "2026-12-22T13:46:23.512Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -16229,6 +16229,151 @@
   },
   "games": [
     {
+      "id": "ab-CBA-2026-12-20-beijing-liaoning",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-20T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "beijing",
+        "name": "Beijing",
+        "abbr": "BEI",
+        "logo": null,
+        "score": 94,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "liaoning",
+        "name": "Liaoning",
+        "abbr": "LIA",
+        "logo": null,
+        "score": 84,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-20-qingdao-ningbo-r-",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-20T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "qingdao",
+        "name": "Qingdao",
+        "abbr": "QIN",
+        "logo": null,
+        "score": 107,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "ningbo-r-",
+        "name": "Ningbo R.",
+        "abbr": "NIN",
+        "logo": null,
+        "score": 76,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-20-shandong-shenzhen",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-20T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "shandong",
+        "name": "Shandong",
+        "abbr": "SHA",
+        "logo": null,
+        "score": 92,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "shenzhen",
+        "name": "Shenzhen",
+        "abbr": "SHE",
+        "logo": null,
+        "score": 65,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-20-shanghai-jiangsu",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-20T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "shanghai",
+        "name": "Shanghai",
+        "abbr": "SHA",
+        "logo": null,
+        "score": 87,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "jiangsu",
+        "name": "Jiangsu",
+        "abbr": "JIA",
+        "logo": null,
+        "score": 72,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-20-tianjin-jilin-ne",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-20T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "tianjin",
+        "name": "Tianjin",
+        "abbr": "TIA",
+        "logo": null,
+        "score": 87,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "jilin-ne",
+        "name": "Jilin NE",
+        "abbr": "JIL",
+        "logo": null,
+        "score": 93,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-CBA-2026-12-19-fujian-s--zhejiang",
       "league": "CBA",
       "status": "final",
@@ -18228,296 +18373,6 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-liaoning-guangzhou",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "liaoning",
-        "name": "Liaoning",
-        "abbr": "LIA",
-        "logo": null,
-        "score": 100,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "guangzhou",
-        "name": "Guangzhou",
-        "abbr": "GUA",
-        "logo": null,
-        "score": 93,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-nanjing-jiangsu",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "nanjing",
-        "name": "Nanjing",
-        "abbr": "NAN",
-        "logo": null,
-        "score": 93,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "jiangsu",
-        "name": "Jiangsu",
-        "abbr": "JIA",
-        "logo": null,
-        "score": 95,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-shanghai-jilin-ne",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shanghai",
-        "name": "Shanghai",
-        "abbr": "SHA",
-        "logo": null,
-        "score": 110,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "jilin-ne",
-        "name": "Jilin NE",
-        "abbr": "JIL",
-        "logo": null,
-        "score": 109,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-shanxi-l--xinjiang",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shanxi-l-",
-        "name": "Shanxi L.",
-        "abbr": "SHA",
-        "logo": null,
-        "score": 87,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "xinjiang",
-        "name": "Xinjiang",
-        "abbr": "XIN",
-        "logo": null,
-        "score": 84,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-shenzhen-zhejiang",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shenzhen",
-        "name": "Shenzhen",
-        "abbr": "SHE",
-        "logo": null,
-        "score": 93,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "zhejiang",
-        "name": "Zhejiang",
-        "abbr": "ZHE",
-        "logo": null,
-        "score": 90,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-sichuan-fujian-s-",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sichuan",
-        "name": "Sichuan",
-        "abbr": "SIC",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "fujian-s-",
-        "name": "Fujian S.",
-        "abbr": "FUJ",
-        "logo": null,
-        "score": 82,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-03-tianjin-guangsha",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-03T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "tianjin",
-        "name": "Tianjin",
-        "abbr": "TIA",
-        "logo": null,
-        "score": 88,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "guangsha",
-        "name": "Guangsha",
-        "abbr": "GUA",
-        "logo": null,
-        "score": 99,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-02-guangdong-qingdao",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-02T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "guangdong",
-        "name": "Guangdong",
-        "abbr": "GUA",
-        "logo": null,
-        "score": 109,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "qingdao",
-        "name": "Qingdao",
-        "abbr": "QIN",
-        "logo": null,
-        "score": 112,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-02-shandong-beijing",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-02T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shandong",
-        "name": "Shandong",
-        "abbr": "SHA",
-        "logo": null,
-        "score": 97,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "beijing",
-        "name": "Beijing",
-        "abbr": "BEI",
-        "logo": null,
-        "score": 99,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-11-01-beijing-guangsha",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-01T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "beijing",
-        "name": "Beijing",
-        "abbr": "BEI",
-        "logo": null,
-        "score": 114,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "guangsha",
-        "name": "Guangsha",
-        "abbr": "GUA",
-        "logo": null,
-        "score": 76,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
@@ -19016,8 +18871,8 @@
     "playerStats": "2026-09-20T00:20:07.377Z",
     "leaders": "2026-09-20T00:20:07.377Z",
     "standings": "2026-09-20T00:20:07.377Z",
-    "games": "2026-12-21T14:44:02.712Z",
-    "news": "2026-12-21T14:44:02.712Z"
+    "games": "2026-12-22T13:46:23.512Z",
+    "news": "2026-12-22T13:46:23.512Z"
   },
   "carriedOver": [
     "teams",
