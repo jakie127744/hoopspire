@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-22T13:46:43.015Z",
+  "fetchedAt": "2026-12-23T13:27:48.206Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,35 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-22-unifacisa-pato",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-22T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "unifacisa",
+        "name": "UniFacisa",
+        "abbr": "UNI",
+        "logo": null,
+        "score": 99,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "pato",
+        "name": "Pato",
+        "abbr": "PAT",
+        "logo": null,
+        "score": 82,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-21-caxias-do-mogi",
       "league": "NBB",
       "status": "final",
@@ -15880,35 +15909,6 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-11-07-pinheiros-sao-jose",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-07T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "pinheiros",
-        "name": "Pinheiros",
-        "abbr": "PIN",
-        "logo": null,
-        "score": 103,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "sao-jose",
-        "name": "Sao Jose",
-        "abbr": "SAO",
-        "logo": null,
-        "score": 87,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-22T13:46:43.015Z",
-    "news": "2026-12-22T13:46:43.015Z"
+    "games": "2026-12-23T13:27:48.206Z",
+    "news": "2026-12-23T13:27:48.206Z"
   },
   "carriedOver": [
     "teams",
