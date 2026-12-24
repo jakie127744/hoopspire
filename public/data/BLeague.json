@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-12-23T13:26:26.376Z",
+  "fetchedAt": "2026-12-24T13:33:13.331Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -23,7 +23,8 @@
   "notes": [
     "player stats from bleague.jp (344 players)",
     "Leaders require at least 10 games played.",
-    "standings from bleague.jp (2026-27)"
+    "standings from bleague.jp (2026-27)",
+    "Kept the previous run's news — the source returned nothing this time."
   ],
   "teams": [
     {
@@ -16383,7 +16384,7 @@
             "wins": 21,
             "losses": 4,
             "pct": ".840",
-            "gamesBehind": "0",
+            "gamesBehind": "-0.5",
             "pointsFor": 2254,
             "pointsAgainst": 1959,
             "diff": "295",
@@ -20775,12 +20776,15 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-23T13:26:26.376Z",
-    "rosters": "2026-12-23T13:26:26.376Z",
-    "playerStats": "2026-12-23T13:26:26.376Z",
-    "standings": "2026-12-23T13:26:26.376Z",
-    "games": "2026-12-23T13:26:26.376Z",
+    "teams": "2026-12-24T13:33:13.331Z",
+    "rosters": "2026-12-24T13:33:13.331Z",
+    "playerStats": "2026-12-24T13:33:13.331Z",
+    "standings": "2026-12-24T13:33:13.331Z",
+    "games": "2026-12-24T13:33:13.331Z",
     "news": "2026-12-23T13:26:26.376Z",
-    "leaders": "2026-12-23T13:26:26.376Z"
-  }
+    "leaders": "2026-12-24T13:33:13.331Z"
+  },
+  "carriedOver": [
+    "news"
+  ]
 }
