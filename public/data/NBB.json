@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-24T13:34:35.834Z",
+  "fetchedAt": "2026-12-25T13:25:40.507Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -15913,6 +15913,19 @@
   ],
   "news": [
     {
+      "id": "NBB-reedi-o-das-finais-e-reencontro-de-lebro",
+      "league": "NBB",
+      "title": "A rematch of the Finals and LeBron's reunion with the Lakers: learn more about the NBA's Christmas Day slate",
+      "originalTitle": "Reedição das finais e reencontro de LeBron com os Lakers: saiba mais sobre a Rodada de Natal da NBA",
+      "translatedFrom": "pt",
+      "description": "NBA: LeBron James went to Philadelphia in search of another ring; Pedro Maia analyzes The NBA Christmas Day Games are one of the oldest traditions in the world's premier basketball league. Officially founded in 1946, the NBA has been holding games on December 25 since 1947, and being chosen to play on Christmas Day",
+      "published": "2026-12-24T21:00:00.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/dBUWvPOkQSdRsJZ_gmCUeAa-zJc=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/8/s/CqqOLAQKysyBgxBSvSlg/nba-xmas.jpg",
+      "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/24/reedicao-das-finais-e-reencontro-de-lebron-com-os-lakers-saiba-mais-sobre-a-rodada-de-natal-da-nba.ghtml"
+    },
+    {
       "id": "NBB-nbb-yago-mateus-brilha-e-flamengo-vence-",
       "league": "NBB",
       "title": "NBB: Yago Mateus shines, and Flamengo beats Pinheiros at Arena Niterói",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/JhjEn2pli0sYkRHqQerbGowM0K0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/t/YnuQpvTzaLhxwjPqTFrA/2026-12-08t015952z-63669949-mt1usatoday30540781-rtrmadp-3-nba-golden-state-warriors-at-new-orleans-pelicans.jpg",
       "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/08/gui-santos-entra-no-top-6-de-brasileiros-com-mais-pontos-na-historia-da-nba.ghtml"
-    },
-    {
-      "id": "NBB-mogi-perde-para-o-nacional-uru-na-prorro",
-      "league": "NBB",
-      "title": "Mogi loses to Nacional-URU in overtime and finishes as runner-up in the South American Basketball League",
-      "originalTitle": "Mogi perde para o Nacional-URU na prorrogação e fica com vice da Liga Sul-Americana de Basquete",
-      "translatedFrom": "pt",
-      "description": "Mogi Basquete finished as runner-up in the South American Basketball League after being defeated by Uruguay's Nacional in the final by a score of 108-105 in overtime, on Sunday night (6th) at Maracanãzinho in Rio de Janeiro, the venue for the Final Four. Mogi finishes as runner-up in the South American Basketball League @lsbalonc",
-      "published": "2026-12-07T00:51:59.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/i9xDFcZJowGVL3MH-1F6TwSMToQ=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/e/H/XpFJyHSYSurBqvxnAOPA/whatsapp-image-2026-12-06-at-21.14.43.jpeg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/12/06/mogi-perde-para-o-nacional-uru-na-prorrogacao-e-fica-com-vice-da-liga-sul-americana-de-basquete.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-24T13:34:35.834Z",
-    "news": "2026-12-24T13:34:35.834Z"
+    "games": "2026-12-25T13:25:40.507Z",
+    "news": "2026-12-25T13:25:40.507Z"
   },
   "carriedOver": [
     "teams",

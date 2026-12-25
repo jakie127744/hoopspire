@@ -1,7 +1,7 @@
 {
   "league": "BLeague",
   "season": "2026",
-  "fetchedAt": "2026-12-24T13:33:13.331Z",
+  "fetchedAt": "2026-12-25T13:24:17.992Z",
   "sources": [
     {
       "name": "bleague.jp",
@@ -21,6 +21,7 @@
     }
   ],
   "notes": [
+    "5 B.League games have a club short name with no TeamID mapping",
     "player stats from bleague.jp (344 players)",
     "Leaders require at least 10 games played.",
     "standings from bleague.jp (2026-27)",
@@ -2793,6 +2794,18 @@
         "headshot": "https://bleague.bl.kuroco-img.app/v=1772175993/files/user/common/img/logo/2026/m/gc.png"
       },
       {
+        "id": "37481",
+        "name": "Ota Fukasawa",
+        "nameLocal": "深澤 桜太",
+        "jersey": "21",
+        "position": "PF",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1772175993/files/user/common/img/logo/2026/m/gc.png"
+      },
+      {
         "id": "22405",
         "name": "Keita Tsurumaki",
         "nameLocal": "鶴巻 啓太",
@@ -2810,6 +2823,18 @@
         "nameLocal": "細川 一輝",
         "jersey": "29",
         "position": "SG",
+        "height": null,
+        "weight": null,
+        "age": null,
+        "country": null,
+        "headshot": "https://bleague.bl.kuroco-img.app/v=1772175993/files/user/common/img/logo/2026/m/gc.png"
+      },
+      {
+        "id": "51000172",
+        "name": "James Bell",
+        "nameLocal": "ジェームズ・ベル",
+        "jersey": "31",
+        "position": "SF",
         "height": null,
         "weight": null,
         "age": null,
@@ -18517,8 +18542,8 @@
     {
       "id": "bl-506697",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-12-25T19:05:00+09:00",
@@ -18530,7 +18555,7 @@
         "name": "Levanga Hokkaido",
         "abbr": "LEV",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 83,
         "linescores": [],
         "leaders": []
       },
@@ -18539,7 +18564,7 @@
         "name": "Gunma Crane Thunders",
         "abbr": "GUN",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 81,
         "linescores": [],
         "leaders": []
       }
@@ -18547,8 +18572,8 @@
     {
       "id": "bl-506698",
       "league": "BLeague",
-      "status": "scheduled",
-      "statusDetail": "Scheduled",
+      "status": "final",
+      "statusDetail": "Final",
       "period": null,
       "clock": null,
       "date": "2026-12-25T19:05:00+09:00",
@@ -18560,7 +18585,7 @@
         "name": "Utsunomiya Brex",
         "abbr": "UTS",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 84,
         "linescores": [],
         "leaders": []
       },
@@ -18569,7 +18594,7 @@
         "name": "Kobe Storks",
         "abbr": "KOB",
         "logo": "https://www.bleague.jp/files/user/img/ogp_blg.png",
-        "score": null,
+        "score": 80,
         "linescores": [],
         "leaders": []
       }
@@ -20283,6 +20308,156 @@
         "linescores": [],
         "leaders": []
       }
+    },
+    {
+      "id": "bl-508094",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-15T17:20:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=508094",
+      "home": {
+        "id": "B.ONE/B.NEXT EAST",
+        "name": "B.ONE/B.NEXT EAST",
+        "abbr": "B.ONE/B.NEXT EAST",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "B.ONE/B.NEXT WEST",
+        "name": "B.ONE/B.NEXT WEST",
+        "abbr": "B.ONE/B.NEXT WEST",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "bl-508095",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-15T18:00:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=508095",
+      "home": {
+        "id": "RISING STARS",
+        "name": "RISING STARS",
+        "abbr": "RISING STARS",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "ASIA ALL-STARS",
+        "name": "ASIA ALL-STARS",
+        "abbr": "ASIA ALL-STARS",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "bl-508096",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-15T18:45:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=508096",
+      "home": {
+        "id": "TOKAI-KANSAI UNITED",
+        "name": "TOKAI-KANSAI UNITED",
+        "abbr": "TOKAI-KANSAI UNITED",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "未定",
+        "name": "未定",
+        "abbr": "未定",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "bl-508097",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-15T19:30:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=508097",
+      "home": {
+        "id": "未定",
+        "name": "未定",
+        "abbr": "未定",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "未定",
+        "name": "未定",
+        "abbr": "未定",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "bl-508098",
+      "league": "BLeague",
+      "status": "scheduled",
+      "statusDetail": "Scheduled",
+      "period": null,
+      "clock": null,
+      "date": "2027-01-15T20:25:00+09:00",
+      "venue": null,
+      "city": null,
+      "url": "https://www.bleague.jp/game_detail/?ScheduleKey=508098",
+      "home": {
+        "id": "未定",
+        "name": "未定",
+        "abbr": "未定",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "未定",
+        "name": "未定",
+        "abbr": "未定",
+        "logo": null,
+        "score": null,
+        "linescores": [],
+        "leaders": []
+      }
     }
   ],
   "news": [
@@ -20776,13 +20951,13 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-24T13:33:13.331Z",
-    "rosters": "2026-12-24T13:33:13.331Z",
-    "playerStats": "2026-12-24T13:33:13.331Z",
-    "standings": "2026-12-24T13:33:13.331Z",
-    "games": "2026-12-24T13:33:13.331Z",
+    "teams": "2026-12-25T13:24:17.992Z",
+    "rosters": "2026-12-25T13:24:17.992Z",
+    "playerStats": "2026-12-25T13:24:17.992Z",
+    "standings": "2026-12-25T13:24:17.992Z",
+    "games": "2026-12-25T13:24:17.992Z",
     "news": "2026-12-23T13:26:26.376Z",
-    "leaders": "2026-12-24T13:33:13.331Z"
+    "leaders": "2026-12-25T13:24:17.992Z"
   },
   "carriedOver": [
     "news"

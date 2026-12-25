@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-24T13:34:23.495Z",
+  "fetchedAt": "2026-12-25T13:25:27.926Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -4138,6 +4138,23 @@
       },
       {
         "team": {
+          "id": "6",
+          "name": "New Taipei CTBC DEA",
+          "abbr": "NEW",
+          "logo": "https://assets.tpbl.basketball/logos/dea.webp"
+        },
+        "wins": 5,
+        "losses": 6,
+        "pct": ".455",
+        "pointsFor": 97.8,
+        "pointsAgainst": 96,
+        "diff": "+20",
+        "streak": null,
+        "seed": 3,
+        "gamesBehind": "3"
+      },
+      {
+        "team": {
           "id": "4",
           "name": "Hsinchu Lioneers",
           "abbr": "HSI",
@@ -4150,7 +4167,7 @@
         "pointsAgainst": 95,
         "diff": "+1",
         "streak": null,
-        "seed": 3,
+        "seed": 4,
         "gamesBehind": "2"
       },
       {
@@ -4167,25 +4184,8 @@
         "pointsAgainst": 99.4,
         "diff": "+5",
         "streak": null,
-        "seed": 4,
-        "gamesBehind": "3"
-      },
-      {
-        "team": {
-          "id": "6",
-          "name": "New Taipei CTBC DEA",
-          "abbr": "NEW",
-          "logo": "https://assets.tpbl.basketball/logos/dea.webp"
-        },
-        "wins": 4,
-        "losses": 6,
-        "pct": ".400",
-        "pointsFor": 97.7,
-        "pointsAgainst": 97.2,
-        "diff": "+5",
-        "streak": null,
         "seed": 5,
-        "gamesBehind": "3.5"
+        "gamesBehind": "3"
       },
       {
         "team": {
@@ -4195,14 +4195,14 @@
           "logo": "https://assets.tpbl.basketball/logos/leopards.webp"
         },
         "wins": 4,
-        "losses": 6,
-        "pct": ".400",
-        "pointsFor": 99.7,
-        "pointsAgainst": 103.4,
-        "diff": "-37",
+        "losses": 7,
+        "pct": ".364",
+        "pointsFor": 98.3,
+        "pointsAgainst": 103,
+        "diff": "-52",
         "streak": null,
         "seed": 6,
-        "gamesBehind": "3.5"
+        "gamesBehind": "4"
       },
       {
         "team": {
@@ -5184,6 +5184,19 @@
   ],
   "news": [
     {
+      "id": "TPBL-603",
+      "league": "TPBL",
+      "title": "Jiang Yuhan and Lin Junji make a surprise appearance in Puli, picking out sneakers and serving as training partners to spread Christmas cheer. In the first episode of \"This Time, It's My Turn to Enter Your World,\" the players leave behind not just gifts but also words of encouragement.",
+      "originalTitle": "蔣淯安、林俊吉驚喜現身埔里 挑球鞋、陪練球傳遞聖誕心意 《這次，換我走進你的世界》首集 球員留下禮物之外的鼓勵",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-24T09:42:00.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/603/HdGwkYpLu68RnL9PJJQBNB2NVDG18IlD93jaLP2L.jpg?20261225174622",
+      "url": "https://tpbl.basketball/news/603"
+    },
+    {
       "id": "TPBL-602",
       "league": "TPBL",
       "title": "12/24/2026 Player Transfer",
@@ -5325,19 +5338,6 @@
       "tag": "League",
       "image": "https://assets.tpbl.basketball/production/posts/577/UVMFXLS8KhSnbKSuypsJlyilidbzs20VvxvFhaTj.jpg?20261208141234",
       "url": "https://tpbl.basketball/news/577"
-    },
-    {
-      "id": "TPBL-576",
-      "league": "TPBL",
-      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🔱 Su Wen-Ju FOR REAL 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🔱 蘇文儒 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-12-08T06:10:09.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/576/3vQ9YRvpTOUsdmsf4gQpaiQLDgJBFqiZ4wrzGfyD.jpg?20261208141123",
-      "url": "https://tpbl.basketball/news/576"
     }
   ],
   "leaders": {
@@ -5803,12 +5803,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-24T13:34:23.495Z",
-    "rosters": "2026-12-24T13:34:23.495Z",
-    "playerStats": "2026-12-24T13:34:23.495Z",
-    "standings": "2026-12-24T13:34:23.495Z",
-    "games": "2026-12-24T13:34:23.495Z",
-    "news": "2026-12-24T13:34:23.495Z",
-    "leaders": "2026-12-24T13:34:23.495Z"
+    "teams": "2026-12-25T13:25:27.926Z",
+    "rosters": "2026-12-25T13:25:27.926Z",
+    "playerStats": "2026-12-25T13:25:27.926Z",
+    "standings": "2026-12-25T13:25:27.926Z",
+    "games": "2026-12-25T13:25:27.926Z",
+    "news": "2026-12-25T13:25:27.926Z",
+    "leaders": "2026-12-25T13:25:27.926Z"
   }
 }

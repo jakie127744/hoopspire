@@ -1,6 +1,6 @@
 {
   "league": "EuroLeague",
-  "fetchedAt": "2026-12-24T13:34:42.958Z",
+  "fetchedAt": "2026-12-25T13:25:47.323Z",
   "sources": [
     {
       "name": "Eurohoops",
@@ -22,17 +22,134 @@
   ],
   "news": [
     {
-      "id": "EuroLeague-realmadridannounceinjurydiagnosisforfacu",
+      "id": "EuroLeague-efeslasofrustratedaftermaccabidefeatater",
       "league": "EuroLeague",
-      "title": "Real Madrid announce injury diagnosis for Facundo Campazzo",
+      "title": "Efes’ Laso frustrated after Maccabi defeat: “A terrible feeling”",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "Medical tests have revealed a fracture to the Argentine point guard’s left tenth rib. His recovery will be monitored as his condition develops. L'articolo Real Madrid announce injury diagnosis for Facundo Campazzo proviene da Sportando .",
-      "published": "2026-12-24T13:18:32.000Z",
+      "description": "The coach criticized the defense and identified Maccabi’s response to Efes taking the lead as the decisive moment L'articolo Efes’ Laso frustrated after Maccabi defeat: “A terrible feeling” proviene da Sportando .",
+      "published": "2026-12-25T09:18:47.000Z",
       "byline": "Sportando",
       "tag": "Report",
       "image": null,
-      "url": "https://sportando.basketball/en/real-madrid-announce-injury-diagnosis-for-facundo-campazzo/"
+      "url": "https://sportando.basketball/en/efes-laso-frustrated-after-maccabi-defeat-a-terrible-feeling/"
+    },
+    {
+      "id": "EuroLeague-maccabiskattashafterefeswinweneededthisv",
+      "league": "EuroLeague",
+      "title": "Maccabi’s Kattash after Efes win: “We needed this victory”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The coach praised his team’s character following the 103-94 success: “I hope this gives us confidence for the next games” L'articolo Maccabi’s Kattash after Efes win: “We needed this victory” proviene da Sportando .",
+      "published": "2026-12-25T09:15:11.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/maccabis-kattash-after-efes-win-we-needed-this-victory/"
+    },
+    {
+      "id": "EuroLeague-perasoviczvezdaisamongthefinalfourfavori",
+      "league": "EuroLeague",
+      "title": "Perasovic: “Zvezda is among the Final Four favorites. We can’t compete in the market”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "After Baskonia’s 82-73 defeat in Belgrade, the coach praised the hosts and urged patience with Joksimovic L'articolo Perasovic: “Zvezda is among the Final Four favorites. We can’t compete in the market” proviene da Sportando .",
+      "published": "2026-12-25T09:06:57.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/perasovic-zvezda-is-among-the-final-four-favorites-we-cant-compete-in-the-market/"
+    },
+    {
+      "id": "EuroLeague-crvenazvezdasnavarronoteverythingshouldb",
+      "league": "EuroLeague",
+      "title": "Crvena Zvezda’s Navarro: “Not everything should be about results”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Following the 82-73 win over Baskonia, the coach praised his team’s competitiveness despite key absences L'articolo Crvena Zvezda’s Navarro: “Not everything should be about results” proviene da Sportando .",
+      "published": "2026-12-25T09:01:02.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/crvena-zvezdas-navarro-not-everything-should-be-about-results/"
+    },
+    {
+      "id": "EuroLeague-valenciasxavialbertyouhavetoknowhowtowin",
+      "league": "EuroLeague",
+      "title": "Valencia’s Xavi Albert: “You have to know how to win in different ways”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Following the 96-89 victory at Zalgiris, the coach praised his team’s first-half solidity and contributions from Cárdenas and Saint-Supéry L'articolo Valencia’s Xavi Albert: “You have to know how to win in different ways” proviene da Sportando .",
+      "published": "2026-12-25T08:56:48.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/valencias-xavi-albert-you-have-to-know-how-to-win-in-different-ways/"
+    },
+    {
+      "id": "EuroLeague-zalgirisserniusaftervalenciadefeatweconc",
+      "league": "EuroLeague",
+      "title": "Zalgiris’ Sernius after Valencia defeat: “We concede too many easy points”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The coach ends his interim spell with an 89-96 home loss, calling for greater concentration and physical commitment L'articolo Zalgiris’ Sernius after Valencia defeat: “We concede too many easy points” proviene da Sportando .",
+      "published": "2026-12-25T08:54:03.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/zalgiris-sernius-after-valencia-defeat-we-concede-too-many-easy-points/"
+    },
+    {
+      "id": "EuroLeague-panathinaikosobradovicourproblemwasoffen",
+      "league": "EuroLeague",
+      "title": "Panathinaikos’ Obradovic: “Our problem was offense” after Dubai defeat",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The coach criticized offensive decisions and seven missed free throws following the 73-70 loss. Both teams finished the first half at 13-6 L'articolo Panathinaikos’ Obradovic: “Our problem was offense” after Dubai defeat proviene da Sportando .",
+      "published": "2026-12-25T08:45:43.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/panathinaikos-obradovic-our-problem-was-offense-after-dubai-defeat/"
+    },
+    {
+      "id": "EuroLeague-dubaispascualafterbeatingpanathinaikosit",
+      "league": "EuroLeague",
+      "title": "Dubai’s Pascual after beating Panathinaikos: “It felt like a Final Four game”",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The coach reflects on the 73-70 victory over his former team: “We were missing a big win against a big team\" L'articolo Dubai’s Pascual after beating Panathinaikos: “It felt like a Final Four game” proviene da Sportando .",
+      "published": "2026-12-25T08:32:05.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/dubais-pascual-after-beating-panathinaikos-it-felt-like-a-final-four-game/"
+    },
+    {
+      "id": "EuroLeague-coachscariolopresentedbyhapoelownertarge",
+      "league": "EuroLeague",
+      "title": "Coach Scariolo presented by Hapoel, owner targetting Hezonja and Diallo",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Hapoel IBI Tel Aviv opens a new era with high ambitions The post Coach Scariolo presented by Hapoel, owner targetting Hezonja and Diallo appeared first on Eurohoops .",
+      "published": "2026-12-24T21:37:49.000Z",
+      "byline": "Eurohoops",
+      "tag": "Report",
+      "image": "https://images.eurohoops.net/2026/12/1cac35a0-scariolo-presentation-950x498.jpg",
+      "url": "https://www.eurohoops.net/en/euroleague/2055156/coach-scariolo-presented-by-hapoel-owner-targetting-hezonja-and-diallo/"
+    },
+    {
+      "id": "EuroLeague-olympiacosinadvancedtalkswithefesforjord",
+      "league": "EuroLeague",
+      "title": "Olympiacos in advanced talks with Efes for Jordan Loyd",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Jordan Loyd may end up moving from Istanbul to Athens before the transfer deadline The post Olympiacos in advanced talks with Efes for Jordan Loyd appeared first on Eurohoops .",
+      "published": "2026-12-24T16:53:18.000Z",
+      "byline": "Eurohoops",
+      "tag": "Report",
+      "image": "https://images.eurohoops.net/2026/02/499c6013-jordan-loyd-anadolu-efes-bahcesehir.jpeg",
+      "url": "https://www.eurohoops.net/en/euroleague/2055074/olympiacos-in-advanced-talks-with-efes-for-jordan-loyd/"
     },
     {
       "id": "EuroLeague-facundocampazzosidelinedwithfracturedlef",
@@ -61,32 +178,6 @@
       "url": "https://www.eurohoops.net/en/euroleague/2054817/dain-dainja-round-19-mvp-euroleague/"
     },
     {
-      "id": "EuroLeague-euroleagueannouncesrecordskaidealreporte",
-      "league": "EuroLeague",
-      "title": "EuroLeague announces record SKAI deal, reportedly worth €230 million",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "The five-season Greek rights agreement runs from 2028–29 through 2032–33 and includes weekly free-to-air games L'articolo EuroLeague announces record SKAI deal, reportedly worth €230 million proviene da Sportando .",
-      "published": "2026-12-24T11:03:01.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/euroleague-announces-record-skai-deal-reportedly-worth-e230-million/"
-    },
-    {
-      "id": "EuroLeague-leandrobolmarotoleavehospitaltodayaftern",
-      "league": "EuroLeague",
-      "title": "Leandro Bolmaro to leave hospital today after negative tests, including shoulder MRI",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Olimpia Milano confirms a quiet night under observation. No timetable has been announced for his return L'articolo Leandro Bolmaro to leave hospital today after negative tests, including shoulder MRI proviene da Sportando .",
-      "published": "2026-12-24T10:47:59.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/leandro-bolmaro-to-leave-hospital-today-after-negative-tests-including-shoulder-mri/"
-    },
-    {
       "id": "EuroLeague-euroleagueconfirmsgreektvrightsdealtesta",
       "league": "EuroLeague",
       "title": "Euroleague confirms Greek TV rights deal: “Testament to the unprecedented momentum”",
@@ -98,19 +189,6 @@
       "tag": "Report",
       "image": "https://images.eurohoops.net/2026/12/2daf79a3-eb_skai_composite_16x9_dark.jpg",
       "url": "https://www.eurohoops.net/en/euroleague/2054865/euroleague-confirms-greek-tv-rights-deal-testament-to-the-unprecedented-momentum/"
-    },
-    {
-      "id": "EuroLeague-euroleagueround19sportandosteamoftheroun",
-      "league": "EuroLeague",
-      "title": "EuroLeague Round#19 | Sportando’s Team of the Round",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Dain Dainja leads Sportando’s Team of the Round for Round#19 L'articolo EuroLeague Round#19 | Sportando’s Team of the Round proviene da Sportando .",
-      "published": "2026-12-24T10:00:21.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/euroleague-round19-sportandos-team-of-the-round/"
     },
     {
       "id": "EuroLeague-crvenazvezdarulesoutfurtherdepartures",
@@ -150,45 +228,6 @@
       "tag": "Report",
       "image": "https://images.eurohoops.net/2026/06/15ad97fd-jared-harper-hapoel-jerusalem-eurocup.jpg",
       "url": "https://www.eurohoops.net/en/eurocup/2054392/eurocup-roundup-siauliai-snaps-losing-streak/"
-    },
-    {
-      "id": "EuroLeague-euroleagueroundupmilanmakeshistorydubaia",
-      "league": "EuroLeague",
-      "title": "EuroLeague roundup: Milan makes history, Dubai and Valencia climb, Zvezda keeps rolling",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "On Wednesday, five remaining matches of the 19th round of the Euroleague are scheduled, and Dubai was the first to secure a victory The post EuroLeague roundup: Milan makes history, Dubai and Valencia climb, Zvezda keeps rolling appeared first on Eurohoops .",
-      "published": "2026-12-23T18:17:55.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2026/12/af71e37d-kendrick-nunn-dubai-panathinaikos.jpg",
-      "url": "https://www.eurohoops.net/en/euroleague/2054390/euroleague-roundup-dubai-holds-off-panathinaikos/"
-    },
-    {
-      "id": "EuroLeague-dariussongailatakesoverheadcoachingdutie",
-      "league": "EuroLeague",
-      "title": "Darius Songaila takes over head-coaching duties at Zalgiris",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Zalgiris hires former NBA player Darius Songaila as their new head coach The post Darius Songaila takes over head-coaching duties at Zalgiris appeared first on Eurohoops .",
-      "published": "2026-12-23T14:53:00.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2020/11/e1d3c33f-songaila-625x375.jpg",
-      "url": "https://www.eurohoops.net/en/euroleague/2054358/darius-songaila-takes-over-head-coaching-duties-at-zalgiris/"
-    },
-    {
-      "id": "EuroLeague-arishitwith8000penaltyaftereurocuproadga",
-      "league": "EuroLeague",
-      "title": "Aris hit with €8,000 penalty after EuroCup road game",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Euroleague Basketball announces a sanction to BKT EuroCup outfit Aris The post Aris hit with €8,000 penalty after EuroCup road game appeared first on Eurohoops .",
-      "published": "2026-12-23T12:19:05.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2026/12/f27c7734-jeremiah-robinson-earl-dribbles-aris-at-tortona-eurocup.jpg",
-      "url": "https://www.eurohoops.net/en/eurocup/2054312/aris-sanction-eurocup/"
     }
   ],
   "leaders": {
@@ -10574,7 +10613,7 @@
     }
   ],
   "sectionsUpdatedAt": {
-    "news": "2026-12-24T13:34:42.958Z",
+    "news": "2026-12-25T13:25:47.323Z",
     "leaders": "2026-09-11T01:04:05.996Z",
     "playerStats": "2026-09-11T01:04:05.996Z"
   },
