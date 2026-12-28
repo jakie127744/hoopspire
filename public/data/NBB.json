@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-27T12:56:22.416Z",
+  "fetchedAt": "2026-12-28T16:00:37.048Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -15913,6 +15913,32 @@
   ],
   "news": [
     {
+      "id": "NBB-flamengo-derrota-o-minas-fora-de-casa-e-",
+      "league": "NBB",
+      "title": "Flamengo defeats Minas away and secures its fourth consecutive victory in the NBB",
+      "originalTitle": "Flamengo derrota o Minas fora de casa e emplaca quarta vitória consecutiva no NBB",
+      "translatedFrom": "pt",
+      "description": "Highlights | Minas Storm 68-77 Flamengo | Round 21 | NBB 26/27 Flamengo secured their fourth consecutive victory in the NBB qualifying round. Flamengo visited the then sole leader Minas on Sunday (27) in Belo Horizonte (MG) and beat the home team 77-68. Scorers of 2",
+      "published": "2026-12-27T22:54:54.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/dZ8eZHEdbqhSLRYyESov0210cYk=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/B/P/afIlFtQbAFf5eQzGrwJA/hed3026-55729823872-o-scaled-e1798409718733-768x512.jpg",
+      "url": "https://ge.globo.com/basquete/noticia/2026/12/27/flamengo-derrota-o-minas-fora-de-casa-e-emplaca-quarta-vitoria-consecutiva-no-nbb.ghtml"
+    },
+    {
+      "id": "NBB-cruzeiro-vence-o-botafogo-de-virada-no-n",
+      "league": "NBB",
+      "title": "Cruzeiro comes from behind to beat Botafogo in the NBB",
+      "originalTitle": "Cruzeiro vence o Botafogo de virada no NBB",
+      "translatedFrom": "pt",
+      "description": "Cruzeiro 91-77 Botafogo | Highlights | Round 12 | NBB 2026/27 Cruzeiro remains in contention for a spot in the Super 8 Cup. This Sunday, the Minas Gerais team came from behind to defeat Botafogo 91-77 in the NBB, climbing to 10th place in the standings and battling for a spot in the competition's top 8. The game and",
+      "published": "2026-12-27T16:21:04.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/zBNtjSAd-RQPpae6OhpMKpvZIr8=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/F/t/knr8elTJKJaKlUfZ9JCA/1k0a2691-scaled-e1796689998271-768x604.jpg",
+      "url": "https://ge.globo.com/basquete/nbb/noticia/2026/12/27/cruzeiro-vence-o-botafogo-de-virada-no-nbb.ghtml"
+    },
+    {
       "id": "NBB-reedi-o-das-finais-e-reencontro-de-lebro",
       "league": "NBB",
       "title": "A rematch of the Finals and LeBron's reunion with the Lakers: learn more about the NBA's Christmas Day slate",
@@ -16080,32 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/pKMRAZHkFbIKIPGwnnDYpMnjYvw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/r/FuBpIwTwa5cgkwJcaN5A/snapgram.io-n3gqn1e399ha.jpg",
       "url": "https://ge.globo.com/basquete/noticia/2026/12/11/franca-vence-aguada-e-penarol-supera-minas-na-champions-league-das-americas-2627.ghtml"
-    },
-    {
-      "id": "NBB-quimsa-vence-franca-em-estreia-na-champi",
-      "league": "NBB",
-      "title": "Quimsa defeats Franca in their debut in the Basketball Champions League Americas 26/27",
-      "originalTitle": "Quimsa vence Franca em estreia na Champions League das Américas 26/27",
-      "translatedFrom": "pt",
-      "description": "Franca defeats Pato Basquete on the road and notches its seventh consecutive victory in the NBB. Quimsa-ARG defeated Sesi Franca Basquete 76-62 on Wednesday night in Santiago Del Estero, Argentina, in the first round of Group D of the Basketball Champions League Americas (BCLA) 2026/2027. The top scorer of the",
-      "published": "2026-12-10T01:59:17.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/tYCyQO75KlHZn56bq5NnOpFuC7o=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/z/B/5uVIEYSBAcYvbAZm6jOw/whatsapp-image-2026-12-09-at-22.14.10.jpeg",
-      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/09/quimsa-vence-franca-em-estreia-na-champions-league-das-americas-2627.ghtml"
-    },
-    {
-      "id": "NBB-gui-santos-entra-no-top-6-de-brasileiros",
-      "league": "NBB",
-      "title": "Gui Santos enters the top 6 Brazilians with the most points in the NBA, and Curry shines on his return",
-      "originalTitle": "Gui Santos entra no top 6 de brasileiros com mais pontos na NBA, e Curry brilha em retorno",
-      "translatedFrom": "pt",
-      "description": "Stephen Curry returns from injury and scores 47 points for the Warriors in the NBA. Gui Santos has reached another important milestone in the NBA. On Monday night, the 24-year-old Brazilian overtook Cristiano Felício and took sixth place in the ranking of the country's top scorers in the history of the American league.",
-      "published": "2026-12-08T06:17:10.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/JhjEn2pli0sYkRHqQerbGowM0K0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/l/t/YnuQpvTzaLhxwjPqTFrA/2026-12-08t015952z-63669949-mt1usatoday30540781-rtrmadp-3-nba-golden-state-warriors-at-new-orleans-pelicans.jpg",
-      "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/08/gui-santos-entra-no-top-6-de-brasileiros-com-mais-pontos-na-historia-da-nba.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-27T12:56:22.416Z",
-    "news": "2026-12-27T12:56:22.416Z"
+    "games": "2026-12-28T16:00:37.048Z",
+    "news": "2026-12-28T16:00:37.048Z"
   },
   "carriedOver": [
     "teams",

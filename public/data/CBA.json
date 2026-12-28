@@ -1,7 +1,7 @@
 {
   "league": "CBA",
   "season": "2026",
-  "fetchedAt": "2026-12-27T12:56:07.074Z",
+  "fetchedAt": "2026-12-28T16:00:17.597Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -16229,6 +16229,93 @@
   },
   "games": [
     {
+      "id": "ab-CBA-2026-12-27-shanghai-xinjiang",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "shanghai",
+        "name": "Shanghai",
+        "abbr": "SHA",
+        "logo": null,
+        "score": 98,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "xinjiang",
+        "name": "Xinjiang",
+        "abbr": "XIN",
+        "logo": null,
+        "score": 97,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-27-shenzhen-nanjing",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "shenzhen",
+        "name": "Shenzhen",
+        "abbr": "SHE",
+        "logo": null,
+        "score": 97,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "nanjing",
+        "name": "Nanjing",
+        "abbr": "NAN",
+        "logo": null,
+        "score": 85,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-CBA-2026-12-27-zhejiang-ningbo-r-",
+      "league": "CBA",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "zhejiang",
+        "name": "Zhejiang",
+        "abbr": "ZHE",
+        "logo": null,
+        "score": 98,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "ningbo-r-",
+        "name": "Ningbo R.",
+        "abbr": "NIN",
+        "logo": null,
+        "score": 79,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-CBA-2026-12-26-beijing-guangdong",
       "league": "CBA",
       "status": "final",
@@ -18431,125 +18518,35 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-CBA-2026-12-09-shenzhen-jiangsu",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-12-09T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shenzhen",
-        "name": "Shenzhen",
-        "abbr": "SHE",
-        "logo": null,
-        "score": 99,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "jiangsu",
-        "name": "Jiangsu",
-        "abbr": "JIA",
-        "logo": null,
-        "score": 84,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-12-09-sichuan-guangdong",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-12-09T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sichuan",
-        "name": "Sichuan",
-        "abbr": "SIC",
-        "logo": null,
-        "score": 72,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "guangdong",
-        "name": "Guangdong",
-        "abbr": "GUA",
-        "logo": null,
-        "score": 82,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-12-09-zhejiang-ningbo-r-",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-12-09T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "zhejiang",
-        "name": "Zhejiang",
-        "abbr": "ZHE",
-        "logo": null,
-        "score": 89,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "ningbo-r-",
-        "name": "Ningbo R.",
-        "abbr": "NIN",
-        "logo": null,
-        "score": 70,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-CBA-2026-12-08-shandong-guangsha",
-      "league": "CBA",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-12-08T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "shandong",
-        "name": "Shandong",
-        "abbr": "SHA",
-        "logo": null,
-        "score": 101,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "guangsha",
-        "name": "Guangsha",
-        "abbr": "GUA",
-        "logo": null,
-        "score": 94,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "CBA-chinesetrailrunnerstrippedof100kmracetit",
+      "league": "CBA",
+      "title": "Chinese trail runner stripped of 100km race title over missing power bank cable",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "A Chinese trail runner was disqualified after winning a gruelling 100km race in Shenzhen for not bringing a charging cable along with her power bank, with organisers later doubling down on their decision. Professional trail runner Chen Lin was competing at Torx Chn100, a race fro",
+      "published": "2026-12-28T09:30:06.000Z",
+      "byline": "South China Morning Post",
+      "tag": "Report",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/a018ed4d-b4d1-4a94-8722-f032563c0e5d_aa9bd145.jpg?itok=ovvVQdmx&v=1798448288",
+      "url": "https://www.scmp.com/sport/china/article/3379552/chinese-trail-runner-stripped-100km-race-title-over-missing-power-bank-cable"
+    },
+    {
+      "id": "CBA-rublevandbublikleadteamworldtogloryatten",
+      "league": "CBA",
+      "title": "Rublev and Bublik lead Team World to glory at tennis showdown ahead of Hong Kong Open",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Ahead of the new season and the coming Hong Kong Open, players converged in Shenzhen to compete in the World Tennis Continental Cup exhibition tournament over the weekend. The event pitted Team Asia, featuring Wang Xinyu, Zhang Zhizhen, Bu Yunchaokete and Wang Xiyu, against Andre",
+      "published": "2026-12-27T14:00:08.000Z",
+      "byline": "South China Morning Post",
+      "tag": "Report",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/90234056-6c5c-49f6-bb58-c90a72f7a361_2bc648ba.jpg?itok=t0VJAvSV&v=1798375808",
+      "url": "https://www.scmp.com/sport/tennis/article/3379461/rublev-and-bublik-lead-team-world-glory-tennis-showdown-ahead-hong-kong-open"
+    },
     {
       "id": "CBA-lebronjamesreturnstolatospendchristmaswi",
       "league": "CBA",
@@ -18562,19 +18559,6 @@
       "tag": "Report",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/ec839b6b-3b30-4aba-94a2-2bc3e9a01e46_16e79a88.jpg?itok=iT70q2id&v=1798175815",
       "url": "https://www.scmp.com/sport/basketball/article/3379311/lebron-james-returns-la-spend-christmas-son-bronny-during-nba-match"
-    },
-    {
-      "id": "CBA-hongkonghasinvestedhk68millioninto3x3bas",
-      "league": "CBA",
-      "title": "Hong Kong has invested HK$68 million into 3x3 basketball, but will the backing pay off?",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Hong Kong’s taxpayers provided financial backing to a record number of sporting events this year, covering everything from globally important occasions to those that appealed to a smaller number of fans. Among the latter sat the likes of snooker’s World Grand Prix, the Hong Kong ",
-      "published": "2026-12-20T00:00:08.000Z",
-      "byline": "South China Morning Post",
-      "tag": "Report",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/19/c7e85d7a-bed8-472c-a877-043ebb5da9dc_b1fcb21a.jpg?itok=4pp9s6qx&v=1797675094",
-      "url": "https://www.scmp.com/sport/basketball/article/3378712/hong-kong-has-invested-hk68-million-3x3-basketball-will-backing-pay"
     }
   ],
   "leaders": {
@@ -19045,8 +19029,8 @@
     "playerStats": "2026-09-20T00:20:07.377Z",
     "leaders": "2026-09-20T00:20:07.377Z",
     "standings": "2026-09-20T00:20:07.377Z",
-    "games": "2026-12-27T12:56:07.074Z",
-    "news": "2026-12-27T12:56:07.074Z"
+    "games": "2026-12-28T16:00:17.597Z",
+    "news": "2026-12-28T16:00:17.597Z"
   },
   "carriedOver": [
     "teams",

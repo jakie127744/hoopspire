@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-27T12:56:13.619Z",
+  "fetchedAt": "2026-12-28T16:00:23.585Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -4369,6 +4369,64 @@
   },
   "games": [
     {
+      "id": "ab-TPBL-2026-12-27-kaohsiung-dreamers",
+      "league": "TPBL",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "2",
+        "name": "Kaohsiung Aquas",
+        "abbr": "KAO",
+        "logo": null,
+        "score": 99,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "3",
+        "name": "Formosa Dreamers",
+        "abbr": "FOR",
+        "logo": null,
+        "score": 107,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-TPBL-2026-12-27-taipei-tm-n-taipei",
+      "league": "TPBL",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "8",
+        "name": "Taipei Taishin Mars",
+        "abbr": "TAI",
+        "logo": null,
+        "score": 83,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "6",
+        "name": "New Taipei CTBC DEA",
+        "abbr": "NEW",
+        "logo": null,
+        "score": 103,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-TPBL-2026-12-26-kaohsiung-lioneers",
       "league": "TPBL",
       "status": "final",
@@ -6034,12 +6092,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-27T12:56:13.619Z",
-    "rosters": "2026-12-27T12:56:13.619Z",
-    "playerStats": "2026-12-27T12:56:13.619Z",
-    "standings": "2026-12-27T12:56:13.619Z",
-    "games": "2026-12-27T12:56:13.619Z",
-    "news": "2026-12-27T12:56:13.619Z",
-    "leaders": "2026-12-27T12:56:13.619Z"
+    "teams": "2026-12-28T16:00:23.585Z",
+    "rosters": "2026-12-28T16:00:23.585Z",
+    "playerStats": "2026-12-28T16:00:23.585Z",
+    "standings": "2026-12-28T16:00:23.585Z",
+    "games": "2026-12-28T16:00:23.585Z",
+    "news": "2026-12-28T16:00:23.585Z",
+    "leaders": "2026-12-28T16:00:23.585Z"
   }
 }
