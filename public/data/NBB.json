@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-28T16:00:37.048Z",
+  "fetchedAt": "2026-12-29T14:48:32.051Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,267 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-28-unifacisa-cearense",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-28T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "unifacisa",
+        "name": "UniFacisa",
+        "abbr": "UNI",
+        "logo": null,
+        "score": 101,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "cearense",
+        "name": "Cearense",
+        "abbr": "CEA",
+        "logo": null,
+        "score": 76,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-corinthi--u-corinth-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "corinthi-",
+        "name": "Corinthi.",
+        "abbr": "COR",
+        "logo": null,
+        "score": 70,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "u-corinth-",
+        "name": "U.Corinth.",
+        "abbr": "U.C",
+        "logo": null,
+        "score": 65,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-paulist--caxias-do",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "paulist-",
+        "name": "Paulist.",
+        "abbr": "PAU",
+        "logo": null,
+        "score": 82,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "caxias-do",
+        "name": "Caxias do",
+        "abbr": "CAX",
+        "logo": null,
+        "score": 70,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-cruzeiro-botafogo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "cruzeiro",
+        "name": "Cruzeiro",
+        "abbr": "CRU",
+        "logo": null,
+        "score": 91,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "botafogo",
+        "name": "Botafogo",
+        "abbr": "BOT",
+        "logo": null,
+        "score": 77,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-sao-jose-brasilia",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "sao-jose",
+        "name": "Sao Jose",
+        "abbr": "SAO",
+        "logo": null,
+        "score": 103,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "brasilia",
+        "name": "Brasilia",
+        "abbr": "BRA",
+        "logo": null,
+        "score": 60,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-pinheiros-bauru",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "pinheiros",
+        "name": "Pinheiros",
+        "abbr": "PIN",
+        "logo": null,
+        "score": 82,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "bauru",
+        "name": "Bauru",
+        "abbr": "BAU",
+        "logo": null,
+        "score": 92,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-osasco-sesi-fra-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "osasco",
+        "name": "Osasco",
+        "abbr": "OSA",
+        "logo": null,
+        "score": 67,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "sesi-fra-",
+        "name": "Sesi/Fra.",
+        "abbr": "SES",
+        "logo": null,
+        "score": 79,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-minas-flamengo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "minas",
+        "name": "Minas",
+        "abbr": "MIN",
+        "logo": null,
+        "score": 68,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "flamengo",
+        "name": "Flamengo",
+        "abbr": "FLA",
+        "logo": null,
+        "score": 77,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-27-mogi-pato",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-27T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "mogi",
+        "name": "Mogi",
+        "abbr": "MOG",
+        "logo": null,
+        "score": 88,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "pato",
+        "name": "Pato",
+        "abbr": "PAT",
+        "logo": null,
+        "score": 69,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-23-u-corinth--mogi",
       "league": "NBB",
       "status": "final",
@@ -15416,502 +15677,22 @@
         "linescores": [],
         "leaders": []
       }
-    },
-    {
-      "id": "ab-NBB-2026-11-19-pato-corinthi-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-19T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 73,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "corinthi-",
-        "name": "Corinthi.",
-        "abbr": "COR",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-19-pinheiros-cruzeiro",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-19T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "pinheiros",
-        "name": "Pinheiros",
-        "abbr": "PIN",
-        "logo": null,
-        "score": 88,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "cruzeiro",
-        "name": "Cruzeiro",
-        "abbr": "CRU",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-19-osasco-minas",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-19T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "osasco",
-        "name": "Osasco",
-        "abbr": "OSA",
-        "logo": null,
-        "score": 64,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "minas",
-        "name": "Minas",
-        "abbr": "MIN",
-        "logo": null,
-        "score": 81,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-18-sesi-fra--caxias-do",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-18T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sesi-fra-",
-        "name": "Sesi/Fra.",
-        "abbr": "SES",
-        "logo": null,
-        "score": 89,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "caxias-do",
-        "name": "Caxias do",
-        "abbr": "CAX",
-        "logo": null,
-        "score": 62,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-17-unifacisa-botafogo",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-17T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "unifacisa",
-        "name": "UniFacisa",
-        "abbr": "UNI",
-        "logo": null,
-        "score": 104,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "botafogo",
-        "name": "Botafogo",
-        "abbr": "BOT",
-        "logo": null,
-        "score": 95,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-17-corinthi--paulist-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-17T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "corinthi-",
-        "name": "Corinthi.",
-        "abbr": "COR",
-        "logo": null,
-        "score": 79,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 73,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-16-cruzeiro-cearense",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-16T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "cruzeiro",
-        "name": "Cruzeiro",
-        "abbr": "CRU",
-        "logo": null,
-        "score": 73,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "cearense",
-        "name": "Cearense",
-        "abbr": "CEA",
-        "logo": null,
-        "score": 77,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-16-sao-jose-mogi",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-16T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sao-jose",
-        "name": "Sao Jose",
-        "abbr": "SAO",
-        "logo": null,
-        "score": 66,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "mogi",
-        "name": "Mogi",
-        "abbr": "MOG",
-        "logo": null,
-        "score": 86,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-14-corinthi--osasco",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-14T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "corinthi-",
-        "name": "Corinthi.",
-        "abbr": "COR",
-        "logo": null,
-        "score": 84,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "osasco",
-        "name": "Osasco",
-        "abbr": "OSA",
-        "logo": null,
-        "score": 74,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-14-u-corinth--pato",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-14T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "u-corinth-",
-        "name": "U.Corinth.",
-        "abbr": "U.C",
-        "logo": null,
-        "score": 67,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 62,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-14-minas-cearense",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-14T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "minas",
-        "name": "Minas",
-        "abbr": "MIN",
-        "logo": null,
-        "score": 77,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "cearense",
-        "name": "Cearense",
-        "abbr": "CEA",
-        "logo": null,
-        "score": 63,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-13-sao-jose-paulist-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-13T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "sao-jose",
-        "name": "Sao Jose",
-        "abbr": "SAO",
-        "logo": null,
-        "score": 79,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "paulist-",
-        "name": "Paulist.",
-        "abbr": "PAU",
-        "logo": null,
-        "score": 65,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-12-caxias-do-pato",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-12T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "caxias-do",
-        "name": "Caxias do",
-        "abbr": "CAX",
-        "logo": null,
-        "score": 77,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "pato",
-        "name": "Pato",
-        "abbr": "PAT",
-        "logo": null,
-        "score": 79,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-12-botafogo-sesi-fra-",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-12T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "botafogo",
-        "name": "Botafogo",
-        "abbr": "BOT",
-        "logo": null,
-        "score": 60,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "sesi-fra-",
-        "name": "Sesi/Fra.",
-        "abbr": "SES",
-        "logo": null,
-        "score": 83,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-12-corinthi--pinheiros",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-12T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "corinthi-",
-        "name": "Corinthi.",
-        "abbr": "COR",
-        "logo": null,
-        "score": 79,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "pinheiros",
-        "name": "Pinheiros",
-        "abbr": "PIN",
-        "logo": null,
-        "score": 91,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-12-osasco-mogi",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-12T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "osasco",
-        "name": "Osasco",
-        "abbr": "OSA",
-        "logo": null,
-        "score": 75,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "mogi",
-        "name": "Mogi",
-        "abbr": "MOG",
-        "logo": null,
-        "score": 93,
-        "linescores": [],
-        "leaders": []
-      }
-    },
-    {
-      "id": "ab-NBB-2026-11-11-minas-unifacisa",
-      "league": "NBB",
-      "status": "final",
-      "statusDetail": "Final",
-      "period": null,
-      "clock": null,
-      "date": "2026-11-11T11:00:00.000Z",
-      "venue": null,
-      "city": null,
-      "home": {
-        "id": "minas",
-        "name": "Minas",
-        "abbr": "MIN",
-        "logo": null,
-        "score": 88,
-        "linescores": [],
-        "leaders": []
-      },
-      "away": {
-        "id": "unifacisa",
-        "name": "UniFacisa",
-        "abbr": "UNI",
-        "logo": null,
-        "score": 57,
-        "linescores": [],
-        "leaders": []
-      }
     }
   ],
   "news": [
+    {
+      "id": "NBB-pinheiros-x-franca-no-nbb-onde-assistir-",
+      "league": "NBB",
+      "title": "Pinheiros vs. Franca in the NBB: where to watch live and start time",
+      "originalTitle": "Pinheiros x Franca no NBB: onde assistir ao vivo e horário",
+      "translatedFrom": "pt",
+      "description": "Franca defeats Brasília on the road. Pinheiros and Sesi Franca Basquete face off at 6:00 p.m. (Brasília time) this Tuesday at the Henrique Villaboim Gymnasium in São Paulo, in the final round of the first half of the 2026/2027 NBB season. The game, which is the last of the year, is a rematch of the season's championship final.",
+      "published": "2026-12-29T09:00:00.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/GKuR05gPo759fmp8rlUpJIDLKuw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/M/B/gnIVJ9QoWg58hwvuRtXg/ecp-nbb-pal-x-rio-claro-15.jpg",
+      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/29/pinheiros-x-franca-no-nbb-onde-assistir-ao-vivo-e-horario.ghtml"
+    },
     {
       "id": "NBB-flamengo-derrota-o-minas-fora-de-casa-e-",
       "league": "NBB",
@@ -16093,19 +15874,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/4yuOBGbDw2na-72ZNoHSzqNj8Rs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/K/p9KJBsSUmUyywnvPC7jw/whatsapp-image-2026-12-11-at-00.20.17.jpeg",
       "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/11/david-jackson-do-franca-vira-recordista-de-jogos-na-champions-league-das-americas.ghtml"
-    },
-    {
-      "id": "NBB-franca-vence-aguada-e-pe-arol-supera-min",
-      "league": "NBB",
-      "title": "Franca beats Aguada, and Peñarol beats Minas in the Basketball Champions League Americas 26/27",
-      "originalTitle": "Franca vence Aguada, e Peñarol supera Minas na Champions League das Américas 26/27",
-      "translatedFrom": "pt",
-      "description": "Franca defeats Pato Basquete on the road and notches its seventh consecutive victory in the NBB. Franca beat Aguada 88-73 on Thursday in the Basketball Champions League Americas. In another game of the round, Minas was defeated by Peñarol 90-78. The competition is taking place in Santiago del Estero.",
-      "published": "2026-12-11T03:44:56.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/pKMRAZHkFbIKIPGwnnDYpMnjYvw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/3/r/FuBpIwTwa5cgkwJcaN5A/snapgram.io-n3gqn1e399ha.jpg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/12/11/franca-vence-aguada-e-penarol-supera-minas-na-champions-league-das-americas-2627.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16344,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-28T16:00:37.048Z",
-    "news": "2026-12-28T16:00:37.048Z"
+    "games": "2026-12-29T14:48:32.051Z",
+    "news": "2026-12-29T14:48:32.051Z"
   },
   "carriedOver": [
     "teams",
