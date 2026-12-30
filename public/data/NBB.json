@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-29T14:48:32.051Z",
+  "fetchedAt": "2026-12-30T13:56:34.034Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -13591,6 +13591,238 @@
   },
   "games": [
     {
+      "id": "ab-NBB-2026-12-29-pinheiros-sesi-fra-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "pinheiros",
+        "name": "Pinheiros",
+        "abbr": "PIN",
+        "logo": null,
+        "score": 57,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "sesi-fra-",
+        "name": "Sesi/Fra.",
+        "abbr": "SES",
+        "logo": null,
+        "score": 78,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-minas-botafogo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "minas",
+        "name": "Minas",
+        "abbr": "MIN",
+        "logo": null,
+        "score": 100,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "botafogo",
+        "name": "Botafogo",
+        "abbr": "BOT",
+        "logo": null,
+        "score": 81,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-paulist--u-corinth-",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "paulist-",
+        "name": "Paulist.",
+        "abbr": "PAU",
+        "logo": null,
+        "score": 92,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "u-corinth-",
+        "name": "U.Corinth.",
+        "abbr": "U.C",
+        "logo": null,
+        "score": 72,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-cruzeiro-flamengo",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "cruzeiro",
+        "name": "Cruzeiro",
+        "abbr": "CRU",
+        "logo": null,
+        "score": 77,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "flamengo",
+        "name": "Flamengo",
+        "abbr": "FLA",
+        "logo": null,
+        "score": 90,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-sao-jose-pato",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "sao-jose",
+        "name": "Sao Jose",
+        "abbr": "SAO",
+        "logo": null,
+        "score": 103,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "pato",
+        "name": "Pato",
+        "abbr": "PAT",
+        "logo": null,
+        "score": 91,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-corinthi--caxias-do",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "corinthi-",
+        "name": "Corinthi.",
+        "abbr": "COR",
+        "logo": null,
+        "score": 80,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "caxias-do",
+        "name": "Caxias do",
+        "abbr": "CAX",
+        "logo": null,
+        "score": 68,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-mogi-brasilia",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "mogi",
+        "name": "Mogi",
+        "abbr": "MOG",
+        "logo": null,
+        "score": 121,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "brasilia",
+        "name": "Brasilia",
+        "abbr": "BRA",
+        "logo": null,
+        "score": 70,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
+      "id": "ab-NBB-2026-12-29-osasco-bauru",
+      "league": "NBB",
+      "status": "final",
+      "statusDetail": "Final",
+      "period": null,
+      "clock": null,
+      "date": "2026-12-29T11:00:00.000Z",
+      "venue": null,
+      "city": null,
+      "home": {
+        "id": "osasco",
+        "name": "Osasco",
+        "abbr": "OSA",
+        "logo": null,
+        "score": 70,
+        "linescores": [],
+        "leaders": []
+      },
+      "away": {
+        "id": "bauru",
+        "name": "Bauru",
+        "abbr": "BAU",
+        "logo": null,
+        "score": 97,
+        "linescores": [],
+        "leaders": []
+      }
+    },
+    {
       "id": "ab-NBB-2026-12-28-unifacisa-cearense",
       "league": "NBB",
       "status": "final",
@@ -15681,6 +15913,32 @@
   ],
   "news": [
     {
+      "id": "NBB-flamengo-corinthians-e-minas-encerram-1-",
+      "league": "NBB",
+      "title": "Flamengo, Corinthians, and Minas end the first round with victories; see who qualified for the Super 8 Cup",
+      "originalTitle": "Flamengo, Corinthians e Minas encerram 1º turno com vitória; veja classificados para Copa Super 8",
+      "translatedFrom": "pt",
+      "description": "Minas 100-81 Botafogo | Highlights | Round 12 | NBB 2026/2027 The first round of the Novo Basquete Brasil (NBB) regular season was completed on Wednesday night (29th). Among the winners are Minas and Corinthians, who triumphed at home, and Flamengo, coached by Demétrius F.",
+      "published": "2026-12-30T01:49:18.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/1amQXvmCsArwnw5BF8pXqFx6z2w=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/C/B/4cLoVFR92Qo2pBXAR1LQ/1k0a4513.jpg",
+      "url": "https://ge.globo.com/basquete/nbb/noticia/2026/12/29/flamengo-corinthians-e-minas-encerram-1o-turno-com-vitoria-veja-classificados-para-copa-super-8.ghtml"
+    },
+    {
+      "id": "NBB-franca-domina-pinheiros-e-fecha-2026-com",
+      "league": "NBB",
+      "title": "Franca dominates Pinheiros and ends 2026 with 12 consecutive wins in the NBB",
+      "originalTitle": "Franca domina Pinheiros e fecha 2026 com 12 vitórias seguidas no NBB",
+      "translatedFrom": "pt",
+      "description": "Franca beats Brasília on the road Sesi Franca Basquete defeated Pinheiros 78-57 on Tuesday night at the Henrique Villaboim in São Paulo, in a game that wrapped up the first round of the NBB. It was the teams' last game of 2026. The star of the game was Franca's guard-forward Reynan, who",
+      "published": "2026-12-29T23:14:28.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/1ecozUSkgPW-QRXdpO4Vo7a04Ng=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/R/J/a3ozSnQrCTbkbiNaIhAw/whatsapp-image-2026-12-29-at-19.52.32.jpeg",
+      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/nbb/noticia/2026/12/29/franca-domina-pinheiros-e-fecha-2026-com-12-vitorias-seguidas-no-nbb.ghtml"
+    },
+    {
       "id": "NBB-pinheiros-x-franca-no-nbb-onde-assistir-",
       "league": "NBB",
       "title": "Pinheiros vs. Franca in the NBB: where to watch live and start time",
@@ -15848,32 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/SGWzm_BQ7G1tg2V4LIZHY_9N43c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/s/Rezt8WSNaaBBbm8qzyEw/pinheiros.jpg",
       "url": "https://ge.globo.com/basquete/noticia/2026/12/12/pinheiros-vence-bigua-na-estreia-da-champions-league-das-americas-de-basquete.ghtml"
-    },
-    {
-      "id": "NBB-minas-vence-ferro-de-virada-nos-segundos",
-      "league": "NBB",
-      "title": "Minas comes from behind to beat Ferro in the final seconds and clinch their first victory in the Basketball Champions League Americas",
-      "originalTitle": "Minas vence Ferro de virada nos segundos finais e conquista primeira vitória na Champions das Américas",
-      "translatedFrom": "pt",
-      "description": "Golden State Warriors 142-117 Denver Nuggets | Highlights | Round 23 | NBA 26/27 Minas secured their first victory in the Basketball Champions League Americas this Friday (11). In a game played at the Héctor Etchart Gymnasium in Buenos Aires, the Brazilian team defeated Ferro.",
-      "published": "2026-12-12T03:10:46.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/6X5lL_rTMWGhZrMyziANbE1NK_Y=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/a/Z/24ar9XSGmccx2f7gM8QA/rccokyakpdctuby0husv.webp",
-      "url": "https://ge.globo.com/basquete/noticia/2026/12/12/minas-vence-ferro-de-virada-nos-segundos-finais-e-conquista-primeira-vitoria-na-champions-das-americas.ghtml"
-    },
-    {
-      "id": "NBB-david-jackson-do-franca-vira-recordista-",
-      "league": "NBB",
-      "title": "David Jackson of Franca becomes the record holder for most games played in the Basketball Champions League Americas",
-      "originalTitle": "David Jackson, do Franca, vira recordista de jogos na Champions League das Américas",
-      "translatedFrom": "pt",
-      "description": "Franca defeats Pato Basquete on the road and notches its seventh consecutive victory in the NBB. Shooting guard David Jackson of Sesi Franca Basquete has become the player with the most games played in the history of the seven editions of the Basketball Champions League Americas (BCLA). The milestone of 57 games was reached on Thursday night, at",
-      "published": "2026-12-11T18:03:41.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/4yuOBGbDw2na-72ZNoHSzqNj8Rs=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/X/K/p9KJBsSUmUyywnvPC7jw/whatsapp-image-2026-12-11-at-00.20.17.jpeg",
-      "url": "https://ge.globo.com/sp/ribeirao-preto-e-regiao/basquete/noticia/2026/12/11/david-jackson-do-franca-vira-recordista-de-jogos-na-champions-league-das-americas.ghtml"
     }
   ],
   "leaders": {
@@ -16344,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-29T14:48:32.051Z",
-    "news": "2026-12-29T14:48:32.051Z"
+    "games": "2026-12-30T13:56:34.034Z",
+    "news": "2026-12-30T13:56:34.034Z"
   },
   "carriedOver": [
     "teams",

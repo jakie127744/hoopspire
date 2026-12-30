@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-29T14:48:20.014Z",
+  "fetchedAt": "2026-12-30T13:56:19.015Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -5473,6 +5473,32 @@
   ],
   "news": [
     {
+      "id": "TPBL-605",
+      "league": "TPBL",
+      "title": "🥇 NIKE PLAYER OF THE WEEK｜Player with the Best Performance of the Week ⚡️ A True Warrior 🤫",
+      "originalTitle": "🥇 𝐍𝐈𝐊𝐄 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 ⚡️ 猛士 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-30T03:33:07.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/605/o8BNbfA5AMsywiGv9UYw9yY9cYccDvRiCBxAIuwK.jpg?20261230113504",
+      "url": "https://tpbl.basketball/news/605"
+    },
+    {
+      "id": "TPBL-604",
+      "league": "TPBL",
+      "title": "NIKE PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🦄 Lin Chun-chi FOR REAL 🤫",
+      "originalTitle": "𝐍𝐈𝐊𝐄 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦄 林俊吉 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "translatedFrom": "zh-TW",
+      "description": "",
+      "published": "2026-12-30T03:29:44.000Z",
+      "byline": "TPBL",
+      "tag": "League",
+      "image": "https://assets.tpbl.basketball/production/posts/604/q8h8lBrCEDlT2V5f79B6wA1yTF7CWIVPLbawK18l.jpg?20261230113252",
+      "url": "https://tpbl.basketball/news/604"
+    },
+    {
       "id": "TPBL-603",
       "league": "TPBL",
       "title": "Jiang Yuhan and Lin Junji make a surprise appearance in Puli, picking out sneakers and serving as training partners to spread Christmas cheer. In the first episode of \"This Time, It's My Turn to Enter Your World,\" the players leave behind not just gifts but also words of encouragement.",
@@ -5601,32 +5627,6 @@
       "tag": "League",
       "image": "https://assets.tpbl.basketball/production/posts/590/9C7vJ0mDC15XqGWu5pCREsUNtrbTpEhpPE1J2hNM.jpg?20261217151633",
       "url": "https://tpbl.basketball/news/590"
-    },
-    {
-      "id": "TPBL-589",
-      "league": "TPBL",
-      "title": "December 14, 2026 Alliance Announcement",
-      "originalTitle": "2026.12.14 聯盟公告",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-12-14T13:09:53.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/589/IL31wPLmf5sEJYvLiwPKgoZOmVABjV67c4A6ywBI.png?20261214211203",
-      "url": "https://tpbl.basketball/news/589"
-    },
-    {
-      "id": "TPBL-577",
-      "league": "TPBL",
-      "title": "🥇 PLAYER OF THE WEEK｜Player with the Best Performance of the Week 👑 Landers Nolley II FOR REAL 🤫",
-      "originalTitle": "🥇 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 👑 努利（Landers Nolley II）𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
-      "translatedFrom": "zh-TW",
-      "description": "",
-      "published": "2026-12-08T06:11:28.000Z",
-      "byline": "TPBL",
-      "tag": "League",
-      "image": "https://assets.tpbl.basketball/production/posts/577/UVMFXLS8KhSnbKSuypsJlyilidbzs20VvxvFhaTj.jpg?20261208141234",
-      "url": "https://tpbl.basketball/news/577"
     }
   ],
   "leaders": {
@@ -6092,12 +6092,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-29T14:48:20.014Z",
-    "rosters": "2026-12-29T14:48:20.014Z",
-    "playerStats": "2026-12-29T14:48:20.014Z",
-    "standings": "2026-12-29T14:48:20.014Z",
-    "games": "2026-12-29T14:48:20.014Z",
-    "news": "2026-12-29T14:48:20.014Z",
-    "leaders": "2026-12-29T14:48:20.014Z"
+    "teams": "2026-12-30T13:56:19.015Z",
+    "rosters": "2026-12-30T13:56:19.015Z",
+    "playerStats": "2026-12-30T13:56:19.015Z",
+    "standings": "2026-12-30T13:56:19.015Z",
+    "games": "2026-12-30T13:56:19.015Z",
+    "news": "2026-12-30T13:56:19.015Z",
+    "leaders": "2026-12-30T13:56:19.015Z"
   }
 }
