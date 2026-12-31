@@ -1,6 +1,6 @@
 {
   "league": "NBL",
-  "fetchedAt": "2026-12-30T13:56:45.890Z",
+  "fetchedAt": "2026-12-31T14:10:28.517Z",
   "sources": [
     {
       "name": "RealGM",
@@ -5263,7 +5263,7 @@
     }
   ],
   "sectionsUpdatedAt": {
-    "news": "2026-12-30T13:56:45.890Z",
+    "news": "2026-12-31T14:10:28.517Z",
     "leaders": "2026-09-11T01:04:08.847Z",
     "playerStats": "2026-09-11T01:04:08.847Z"
   },
