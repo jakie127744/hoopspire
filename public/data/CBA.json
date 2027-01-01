@@ -1,7 +1,7 @@
 {
   "league": "CBA",
   "season": "2026",
-  "fetchedAt": "2026-12-31T14:10:09.864Z",
+  "fetchedAt": "2027-01-01T14:46:40.630Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -18,8 +18,8 @@
   ],
   "notes": [
     "CBA: bot-check page; skipped",
+    "CBA 2027: RealGM returned a bot-check page; skipped",
     "CBA 2026: RealGM returned a bot-check page; skipped",
-    "CBA 2025: RealGM returned a bot-check page; skipped",
     "Kept the previous run's teams, rosters, playerStats, leaders, standings — the source returned nothing this time."
   ],
   "teams": [
@@ -18884,8 +18884,8 @@
     "playerStats": "2026-09-20T00:20:07.377Z",
     "leaders": "2026-09-20T00:20:07.377Z",
     "standings": "2026-09-20T00:20:07.377Z",
-    "games": "2026-12-31T14:10:09.864Z",
-    "news": "2026-12-31T14:10:09.864Z"
+    "games": "2027-01-01T14:46:40.630Z",
+    "news": "2027-01-01T14:46:40.630Z"
   },
   "carriedOver": [
     "teams",

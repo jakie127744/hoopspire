@@ -1,6 +1,6 @@
 {
   "league": "EuroLeague",
-  "fetchedAt": "2026-12-31T14:10:23.440Z",
+  "fetchedAt": "2027-01-01T14:47:06.006Z",
   "sources": [
     {
       "name": "Eurohoops",
@@ -16,36 +16,127 @@
     }
   ],
   "notes": [
+    "EuroLeague 2027: RealGM returned a bot-check page; skipped",
     "EuroLeague 2026: RealGM returned a bot-check page; skipped",
-    "EuroLeague 2025: RealGM returned a bot-check page; skipped",
     "Kept the previous run's leaders, playerStats — the source returned nothing this time."
   ],
   "news": [
     {
-      "id": "EuroLeague-paologalbiatireportedlybarcelonasfirstch",
+      "id": "EuroLeague-barcelonaofficiallyappointpaologalbiatia",
       "league": "EuroLeague",
-      "title": "Paolo Galbiati reportedly Barcelona’s first choice to replace Sekulic",
+      "title": "Barcelona officially appoint Paolo Galbiati as head coach until 2029",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "Paolo Galbiati is Barcelona’s priority candidate to replace Aleksander Sekulic L'articolo Paolo Galbiati reportedly Barcelona’s first choice to replace Sekulic proviene da Sportando .",
-      "published": "2026-12-31T14:08:44.000Z",
+      "description": "Galbiati Becomes the First Italian Coach in Barça's History L'articolo Barcelona officially appoint Paolo Galbiati as head coach until 2029 proviene da Sportando .",
+      "published": "2027-01-01T14:30:38.000Z",
       "byline": "Sportando",
       "tag": "Report",
       "image": null,
-      "url": "https://sportando.basketball/en/paolo-galbiati-reportedly-barcelonas-first-choice-to-replace-sekulic/"
+      "url": "https://sportando.basketball/en/barcelona-officially-appoint-paolo-galbiati-as-head-coach-until-2029/"
     },
     {
-      "id": "EuroLeague-vezenkovwinsround20mvpovertakeslarkinfor",
+      "id": "EuroLeague-patrickbaldwinjrjoinsasvel",
       "league": "EuroLeague",
-      "title": "Vezenkov wins Round 20 MVP, overtakes Larkin for EuroLeague record",
+      "title": "Patrick Baldwin Jr. joins ASVEL",
       "originalTitle": null,
       "translatedFrom": null,
-      "description": "The Olympiacos star earns his 20th career MVP of the Round award and his third this season L'articolo Vezenkov wins Round 20 MVP, overtakes Larkin for EuroLeague record proviene da Sportando .",
-      "published": "2026-12-31T11:32:46.000Z",
+      "description": "Baldwin Jr was the No.58 pick of the 2022 NBA Draft L'articolo Patrick Baldwin Jr. joins ASVEL proviene da Sportando .",
+      "published": "2027-01-01T12:39:23.000Z",
       "byline": "Sportando",
       "tag": "Report",
       "image": null,
-      "url": "https://sportando.basketball/en/vezenkov-wins-round-20-mvp-overtakes-larkin-for-euroleague-record/"
+      "url": "https://sportando.basketball/en/patrick-baldwin-jr-joins-asvel/"
+    },
+    {
+      "id": "EuroLeague-barcelonapartwayswithaleksandersekulicpa",
+      "league": "EuroLeague",
+      "title": "Barcelona part ways with Aleksander Sekulic, Paolo Galbiati set to take over",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Galbiati will not be on the sidelines for Sunday's game against Baskonia, a particularly important matchup in the race to qualify for the Copa del Rey L'articolo Barcelona part ways with Aleksander Sekulic, Paolo Galbiati set to take over proviene da Sportando .",
+      "published": "2027-01-01T12:29:22.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/barcelona-part-ways-with-aleksander-sekulic-paolo-galbiati-set-to-take-over/"
+    },
+    {
+      "id": "EuroLeague-paologalbiatihasadealwithbarcelonatorepl",
+      "league": "EuroLeague",
+      "title": "Paolo Galbiati has a deal with Barcelona to replace Sekulic",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "El que fuera entrenador del Kosner Baskonia tomará las riendas del conjunto azulgrana hasta 2029 The post Paolo Galbiati has a deal with Barcelona to replace Sekulic appeared first on Eurohoops .",
+      "published": "2027-01-01T10:38:31.000Z",
+      "byline": "Eurohoops",
+      "tag": "Report",
+      "image": "https://images.eurohoops.net/2026/09/81ddc993-paolo-galbiati-olympiacos-baskonia.jpg",
+      "url": "https://www.eurohoops.net/en/euroleague/2058126/paolo-galbiati-has-a-deal-with-barcelona-to-replace-sekulic/"
+    },
+    {
+      "id": "EuroLeague-tristanvukcevicwaivedbythewashingtonwiza",
+      "league": "EuroLeague",
+      "title": "Tristan Vukcevic waived by the Washington Wizards",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The former Olympiacos, Real Madrid and Partizan forward is a free agent The post Tristan Vukcevic waived by the Washington Wizards appeared first on Eurohoops .",
+      "published": "2027-01-01T10:32:35.000Z",
+      "byline": "Eurohoops",
+      "tag": "Report",
+      "image": "https://images.eurohoops.net/2026/03/e92a33e3-tristan-vukcevic-shoots-free-throw-washington-wizards.jpg",
+      "url": "https://www.eurohoops.net/en/nba-news/2058125/tristan-vukcevic-waived-by-the-washington-wizards/"
+    },
+    {
+      "id": "EuroLeague-sportreportsbarcelonagalbiatiagreementth",
+      "league": "EuroLeague",
+      "title": "SPORT reports Barcelona-Galbiati agreement through 2029; Mundo Deportivo yet to confirm",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "The deal was reportedly reached on December 31, but the outlet historically closest to Barcelona has not confirmed its completion L'articolo SPORT reports Barcelona-Galbiati agreement through 2029; Mundo Deportivo yet to confirm proviene da Sportando .",
+      "published": "2027-01-01T07:38:52.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/sport-reports-barcelona-galbiati-agreement-through-2029-mundo-deportivo-yet-to-confirm/"
+    },
+    {
+      "id": "EuroLeague-euroleaguelucabanchiissportandosdecember",
+      "league": "EuroLeague",
+      "title": "EuroLeague, Luca Banchi is Sportando’s December Coach of the Month",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Six wins in six December games and nine consecutive victories: the Olimpia Milano coach leads a remarkable turnaround L'articolo EuroLeague, Luca Banchi is Sportando’s December Coach of the Month proviene da Sportando .",
+      "published": "2027-01-01T07:16:05.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/euroleague-luca-banchi-is-sportandos-december-coach-of-the-month/"
+    },
+    {
+      "id": "EuroLeague-euroleaguemoseswrightissportandosdecembe",
+      "league": "EuroLeague",
+      "title": "EuroLeague, Moses Wright is Sportando’s December MVP",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "Six wins, a combined PIR of 168 and an average of 28: the Olimpia Milano center earns Sportando’s monthly award L'articolo EuroLeague, Moses Wright is Sportando’s December MVP proviene da Sportando .",
+      "published": "2027-01-01T07:14:28.000Z",
+      "byline": "Sportando",
+      "tag": "Report",
+      "image": null,
+      "url": "https://sportando.basketball/en/euroleague-moses-wright-is-sportandos-december-mvp/"
+    },
+    {
+      "id": "EuroLeague-patrickbaldwinjrcompletesmidseasonswitch",
+      "league": "EuroLeague",
+      "title": "Patrick Baldwin Jr. completes midseason switch to Tony Parker’s ASVEL",
+      "originalTitle": null,
+      "translatedFrom": null,
+      "description": "LDLC ASVEL Villeurbanne brings in NBA veteran Patrick Baldwin Jr. from Crvena Zvezda Meridianbet The post Patrick Baldwin Jr. completes midseason switch to Tony Parker’s ASVEL appeared first on Eurohoops .",
+      "published": "2026-12-31T14:10:50.000Z",
+      "byline": "Eurohoops",
+      "tag": "Report",
+      "image": "https://images.eurohoops.net/2026/12/df97db7e-patrick-baldwin-jr-handles-crvena-zvezda-vs-fmp-aba.jpg",
+      "url": "https://www.eurohoops.net/en/euroleague/2057034/patrick-baldwin-jr-to-asvel-euroleague/"
     },
     {
       "id": "EuroLeague-sashavezenkovpicksupround20mvpawardandma",
@@ -59,71 +150,6 @@
       "tag": "Report",
       "image": "https://images.eurohoops.net/2026/12/751b61cf-vezenkov-asvel-olympiacos.jpg",
       "url": "https://www.eurohoops.net/en/euroleague/2057985/sasha-vezenkov-picks-up-round-20-mvp-award-and-makes-euroleague-history/"
-    },
-    {
-      "id": "EuroLeague-barcelonatodiscussaleksandersekulicsfutu",
-      "league": "EuroLeague",
-      "title": "Barcelona to discuss Aleksander Sekulic’s future after heavy Efes defeat",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "According to Mundo Deportivo, the coach’s position is severely weakened ahead of a meeting on December 31 L'articolo Barcelona to discuss Aleksander Sekulic’s future after heavy Efes defeat proviene da Sportando .",
-      "published": "2026-12-31T11:00:43.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/barcelona-to-discuss-aleksander-sekulics-future-after-heavy-efes-defeat/"
-    },
-    {
-      "id": "EuroLeague-joventutreportedlyintalkswithzalgirisove",
-      "league": "EuroLeague",
-      "title": "Joventut reportedly in talks with Zalgiris over Akobundu-Ehiogu loan",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "The center has played a limited role in Kaunas, while Darius Songaila confirms the search for a different frontcourt profile L'articolo Joventut reportedly in talks with Zalgiris over Akobundu-Ehiogu loan proviene da Sportando .",
-      "published": "2026-12-31T10:43:40.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/joventut-reportedly-in-talks-with-zalgiris-over-akobundu-ehiogu-loan/"
-    },
-    {
-      "id": "EuroLeague-euroleagueround20sportandosteamoftheroun",
-      "league": "EuroLeague",
-      "title": "EuroLeague Round#20 | Sportando’s Team of the Round",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Sasha Vezenkov leads Sportando’s Team of the Round for the final round of 2026 L'articolo EuroLeague Round#20 | Sportando’s Team of the Round proviene da Sportando .",
-      "published": "2026-12-31T09:25:20.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/euroleague-round20-sportandos-team-of-the-round/"
-    },
-    {
-      "id": "EuroLeague-olimpiamilanocruisepastvirtusbolognatoex",
-      "league": "EuroLeague",
-      "title": "Olimpia Milano cruise past Virtus Bologna to extend record winning streak to nine games",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Milano enter 2027 on a 9-game winning streak L'articolo Olimpia Milano cruise past Virtus Bologna to extend record winning streak to nine games proviene da Sportando .",
-      "published": "2026-12-30T21:47:18.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/olimpia-milano-cruise-past-virtus-bologna-to-extend-record-winning-streak-to-nine-games/"
-    },
-    {
-      "id": "EuroLeague-hapoeltelavivyannaydiscussessatoranskysd",
-      "league": "EuroLeague",
-      "title": "Hapoel Tel Aviv, Yannay discusses Satoransky’s departure and backs Scariolo",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "The club president also spoke about his relationship with Dimitris Itoudis and the arrival of Chris Butler. L'articolo Hapoel Tel Aviv, Yannay discusses Satoransky’s departure and backs Scariolo proviene da Sportando .",
-      "published": "2026-12-30T19:50:41.000Z",
-      "byline": "Sportando",
-      "tag": "Report",
-      "image": null,
-      "url": "https://sportando.basketball/en/hapoel-tel-aviv-yannay-discusses-satoranskys-departure-and-backs-scariolo/"
     },
     {
       "id": "EuroLeague-euroleagueroundupmilanowinsitalianderbye",
@@ -163,45 +189,6 @@
       "tag": "Report",
       "image": "https://images.eurohoops.net/2026/12/82af76f8-devon-hall-dribbles-milan-euroleague.jpg",
       "url": "https://www.eurohoops.net/en/euroleague/2057527/olimpia-milan-virtus-bologna-financial-details-euroleague-italy/"
-    },
-    {
-      "id": "EuroLeague-euroleagueupdatesround20injuryreportbefo",
-      "league": "EuroLeague",
-      "title": "EuroLeague updates Round 20 injury report before Wednesday games",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Key roster news confirmed for the second half of Round 20 in the 2026–27 EuroLeague Regular Season The post EuroLeague updates Round 20 injury report before Wednesday games appeared first on Eurohoops .",
-      "published": "2026-12-30T10:07:03.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2026/12/3f96ba52-isaia-cordinier-looks-efes-euroleague.jpg",
-      "url": "https://www.eurohoops.net/en/euroleague/2057501/injury-report-round-20-malcolm-fernando-gtd-walker-alston-return-bolmaro-out/"
-    },
-    {
-      "id": "EuroLeague-sarunasjasikeviciuswinundertheseconditio",
-      "league": "EuroLeague",
-      "title": "Sarunas Jasikevicius: “Win under these conditions is very beautiful”",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Coach of Fenerbahce congratulated his players on the important victory in the 20th round The post Sarunas Jasikevicius: “Win under these conditions is very beautiful” appeared first on Eurohoops .",
-      "published": "2026-12-29T21:04:13.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2026/12/03e938dc-jasikevicuis-fener-panathinaikos.jpg",
-      "url": "https://www.eurohoops.net/en/euroleague/2057261/sarunas-jasikevicius-win-under-these-conditions-is-very-beautiful/"
-    },
-    {
-      "id": "EuroLeague-euroleagueroundupdubaistunsmadridfenerba",
-      "league": "EuroLeague",
-      "title": "EuroLeague roundup: Dubai stuns Madrid, Fenerbahce beats PAO, Hapoel wins Tel Aviv derby",
-      "originalTitle": null,
-      "translatedFrom": null,
-      "description": "Fenerbahce improved to 15-5, Hapoel edged Maccabi in a dramatic finish in Sofia, Dubai shocked Real in Madrid, while Valencia and Partizan also grabbed wins The post EuroLeague roundup: Dubai stuns Madrid, Fenerbahce beats PAO, Hapoel wins Tel Aviv derby appeared first on Eurohoo",
-      "published": "2026-12-29T19:59:20.000Z",
-      "byline": "Eurohoops",
-      "tag": "Report",
-      "image": "https://images.eurohoops.net/2026/12/e826c5cc-real-madrid-vs-dubai.jpg",
-      "url": "https://www.eurohoops.net/en/euroleague/2057105/euroleague-roundup-fenerbahce-holds-off-panathinaikos-in-istanbul/"
     }
   ],
   "leaders": {
@@ -10587,7 +10574,7 @@
     }
   ],
   "sectionsUpdatedAt": {
-    "news": "2026-12-31T14:10:23.440Z",
+    "news": "2027-01-01T14:47:06.006Z",
     "leaders": "2026-09-11T01:04:05.996Z",
     "playerStats": "2026-09-11T01:04:05.996Z"
   },

@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2026-12-30T13:56:34.034Z",
+  "fetchedAt": "2027-01-01T14:46:59.604Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -18,8 +18,8 @@
   ],
   "notes": [
     "NBB: bot-check page; skipped",
+    "NBB 2027: RealGM returned a bot-check page; skipped",
     "NBB 2026: RealGM returned a bot-check page; skipped",
-    "NBB 2025: RealGM returned a bot-check page; skipped",
     "Kept the previous run's teams, rosters, playerStats, leaders, standings — the source returned nothing this time."
   ],
   "teams": [
@@ -15913,6 +15913,19 @@
   ],
   "news": [
     {
+      "id": "NBB-cooper-flagg-consegue-seu-2-triplo-duplo",
+      "league": "NBB",
+      "title": "Cooper Flagg records his 2nd career triple-double and leads the Mavericks to victory over Miami",
+      "originalTitle": "Cooper Flagg consegue seu 2º triplo-duplo da carreira e comanda Mavericks na vitória contra Miami",
+      "translatedFrom": "pt",
+      "description": "Cooper Flagg records his 2nd career triple-double and leads the Mavericks to victory. Cooper Flagg is only 20 years old, but the Dallas Mavericks player is racking up NBA records. In the Mavs' 115-99 victory over the Miami Heat, No. 32 recorded his second career triple-double with 39 points.",
+      "published": "2026-12-30T16:10:15.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/48PecG6Qnfv7AS7WNTd_GTuN_pE=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/Y/A/cjDaYcSEyv6KZk2MLuGA/2026-12-30t011314z-584412340-mt1usatoday30681769-rtrmadp-3-nba-miami-heat-at-dallas-mavericks.jpg",
+      "url": "https://ge.globo.com/basquete/nba/noticia/2026/12/30/cooper-flagg-consegue-seu-2o-triplo-duplo-da-carreira-e-comanda-mavericks-para-vitoria-contra-miami.ghtml"
+    },
+    {
       "id": "NBB-flamengo-corinthians-e-minas-encerram-1-",
       "league": "NBB",
       "title": "Flamengo, Corinthians, and Minas end the first round with victories; see who qualified for the Super 8 Cup",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/mgAV67CVaLCRgbNilv3gIlBYgA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/w/X0QU2hTqOyQsufFyZpow/pato-basquete.jpg",
       "url": "https://ge.globo.com/pr/basquete/nbb/noticia/2026/12/13/pato-basquete-segura-reacao-do-osasco-e-vence-segunda-seguida-no-nbb.ghtml"
-    },
-    {
-      "id": "NBB-pinheiros-vence-bigu-na-estreia-da-champ",
-      "league": "NBB",
-      "title": "Pinheiros defeats Biguá in the opening game of the Basketball Champions League Americas",
-      "originalTitle": "Pinheiros vence Biguá na estreia da Champions League das Américas de Basquete",
-      "translatedFrom": "pt",
-      "description": "Pinheiros won their opening game in the Basketball Champions League Americas (BCLA). Playing in Paysandú, Uruguay, the São Paulo team defeated the home team, Club Biguá, 97-86. The star of the game was Bahamian point guard Domnick Bridgewater, who led all scorers with 23 points, five more than...",
-      "published": "2026-12-13T02:27:59.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/SGWzm_BQ7G1tg2V4LIZHY_9N43c=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/y/s/Rezt8WSNaaBBbm8qzyEw/pinheiros.jpg",
-      "url": "https://ge.globo.com/basquete/noticia/2026/12/12/pinheiros-vence-bigua-na-estreia-da-champions-league-das-americas-de-basquete.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2026-12-30T13:56:34.034Z",
-    "news": "2026-12-30T13:56:34.034Z"
+    "games": "2027-01-01T14:46:59.604Z",
+    "news": "2027-01-01T14:46:59.604Z"
   },
   "carriedOver": [
     "teams",

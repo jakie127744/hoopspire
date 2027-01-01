@@ -1,7 +1,7 @@
 {
   "league": "TPBL",
   "season": "Regular season",
-  "fetchedAt": "2026-12-31T14:10:14.253Z",
+  "fetchedAt": "2027-01-01T14:46:48.365Z",
   "sources": [
     {
       "name": "asia-basket",
@@ -5517,8 +5517,8 @@
     {
       "id": "TPBL-604",
       "league": "TPBL",
-      "title": "NIKE PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🦄 Lin Chun-chi FOR REAL 🤫",
-      "originalTitle": "𝐍𝐈𝐊𝐄 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦄 林俊吉 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
+      "title": "🥇NIKE PLAYER OF THE WEEK｜Player with the Best Performance of the Week 🦄 Lin Chun-chi FOR REAL 🤫",
+      "originalTitle": "🥇𝐍𝐈𝐊𝐄 𝐏𝐋𝐀𝐘𝐄𝐑 𝐎𝐅 𝐓𝐇𝐄 𝐖𝐄𝐄𝐊｜單週表現最佳球員 🦄 林俊吉 𝐅𝐎𝐑 𝐑𝐄𝐀𝐋 🤫",
       "translatedFrom": "zh-TW",
       "description": "",
       "published": "2026-12-30T03:29:44.000Z",
@@ -6121,12 +6121,12 @@
     ]
   },
   "sectionsUpdatedAt": {
-    "teams": "2026-12-31T14:10:14.253Z",
-    "rosters": "2026-12-31T14:10:14.253Z",
-    "playerStats": "2026-12-31T14:10:14.253Z",
-    "standings": "2026-12-31T14:10:14.253Z",
-    "games": "2026-12-31T14:10:14.253Z",
-    "news": "2026-12-31T14:10:14.253Z",
-    "leaders": "2026-12-31T14:10:14.253Z"
+    "teams": "2027-01-01T14:46:48.365Z",
+    "rosters": "2027-01-01T14:46:48.365Z",
+    "playerStats": "2027-01-01T14:46:48.365Z",
+    "standings": "2027-01-01T14:46:48.365Z",
+    "games": "2027-01-01T14:46:48.365Z",
+    "news": "2027-01-01T14:46:48.365Z",
+    "leaders": "2027-01-01T14:46:48.365Z"
   }
 }

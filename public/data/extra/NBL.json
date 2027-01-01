@@ -1,6 +1,6 @@
 {
   "league": "NBL",
-  "fetchedAt": "2026-12-31T14:10:28.517Z",
+  "fetchedAt": "2027-01-01T14:47:11.069Z",
   "sources": [
     {
       "name": "RealGM",
@@ -8,8 +8,8 @@
     }
   ],
   "notes": [
+    "NBL 2027: RealGM returned a bot-check page; skipped",
     "NBL 2026: RealGM returned a bot-check page; skipped",
-    "NBL 2025: RealGM returned a bot-check page; skipped",
     "Kept the previous run's leaders, playerStats — the source returned nothing this time."
   ],
   "news": [],
@@ -5263,7 +5263,7 @@
     }
   ],
   "sectionsUpdatedAt": {
-    "news": "2026-12-31T14:10:28.517Z",
+    "news": "2027-01-01T14:47:11.069Z",
     "leaders": "2026-09-11T01:04:08.847Z",
     "playerStats": "2026-09-11T01:04:08.847Z"
   },
