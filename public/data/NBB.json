@@ -1,7 +1,7 @@
 {
   "league": "NBB",
   "season": "2026",
-  "fetchedAt": "2027-01-01T14:46:59.604Z",
+  "fetchedAt": "2027-01-02T13:20:52.886Z",
   "sources": [
     {
       "name": "latinbasket",
@@ -15913,6 +15913,19 @@
   ],
   "news": [
     {
+      "id": "NBB-doncic-chega-a-50-jogos-com-mais-de-35-p",
+      "league": "NBB",
+      "title": "Dončić reaches 50 games with over 35 points for the Lakers and shines against the Pelicans",
+      "originalTitle": "Doncic chega a 50 jogos com mais de 35 pontos pelos Lakers e brilha contra Pelicans",
+      "translatedFrom": "pt",
+      "description": "Dončić reaches 50 games with over 35 points for the Lakers and shines against the Pelicans. Luka Dončić has been shining in the 2026/27 season. The Slovenian has reached the milestone of 50 games with over 35 points for the Los Angeles Lakers. Doncic led the LA team to a 116-point victory over the New Orleans Pelicans.",
+      "published": "2027-01-01T14:52:17.000Z",
+      "byline": "ge — Globo Esporte",
+      "tag": "Report",
+      "image": "https://s2-ge.glbimg.com/Wl2gyrpBFXmF6P_dPH0AzlxTlCA=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2027/P/F/S3x4CmRPeyYEQ4F8gMhg/2027-01-01t012442z-1428719367-mt1usatoday30695344-rtrmadp-3-nba-los-angeles-lakers-at-new-orleans-pelicans.jpg",
+      "url": "https://ge.globo.com/basquete/nba/noticia/2027/01/01/doncic-chega-a-50-jogos-com-mais-de-35-pontos-pelos-lakers-e-brilha-contra-pelicans.ghtml"
+    },
+    {
       "id": "NBB-cooper-flagg-consegue-seu-2-triplo-duplo",
       "league": "NBB",
       "title": "Cooper Flagg records his 2nd career triple-double and leads the Mavericks to victory over Miami",
@@ -16093,19 +16106,6 @@
       "tag": "Report",
       "image": "https://s2-ge.glbimg.com/Rg-ECEQ5pr5zg6INOqxzI7fgqGw=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/4/8/Eie3CURCGxKxWbENRgVw/pinheiros.jpg",
       "url": "https://ge.globo.com/basquete/noticia/2026/12/13/pinheiros-perde-para-o-gimnasia-e-sofre-primeira-derrota-na-bcla.ghtml"
-    },
-    {
-      "id": "NBB-pato-basquete-segura-rea-o-do-osasco-e-v",
-      "league": "NBB",
-      "title": "Pato Basquete holds off Osasco's comeback and wins its second consecutive game in the NBB",
-      "originalTitle": "Pato Basquete segura reação do Osasco e vence segunda seguida no NBB",
-      "translatedFrom": "pt",
-      "description": "Pato Basquete defeats Caxias in the NBB Pato Basquete defeated Basket Osasco this Sunday at the Sesi Gymnasium in Pato Branco (PR) by a score of 72-65 in the Novo Basquete Brasil (NBB) and remains in contention for the Super 8 Cup. The Paraná team dominated the game, but had a scare in the final stretch, when Osasco...",
-      "published": "2026-12-13T16:49:46.000Z",
-      "byline": "ge — Globo Esporte",
-      "tag": "Report",
-      "image": "https://s2-ge.glbimg.com/mgAV67CVaLCRgbNilv3gIlBYgA0=/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2026/b/w/X0QU2hTqOyQsufFyZpow/pato-basquete.jpg",
-      "url": "https://ge.globo.com/pr/basquete/nbb/noticia/2026/12/13/pato-basquete-segura-reacao-do-osasco-e-vence-segunda-seguida-no-nbb.ghtml"
     }
   ],
   "leaders": {
@@ -16576,8 +16576,8 @@
     "playerStats": "2026-09-11T01:04:01.361Z",
     "leaders": "2026-09-11T01:04:01.361Z",
     "standings": "2026-09-11T01:04:01.361Z",
-    "games": "2027-01-01T14:46:59.604Z",
-    "news": "2027-01-01T14:46:59.604Z"
+    "games": "2027-01-02T13:20:52.886Z",
+    "news": "2027-01-02T13:20:52.886Z"
   },
   "carriedOver": [
     "teams",
